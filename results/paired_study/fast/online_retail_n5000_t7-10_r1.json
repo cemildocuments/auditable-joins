@@ -1,0 +1,111 @@
+{
+  "dataset": "online_retail",
+  "n": 5000,
+  "requested": 5000,
+  "input": "inputs/online_retail_n5000.sets",
+  "input_sha256": "702f179494779ef36ba58058eb2ec801b4a2622388ebf14576ab4ce62873cde7",
+  "source_sha256": "c51ba595c997fd3e67e69b5bc6aeccf389a60e90753cd5a292db6c8af30c91f6",
+  "distinct": false,
+  "sample_seed": 20261201,
+  "p": 7,
+  "q": 10,
+  "tau": 0.7,
+  "suite": "main",
+  "workload": "online_retail_n5000_t7-10",
+  "plan": "partition",
+  "rep": 1,
+  "contract": "retained-sorted",
+  "phase": "paired-confirmation",
+  "source_commit": "3722c056e5f0c60d12711597f9fef04f82ff0259",
+  "binary_sha256": "7b6333020c04f4fdf7640f55b8c95843294fa47cad3669bb07157da3e97e1b7c",
+  "output_patch_sha256": "255628d82ff205cb0b2b22fbd588fb2dab7e2d3d86a59ea0f49af456ea6536d5",
+  "subprocess_wall_seconds": 0.05236495801364072,
+  "peak_rss_bytes": 11812864,
+  "user_cpu_seconds": 0.036216,
+  "system_cpu_seconds": 0.005161,
+  "stderr": "",
+  "expected_count": 342,
+  "expected_fnv1a64_le": 5490428564212204819,
+  "status": "complete",
+  "timing": {
+    "build_time": 0.003743167,
+    "join_time": 0.010566917
+  },
+  "total_seconds": 0.014310084,
+  "result_count": 342,
+  "retained_output": {
+    "checksum_in_timing": false,
+    "count": 342,
+    "fnv1a64_le": 5490428564212204819,
+    "sorted": true
+  },
+  "author_output": {
+    "dataset_statistics": {
+      "count": 5000
+    },
+    "global_statistics": {
+      "index_skips": 0,
+      "indexed_ratio": 1.0,
+      "join_verifications": 39743,
+      "result_size": 342
+    },
+    "local_statistics": {
+      "partition": {
+        "bandit_weights": 359.4815763332196,
+        "description": {
+          "algorithm": "partition",
+          "reduction": []
+        },
+        "index_skips": 0,
+        "indexed_ratio": 1.0,
+        "intermediary_sizes": [
+          39743,
+          342
+        ],
+        "join_verifications": 39743,
+        "reduction_cache": {
+          "probing_signature_cache_hitrate": null,
+          "probing_signature_cache_hits": 0,
+          "probing_signature_cache_misses": 0,
+          "reduction_cache_hitrate": null,
+          "reduction_cache_hits": 0,
+          "reduction_cache_misses": 0
+        },
+        "result_size": 342,
+        "selection_count": 1
+      }
+    },
+    "meta": {
+      "build": {
+        "commit_sha1": "3722c056e5f0c60d12711597f9fef04f82ff0259+retained-output-v1",
+        "type": "statistics"
+      },
+      "dataset": "online_retail_n5000.sets",
+      "dataset_shuffled": false,
+      "dataset_truncated": 9223372036854775807,
+      "datatype": "set",
+      "date": {
+        "$date": "2026-12-01T20:47:52Z"
+      },
+      "label": "ASJ-v2-paired",
+      "mode": "time-static",
+      "prefer_presorted": false,
+      "similarity": "jaccard",
+      "threshold": 0.7,
+      "timeslice": 0.2,
+      "warmup": false,
+      "warmup_flush_hwcache": false
+    },
+    "retained_output": {
+      "checksum_in_timing": false,
+      "count": 342,
+      "fnv1a64_le": 5490428564212204819,
+      "sorted": true
+    },
+    "timing": {
+      "build_time": 0.003743167,
+      "join_time": 0.010566917
+    }
+  },
+  "count_and_checksum_match": true
+}

@@ -1,0 +1,107 @@
+{
+  "dataset": "accidents",
+  "n": 4999,
+  "requested": 5000,
+  "input": "inputs/accidents_n4999_distinct.sets",
+  "input_sha256": "f2f50fa11ca82b2aafcbd52a9d23354c0e08729e35013fb527358cecfb611e19",
+  "source_sha256": "c2b3762e3f8f0ca241c35359b24e3015fd34ea241d09f94b42ae44ed42914726",
+  "distinct": true,
+  "sample_seed": 20261201,
+  "p": 7,
+  "q": 10,
+  "tau": 0.7,
+  "suite": "distinct",
+  "workload": "accidents_n4999_t7-10_distinct",
+  "plan": "palloc",
+  "rep": 0,
+  "contract": "retained-sorted",
+  "status": "complete",
+  "source_commit": "3722c056e5f0c60d12711597f9fef04f82ff0259",
+  "output_patch_sha256": "255628d82ff205cb0b2b22fbd588fb2dab7e2d3d86a59ea0f49af456ea6536d5",
+  "binary_sha256": "7b6333020c04f4fdf7640f55b8c95843294fa47cad3669bb07157da3e97e1b7c",
+  "timing": {
+    "build_time": 0.008401625,
+    "join_time": 0.275260709
+  },
+  "total_seconds": 0.283662334,
+  "subprocess_wall_seconds": 0.321901708986843,
+  "result_count": 9526,
+  "retained_output": {
+    "checksum_in_timing": false,
+    "count": 9526,
+    "fnv1a64_le": 3396931443966163507,
+    "sorted": true
+  },
+  "peak_rss_bytes": 15499264,
+  "user_cpu_seconds": 0.307157,
+  "system_cpu_seconds": 0.005272,
+  "stderr": "",
+  "author_output": {
+    "dataset_statistics": {
+      "count": 4999
+    },
+    "global_statistics": {
+      "index_skips": 0,
+      "indexed_ratio": 1.0,
+      "join_verifications": 3022313,
+      "result_size": 9526
+    },
+    "local_statistics": {
+      "palloc": {
+        "bandit_weights": 1.0602911371072767,
+        "description": {
+          "algorithm": "palloc",
+          "reduction": []
+        },
+        "index_skips": 0,
+        "indexed_ratio": 1.0,
+        "intermediary_sizes": [
+          3022313,
+          9526
+        ],
+        "join_verifications": 3022313,
+        "reduction_cache": {
+          "probing_signature_cache_hitrate": null,
+          "probing_signature_cache_hits": 0,
+          "probing_signature_cache_misses": 0,
+          "reduction_cache_hitrate": null,
+          "reduction_cache_hits": 0,
+          "reduction_cache_misses": 0
+        },
+        "result_size": 9526,
+        "selection_count": 2
+      }
+    },
+    "meta": {
+      "build": {
+        "commit_sha1": "3722c056e5f0c60d12711597f9fef04f82ff0259+retained-output-v1",
+        "type": "statistics"
+      },
+      "dataset": "accidents_n4999_distinct.sets",
+      "dataset_shuffled": false,
+      "dataset_truncated": 9223372036854775807,
+      "datatype": "set",
+      "date": {
+        "$date": "2026-12-01T18:58:58Z"
+      },
+      "label": "ASJ-v2",
+      "mode": "time-static",
+      "prefer_presorted": false,
+      "similarity": "jaccard",
+      "threshold": 0.7,
+      "timeslice": 0.2,
+      "warmup": false,
+      "warmup_flush_hwcache": false
+    },
+    "retained_output": {
+      "checksum_in_timing": false,
+      "count": 9526,
+      "fnv1a64_le": 3396931443966163507,
+      "sorted": true
+    },
+    "timing": {
+      "build_time": 0.008401625,
+      "join_time": 0.275260709
+    }
+  }
+}

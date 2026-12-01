@@ -1,0 +1,47 @@
+Native comparison record audit
+
+The fixed matrix contains 50 configured workloads and 48 distinct combinations
+of normalized input checksum and Jaccard threshold. All configured workloads
+are retained in the result files.
+
+Completed measurements:
+  750 retained-output selection runs: five configurations, three repetitions.
+  150 fresh retained-output confirmations: selected configuration, three repetitions.
+  300 streaming diagnostics: two separate portfolios, three repetitions.
+  Total: 1,200 completed native runs; no missing, failed, or timed-out records.
+
+All 1,200 exact output counts agree for the same workload. The 900 retained
+runs additionally agree on the FNV-1a checksum of sorted, encoded pair IDs.
+Streaming diagnostics report exact counts after materializing and consuming
+microbatch outputs; they do not retain the global pair array.
+
+The retained configurations are prefix, Palloc, partition, the author-script
+two-plan portfolio, and the full-default three-plan portfolio. Selecting the
+smallest complete three-repetition median chooses prefix for 22 workloads,
+Palloc for 8, partition for 18, and full-default for 2. The 150 confirmation
+runs use these preselected settings in the primary shuffled serial schedule.
+The two streaming portfolios are reported separately, without a five-setting
+streaming selection claim.
+
+Maximum recorded process resident memory:
+  Retained selection:       1,012,154,368 bytes.
+  Retained confirmation:    1,013,792,768 bytes.
+  Streaming diagnostics:      516,194,304 bytes.
+
+native_completion_audit.json records the complete matrix and integrity checks.
+audit_native_study.py reproduces the audit from plain or compressed records.
+BUILD_RETAINED.txt gives build, experiment, and audit commands.
+summary.json summarizes the 1,050 selection and streaming records; the 150
+fresh native confirmations remain within the paired study's fast directory.
+
+The audit checks workload metadata, input and source checksums recorded in the
+protocol, frozen selection-record hashes, exact count/checksum agreement,
+configuration selection, binary identities, retained-patch identity, timing
+sum consistency, and positive process memory measurements. The audit does
+not rerun algorithms or infer equality from timing alone.
+
+Independent primary-method checks additionally confirm that all 300 exact
+control outputs match native count/checksum references. All 150 certified
+method runs met the specified 0.95 empirical recall threshold; the minimum
+observed recall was 0.9521091894080533. This empirical observation is separate
+from the probabilistic coverage theorem.

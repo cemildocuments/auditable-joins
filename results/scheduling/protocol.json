@@ -1,0 +1,60 @@
+{
+  "suite": "scheduling",
+  "seeds": [
+    5000,
+    5001,
+    5002,
+    5003,
+    5004
+  ],
+  "workload_protocol_sha256": "b0446f3853c3e4e1bfb0157b9bf4a54137c8d905aedba3bcdd397a4888b9f22f",
+  "workers": 6,
+  "prefix_fractions": [
+    0.25,
+    0.5,
+    0.75
+  ],
+  "targets": [
+    0.9,
+    0.95,
+    0.99
+  ],
+  "chunks": [
+    1024,
+    8192,
+    65536
+  ],
+  "routing_fractions": [
+    0.015625,
+    0.0625,
+    0.25
+  ],
+  "pilot_caps": [
+    4096,
+    16384,
+    65536
+  ],
+  "max_revealed_slots": null,
+  "source_sha256": {
+    "src/auditable_joins/audit.py": "f5e7fce46b5bdc0f2e8e31afa39ce58afbbd17291daacbafbef6343ea042ee48",
+    "src/auditable_joins/residual.py": "28d6bfe183e5b63c7f94a7ec990870c80e6fd94d72f65193f61a864d95d8d15f",
+    "src/auditable_joins/hybrid_inference.py": "4db626ad6b2dbf778d8e4595956456cfe2d0b4d75962bfe72042a0d6239d9992",
+    "src/auditable_joins/__init__.py": "3c485d3061c5a3085ef59e81867bd59c81af30542a944485f4f94635c995ea0c",
+    "src/auditable_joins/core.py": "f872bdf4a903468174aefe6c56cca3c5f1940c68f07da08aeff0bd9c1cbad7fe",
+    "src/auditable_joins/progressive.py": "c315b38badd22483362aeeaa6f5e9804a4f70d631f7b503098b8b02a3b880df4",
+    "src/auditable_joins/inference.py": "6349e77fba4edd67c37aa223094d11affa1245b4a0438dfa66ec27e693f17420",
+    "src/auditable_joins/minhash.py": "5bc7b39e4332389747d6fd4ca865bc97a59d87f64561bc59da533e182544a761",
+    "src/auditable_joins/data.py": "bc027a7e559b48b58626fef608765aafb62f1b0ba518c887afb484753fb47d80"
+  },
+  "driver_sha256": "a88a80b775b20fac2d94b3ce91b4c735350bf5f84854d8b4324a495b1634339e",
+  "workloads": [
+    "retail_n5000_t7-10",
+    "accidents_n5000_t7-10",
+    "kosarak_n5000_t7-10",
+    "pumsb_n5000_t7-10",
+    "enron_n5000_t7-10",
+    "kos_n3430_t7-10",
+    "nips_n1500_t7-10",
+    "online_retail_n5000_t7-10"
+  ]
+}

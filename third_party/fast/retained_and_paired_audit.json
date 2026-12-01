@@ -1,0 +1,233 @@
+{
+  "expected_records": 900,
+  "observed_records": 900,
+  "counts_by_stage": {
+    "selection": 750,
+    "paired-confirmation": 150
+  },
+  "unique_input_thresholds": 48,
+  "missing_records": [],
+  "failed_records": [],
+  "integrity_problems": [],
+  "all_complete_and_consistent": true,
+  "selection_winners": {
+    "prefix": 22,
+    "palloc": 8,
+    "partition": 18,
+    "full": 2
+  },
+  "peak_rss_bytes": {
+    "selection": 1012154368,
+    "paired-confirmation": 1013792768
+  },
+  "binary_sha256": {
+    "selection": [
+      "7b6333020c04f4fdf7640f55b8c95843294fa47cad3669bb07157da3e97e1b7c"
+    ],
+    "paired-confirmation": [
+      "7b6333020c04f4fdf7640f55b8c95843294fa47cad3669bb07157da3e97e1b7c"
+    ]
+  },
+  "exact_references": {
+    "accidents_n100000_t7-10": {
+      "count": 4138061,
+      "fnv1a64_le": 9372523799741684855
+    },
+    "accidents_n10000_t7-10": {
+      "count": 45182,
+      "fnv1a64_le": 4384001058706677201
+    },
+    "accidents_n20000_t7-10": {
+      "count": 171045,
+      "fnv1a64_le": 7429169710257845534
+    },
+    "accidents_n4999_t7-10_distinct": {
+      "count": 9526,
+      "fnv1a64_le": 3396931443966163507
+    },
+    "accidents_n50000_t7-10": {
+      "count": 1037900,
+      "fnv1a64_le": 13680980564009289783
+    },
+    "accidents_n5000_t5-10": {
+      "count": 1180758,
+      "fnv1a64_le": 6963881328266121044
+    },
+    "accidents_n5000_t7-10": {
+      "count": 9609,
+      "fnv1a64_le": 10951060654415502135
+    },
+    "accidents_n5000_t9-10": {
+      "count": 6,
+      "fnv1a64_le": 6235624999594703680
+    },
+    "enron_n10000_t7-10": {
+      "count": 4221,
+      "fnv1a64_le": 12582354694646511118
+    },
+    "enron_n20000_t7-10": {
+      "count": 19973,
+      "fnv1a64_le": 10289759143443819700
+    },
+    "enron_n39861_t7-10": {
+      "count": 86934,
+      "fnv1a64_le": 7217961162533295684
+    },
+    "enron_n4876_t7-10_distinct": {
+      "count": 434,
+      "fnv1a64_le": 1185783661590525602
+    },
+    "enron_n5000_t5-10": {
+      "count": 2232,
+      "fnv1a64_le": 11285455515445687398
+    },
+    "enron_n5000_t7-10": {
+      "count": 1025,
+      "fnv1a64_le": 16266881093861868303
+    },
+    "enron_n5000_t9-10": {
+      "count": 633,
+      "fnv1a64_le": 17028101679529266770
+    },
+    "kos_n3430_t5-10": {
+      "count": 7675,
+      "fnv1a64_le": 1781162434955706375
+    },
+    "kos_n3430_t7-10": {
+      "count": 1127,
+      "fnv1a64_le": 3519522843185085154
+    },
+    "kos_n3430_t7-10_distinct": {
+      "count": 1127,
+      "fnv1a64_le": 3519522843185085154
+    },
+    "kos_n3430_t9-10": {
+      "count": 40,
+      "fnv1a64_le": 1187443064104650420
+    },
+    "kosarak_n100000_t7-10": {
+      "count": 18462728,
+      "fnv1a64_le": 9129328115298250348
+    },
+    "kosarak_n10000_t7-10": {
+      "count": 170776,
+      "fnv1a64_le": 18314785432980870554
+    },
+    "kosarak_n20000_t7-10": {
+      "count": 780442,
+      "fnv1a64_le": 12723737111012252943
+    },
+    "kosarak_n3916_t7-10_distinct": {
+      "count": 414,
+      "fnv1a64_le": 9312863151091682094
+    },
+    "kosarak_n50000_t7-10": {
+      "count": 4775420,
+      "fnv1a64_le": 364292787064595530
+    },
+    "kosarak_n5000_t5-10": {
+      "count": 335186,
+      "fnv1a64_le": 12303466813329701828
+    },
+    "kosarak_n5000_t7-10": {
+      "count": 45093,
+      "fnv1a64_le": 16155700765843179369
+    },
+    "kosarak_n5000_t9-10": {
+      "count": 39874,
+      "fnv1a64_le": 7258690116345690740
+    },
+    "nips_n1500_t5-10": {
+      "count": 1,
+      "fnv1a64_le": 10062108870740268853
+    },
+    "nips_n1500_t7-10": {
+      "count": 0,
+      "fnv1a64_le": 14695981039346656037
+    },
+    "nips_n1500_t7-10_distinct": {
+      "count": 0,
+      "fnv1a64_le": 14695981039346656037
+    },
+    "nips_n1500_t9-10": {
+      "count": 0,
+      "fnv1a64_le": 14695981039346656037
+    },
+    "online_retail_n4865_t7-10_distinct": {
+      "count": 46,
+      "fnv1a64_le": 4689092460032512736
+    },
+    "online_retail_n5000_t5-10": {
+      "count": 882,
+      "fnv1a64_le": 8476184291039568691
+    },
+    "online_retail_n5000_t7-10": {
+      "count": 342,
+      "fnv1a64_le": 5490428564212204819
+    },
+    "online_retail_n5000_t9-10": {
+      "count": 299,
+      "fnv1a64_le": 8705344463965072412
+    },
+    "pumsb_n10000_t7-10": {
+      "count": 2376246,
+      "fnv1a64_le": 8507303256413189071
+    },
+    "pumsb_n20000_t7-10": {
+      "count": 9564339,
+      "fnv1a64_le": 6973411526629253464
+    },
+    "pumsb_n49046_t7-10": {
+      "count": 56812054,
+      "fnv1a64_le": 7536393421173160648
+    },
+    "pumsb_n4991_t7-10_distinct": {
+      "count": 561106,
+      "fnv1a64_le": 2254002781873953573
+    },
+    "pumsb_n5000_t5-10": {
+      "count": 2649924,
+      "fnv1a64_le": 9107576534198277837
+    },
+    "pumsb_n5000_t7-10": {
+      "count": 569839,
+      "fnv1a64_le": 17183016185178377905
+    },
+    "pumsb_n5000_t9-10": {
+      "count": 4555,
+      "fnv1a64_le": 17189376036684287507
+    },
+    "retail_n10000_t7-10": {
+      "count": 8376,
+      "fnv1a64_le": 12148482375303946012
+    },
+    "retail_n20000_t7-10": {
+      "count": 29433,
+      "fnv1a64_le": 1771141271089678835
+    },
+    "retail_n4830_t7-10_distinct": {
+      "count": 72,
+      "fnv1a64_le": 3136605411112787010
+    },
+    "retail_n50000_t7-10": {
+      "count": 182976,
+      "fnv1a64_le": 548956854632302540
+    },
+    "retail_n5000_t5-10": {
+      "count": 18887,
+      "fnv1a64_le": 14829518055874865482
+    },
+    "retail_n5000_t7-10": {
+      "count": 2516,
+      "fnv1a64_le": 12319576166169948254
+    },
+    "retail_n5000_t9-10": {
+      "count": 2319,
+      "fnv1a64_le": 711934129764822026
+    },
+    "retail_n88162_t7-10": {
+      "count": 609104,
+      "fnv1a64_le": 11345548514198678560
+    }
+  }
+}

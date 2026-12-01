@@ -1,0 +1,155 @@
+{
+  "dataset": "kosarak",
+  "n": 100000,
+  "requested": 100000,
+  "input": "inputs/kosarak_n100000.sets",
+  "input_sha256": "c55d468a01ce330267bd042ccc0578ea350eab01c725b95bc76dbe5828762c4f",
+  "source_sha256": "cb4270629d786207143bb3c4002c36aedc3824f55294c7b3d5538c8023cec314",
+  "distinct": false,
+  "sample_seed": 20261201,
+  "p": 7,
+  "q": 10,
+  "tau": 0.7,
+  "suite": "scale",
+  "workload": "kosarak_n100000_t7-10",
+  "plan": "full",
+  "rep": 2,
+  "contract": "retained-sorted",
+  "status": "complete",
+  "source_commit": "3722c056e5f0c60d12711597f9fef04f82ff0259",
+  "output_patch_sha256": "255628d82ff205cb0b2b22fbd588fb2dab7e2d3d86a59ea0f49af456ea6536d5",
+  "binary_sha256": "7b6333020c04f4fdf7640f55b8c95843294fa47cad3669bb07157da3e97e1b7c",
+  "timing": {
+    "build_time": 0.165544792,
+    "join_time": 1.394244791
+  },
+  "total_seconds": 1.559789583,
+  "subprocess_wall_seconds": 1.9137176249932963,
+  "result_count": 18462728,
+  "retained_output": {
+    "checksum_in_timing": false,
+    "count": 18462728,
+    "fnv1a64_le": 9129328115298250348,
+    "sorted": true
+  },
+  "peak_rss_bytes": 544456704,
+  "user_cpu_seconds": 1.833835,
+  "system_cpu_seconds": 0.053982999999999996,
+  "stderr": "",
+  "author_output": {
+    "dataset_statistics": {
+      "count": 100000
+    },
+    "global_statistics": {
+      "index_skips": 0,
+      "indexed_ratio": 3.0,
+      "join_verifications": 29068810,
+      "result_size": 18462728
+    },
+    "local_statistics": {
+      "palloc": {
+        "bandit_weights": 0.3859937873341214,
+        "description": {
+          "algorithm": "palloc",
+          "reduction": []
+        },
+        "index_skips": 0,
+        "indexed_ratio": 1.0,
+        "intermediary_sizes": [
+          8530617,
+          7264511
+        ],
+        "join_verifications": 8530617,
+        "reduction_cache": {
+          "probing_signature_cache_hitrate": null,
+          "probing_signature_cache_hits": 0,
+          "probing_signature_cache_misses": 0,
+          "reduction_cache_hitrate": null,
+          "reduction_cache_hits": 0,
+          "reduction_cache_misses": 0
+        },
+        "result_size": 7264511,
+        "selection_count": 1
+      },
+      "partition": {
+        "bandit_weights": 0.1226750661431455,
+        "description": {
+          "algorithm": "partition",
+          "reduction": []
+        },
+        "index_skips": 0,
+        "indexed_ratio": 1.0,
+        "intermediary_sizes": [
+          9178564,
+          2192939
+        ],
+        "join_verifications": 9178564,
+        "reduction_cache": {
+          "probing_signature_cache_hitrate": null,
+          "probing_signature_cache_hits": 0,
+          "probing_signature_cache_misses": 0,
+          "reduction_cache_hitrate": null,
+          "reduction_cache_hits": 0,
+          "reduction_cache_misses": 0
+        },
+        "result_size": 2192939,
+        "selection_count": 1
+      },
+      "prefix-signature": {
+        "bandit_weights": 0.782935023005796,
+        "description": {
+          "algorithm": "prefix-signature",
+          "reduction": []
+        },
+        "index_skips": 0,
+        "indexed_ratio": 1.0,
+        "intermediary_sizes": [
+          11359629,
+          9005278
+        ],
+        "join_verifications": 11359629,
+        "reduction_cache": {
+          "probing_signature_cache_hitrate": null,
+          "probing_signature_cache_hits": 0,
+          "probing_signature_cache_misses": 0,
+          "reduction_cache_hitrate": null,
+          "reduction_cache_hits": 0,
+          "reduction_cache_misses": 0
+        },
+        "result_size": 9005278,
+        "selection_count": 2
+      }
+    },
+    "meta": {
+      "build": {
+        "commit_sha1": "3722c056e5f0c60d12711597f9fef04f82ff0259+retained-output-v1",
+        "type": "statistics"
+      },
+      "dataset": "kosarak_n100000.sets",
+      "dataset_shuffled": false,
+      "dataset_truncated": 9223372036854775807,
+      "datatype": "set",
+      "date": {
+        "$date": "2026-12-01T20:08:07Z"
+      },
+      "label": "ASJ-v2",
+      "mode": "time-static",
+      "prefer_presorted": false,
+      "similarity": "jaccard",
+      "threshold": 0.7,
+      "timeslice": 0.2,
+      "warmup": false,
+      "warmup_flush_hwcache": false
+    },
+    "retained_output": {
+      "checksum_in_timing": false,
+      "count": 18462728,
+      "fnv1a64_le": 9129328115298250348,
+      "sorted": true
+    },
+    "timing": {
+      "build_time": 0.165544792,
+      "join_time": 1.394244791
+    }
+  }
+}

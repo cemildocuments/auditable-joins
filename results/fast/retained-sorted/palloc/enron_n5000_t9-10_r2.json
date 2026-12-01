@@ -1,0 +1,107 @@
+{
+  "dataset": "enron",
+  "n": 5000,
+  "requested": 5000,
+  "input": "inputs/enron_n5000.sets",
+  "input_sha256": "9c059ee591134cc05f222a5c74f5057ca9853e362be4b173f3bef7c92c63f482",
+  "source_sha256": "297a597aeab4e7bf489f5948b6b6adfd1e03e885cb31c5f11dd6e6c0f216ab25",
+  "distinct": false,
+  "sample_seed": 20261201,
+  "p": 9,
+  "q": 10,
+  "tau": 0.9,
+  "suite": "main",
+  "workload": "enron_n5000_t9-10",
+  "plan": "palloc",
+  "rep": 2,
+  "contract": "retained-sorted",
+  "status": "complete",
+  "source_commit": "3722c056e5f0c60d12711597f9fef04f82ff0259",
+  "output_patch_sha256": "255628d82ff205cb0b2b22fbd588fb2dab7e2d3d86a59ea0f49af456ea6536d5",
+  "binary_sha256": "7b6333020c04f4fdf7640f55b8c95843294fa47cad3669bb07157da3e97e1b7c",
+  "timing": {
+    "build_time": 0.023321709,
+    "join_time": 0.026074084
+  },
+  "total_seconds": 0.049395793,
+  "subprocess_wall_seconds": 0.14395141700515524,
+  "result_count": 633,
+  "retained_output": {
+    "checksum_in_timing": false,
+    "count": 633,
+    "fnv1a64_le": 17028101679529266770,
+    "sorted": true
+  },
+  "peak_rss_bytes": 46956544,
+  "user_cpu_seconds": 0.125171,
+  "system_cpu_seconds": 0.008839999999999999,
+  "stderr": "",
+  "author_output": {
+    "dataset_statistics": {
+      "count": 5000
+    },
+    "global_statistics": {
+      "index_skips": 0,
+      "indexed_ratio": 1.0,
+      "join_verifications": 667,
+      "result_size": 633
+    },
+    "local_statistics": {
+      "palloc": {
+        "bandit_weights": 59.000281189738075,
+        "description": {
+          "algorithm": "palloc",
+          "reduction": []
+        },
+        "index_skips": 0,
+        "indexed_ratio": 1.0,
+        "intermediary_sizes": [
+          667,
+          633
+        ],
+        "join_verifications": 667,
+        "reduction_cache": {
+          "probing_signature_cache_hitrate": null,
+          "probing_signature_cache_hits": 0,
+          "probing_signature_cache_misses": 0,
+          "reduction_cache_hitrate": null,
+          "reduction_cache_hits": 0,
+          "reduction_cache_misses": 0
+        },
+        "result_size": 633,
+        "selection_count": 1
+      }
+    },
+    "meta": {
+      "build": {
+        "commit_sha1": "3722c056e5f0c60d12711597f9fef04f82ff0259+retained-output-v1",
+        "type": "statistics"
+      },
+      "dataset": "enron_n5000.sets",
+      "dataset_shuffled": false,
+      "dataset_truncated": 9223372036854775807,
+      "datatype": "set",
+      "date": {
+        "$date": "2026-12-01T19:08:14Z"
+      },
+      "label": "ASJ-v2",
+      "mode": "time-static",
+      "prefer_presorted": false,
+      "similarity": "jaccard",
+      "threshold": 0.9,
+      "timeslice": 0.2,
+      "warmup": false,
+      "warmup_flush_hwcache": false
+    },
+    "retained_output": {
+      "checksum_in_timing": false,
+      "count": 633,
+      "fnv1a64_le": 17028101679529266770,
+      "sorted": true
+    },
+    "timing": {
+      "build_time": 0.023321709,
+      "join_time": 0.026074084
+    }
+  }
+}

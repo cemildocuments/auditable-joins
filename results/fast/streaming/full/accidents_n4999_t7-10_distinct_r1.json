@@ -1,0 +1,144 @@
+{
+  "dataset": "accidents",
+  "n": 4999,
+  "requested": 5000,
+  "input": "inputs/accidents_n4999_distinct.sets",
+  "input_sha256": "f2f50fa11ca82b2aafcbd52a9d23354c0e08729e35013fb527358cecfb611e19",
+  "source_sha256": "c2b3762e3f8f0ca241c35359b24e3015fd34ea241d09f94b42ae44ed42914726",
+  "distinct": true,
+  "sample_seed": 20261201,
+  "p": 7,
+  "q": 10,
+  "tau": 0.7,
+  "suite": "distinct",
+  "workload": "accidents_n4999_t7-10_distinct",
+  "plan": "full",
+  "rep": 1,
+  "contract": "streaming",
+  "status": "complete",
+  "source_commit": "3722c056e5f0c60d12711597f9fef04f82ff0259",
+  "output_patch_sha256": null,
+  "binary_sha256": "538eef295bce697df162903128c913d7621e2ea73072f2617874988ac270bcd2",
+  "timing": {
+    "build_time": 0.014944667,
+    "join_time": 0.384027375
+  },
+  "total_seconds": 0.398972042,
+  "subprocess_wall_seconds": 0.43895375001011416,
+  "result_count": 9526,
+  "retained_output": null,
+  "peak_rss_bytes": 19152896,
+  "user_cpu_seconds": 0.419334,
+  "system_cpu_seconds": 0.008904,
+  "stderr": "",
+  "author_output": {
+    "dataset_statistics": {
+      "count": 4999
+    },
+    "global_statistics": {
+      "index_skips": 0,
+      "indexed_ratio": 3.0,
+      "join_verifications": 4525268,
+      "result_size": 9526
+    },
+    "local_statistics": {
+      "palloc": {
+        "bandit_weights": 0.787552812674144,
+        "description": {
+          "algorithm": "palloc",
+          "reduction": []
+        },
+        "index_skips": 0,
+        "indexed_ratio": 1.0,
+        "intermediary_sizes": [
+          2012418,
+          5847
+        ],
+        "join_verifications": 2012418,
+        "reduction_cache": {
+          "probing_signature_cache_hitrate": null,
+          "probing_signature_cache_hits": 0,
+          "probing_signature_cache_misses": 0,
+          "reduction_cache_hitrate": null,
+          "reduction_cache_hits": 0,
+          "reduction_cache_misses": 0
+        },
+        "result_size": 5847,
+        "selection_count": 1
+      },
+      "partition": {
+        "bandit_weights": 0.3422792807445314,
+        "description": {
+          "algorithm": "partition",
+          "reduction": []
+        },
+        "index_skips": 0,
+        "indexed_ratio": 1.0,
+        "intermediary_sizes": [
+          2512850,
+          3679
+        ],
+        "join_verifications": 2512850,
+        "reduction_cache": {
+          "probing_signature_cache_hitrate": null,
+          "probing_signature_cache_hits": 0,
+          "probing_signature_cache_misses": 0,
+          "reduction_cache_hitrate": null,
+          "reduction_cache_hits": 0,
+          "reduction_cache_misses": 0
+        },
+        "result_size": 3679,
+        "selection_count": 1
+      },
+      "prefix-signature": {
+        "bandit_weights": null,
+        "description": {
+          "algorithm": "prefix-signature",
+          "reduction": []
+        },
+        "index_skips": 0,
+        "indexed_ratio": 1.0,
+        "intermediary_sizes": [
+          0,
+          0
+        ],
+        "join_verifications": 0,
+        "reduction_cache": {
+          "probing_signature_cache_hitrate": null,
+          "probing_signature_cache_hits": 0,
+          "probing_signature_cache_misses": 0,
+          "reduction_cache_hitrate": null,
+          "reduction_cache_hits": 0,
+          "reduction_cache_misses": 0
+        },
+        "result_size": 0,
+        "selection_count": 0
+      }
+    },
+    "meta": {
+      "build": {
+        "commit_sha1": "3722c056e5f0c60d12711597f9fef04f82ff0259",
+        "type": "statistics"
+      },
+      "dataset": "accidents_n4999_distinct.sets",
+      "dataset_shuffled": false,
+      "dataset_truncated": 9223372036854775807,
+      "datatype": "set",
+      "date": {
+        "$date": "2026-12-01T21:53:51Z"
+      },
+      "label": "ASJ-v2",
+      "mode": "time-static",
+      "prefer_presorted": false,
+      "similarity": "jaccard",
+      "threshold": 0.7,
+      "timeslice": 0.2,
+      "warmup": false,
+      "warmup_flush_hwcache": false
+    },
+    "timing": {
+      "build_time": 0.014944667,
+      "join_time": 0.384027375
+    }
+  }
+}

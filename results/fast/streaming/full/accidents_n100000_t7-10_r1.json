@@ -1,0 +1,144 @@
+{
+  "dataset": "accidents",
+  "n": 100000,
+  "requested": 100000,
+  "input": "inputs/accidents_n100000.sets",
+  "input_sha256": "b383ccd8564c7b124bb9b514545a73189ab1aa99944e8ca63e45469253b68e1a",
+  "source_sha256": "c2b3762e3f8f0ca241c35359b24e3015fd34ea241d09f94b42ae44ed42914726",
+  "distinct": false,
+  "sample_seed": 20261201,
+  "p": 7,
+  "q": 10,
+  "tau": 0.7,
+  "suite": "scale",
+  "workload": "accidents_n100000_t7-10",
+  "plan": "full",
+  "rep": 1,
+  "contract": "streaming",
+  "status": "complete",
+  "source_commit": "3722c056e5f0c60d12711597f9fef04f82ff0259",
+  "output_patch_sha256": null,
+  "binary_sha256": "538eef295bce697df162903128c913d7621e2ea73072f2617874988ac270bcd2",
+  "timing": {
+    "build_time": 0.239102667,
+    "join_time": 148.529450375
+  },
+  "total_seconds": 148.768553042,
+  "subprocess_wall_seconds": 149.1360962089966,
+  "result_count": 4138061,
+  "retained_output": null,
+  "peak_rss_bytes": 211009536,
+  "user_cpu_seconds": 148.405017,
+  "system_cpu_seconds": 0.675495,
+  "stderr": "",
+  "author_output": {
+    "dataset_statistics": {
+      "count": 100000
+    },
+    "global_statistics": {
+      "index_skips": 0,
+      "indexed_ratio": 3.0,
+      "join_verifications": 1296359315,
+      "result_size": 4138061
+    },
+    "local_statistics": {
+      "palloc": {
+        "bandit_weights": 0.0013012904086260161,
+        "description": {
+          "algorithm": "palloc",
+          "reduction": []
+        },
+        "index_skips": 0,
+        "indexed_ratio": 1.0,
+        "intermediary_sizes": [
+          1141599708,
+          3816780
+        ],
+        "join_verifications": 1141599708,
+        "reduction_cache": {
+          "probing_signature_cache_hitrate": null,
+          "probing_signature_cache_hits": 0,
+          "probing_signature_cache_misses": 0,
+          "reduction_cache_hitrate": null,
+          "reduction_cache_hits": 0,
+          "reduction_cache_misses": 0
+        },
+        "result_size": 3816780,
+        "selection_count": 640
+      },
+      "partition": {
+        "bandit_weights": 0.0004412572973942198,
+        "description": {
+          "algorithm": "partition",
+          "reduction": []
+        },
+        "index_skips": 0,
+        "indexed_ratio": 1.0,
+        "intermediary_sizes": [
+          13466219,
+          23764
+        ],
+        "join_verifications": 13466219,
+        "reduction_cache": {
+          "probing_signature_cache_hitrate": null,
+          "probing_signature_cache_hits": 0,
+          "probing_signature_cache_misses": 0,
+          "reduction_cache_hitrate": null,
+          "reduction_cache_hits": 0,
+          "reduction_cache_misses": 0
+        },
+        "result_size": 23764,
+        "selection_count": 8
+      },
+      "prefix-signature": {
+        "bandit_weights": 0.0010291286341919546,
+        "description": {
+          "algorithm": "prefix-signature",
+          "reduction": []
+        },
+        "index_skips": 0,
+        "indexed_ratio": 1.0,
+        "intermediary_sizes": [
+          141293388,
+          297517
+        ],
+        "join_verifications": 141293388,
+        "reduction_cache": {
+          "probing_signature_cache_hitrate": null,
+          "probing_signature_cache_hits": 0,
+          "probing_signature_cache_misses": 0,
+          "reduction_cache_hitrate": null,
+          "reduction_cache_hits": 0,
+          "reduction_cache_misses": 0
+        },
+        "result_size": 297517,
+        "selection_count": 51
+      }
+    },
+    "meta": {
+      "build": {
+        "commit_sha1": "3722c056e5f0c60d12711597f9fef04f82ff0259",
+        "type": "statistics"
+      },
+      "dataset": "accidents_n100000.sets",
+      "dataset_shuffled": false,
+      "dataset_truncated": 9223372036854775807,
+      "datatype": "set",
+      "date": {
+        "$date": "2026-12-01T22:09:06Z"
+      },
+      "label": "ASJ-v2",
+      "mode": "time-static",
+      "prefer_presorted": false,
+      "similarity": "jaccard",
+      "threshold": 0.7,
+      "timeslice": 0.2,
+      "warmup": false,
+      "warmup_flush_hwcache": false
+    },
+    "timing": {
+      "build_time": 0.239102667,
+      "join_time": 148.529450375
+    }
+  }
+}

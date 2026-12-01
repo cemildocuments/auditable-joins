@@ -1,0 +1,78 @@
+{
+  "policies": {
+    "alternating": {
+      "0.05": {
+        "worst_risk": 0.0,
+        "exact": "0"
+      },
+      "0.2": {
+        "worst_risk": 0.14285714285714285,
+        "exact": "1/7"
+      },
+      "0.5": {
+        "worst_risk": 0.4166666666666667,
+        "exact": "5/12"
+      }
+    },
+    "feedback": {
+      "0.05": {
+        "worst_risk": 0.02857142857142857,
+        "exact": "1/35"
+      },
+      "0.2": {
+        "worst_risk": 0.14285714285714285,
+        "exact": "1/7"
+      },
+      "0.5": {
+        "worst_risk": 0.34285714285714286,
+        "exact": "12/35"
+      }
+    },
+    "prefix_then_random": {
+      "0.05": {
+        "worst_risk": 0.0,
+        "exact": "0"
+      },
+      "0.2": {
+        "worst_risk": 0.1,
+        "exact": "1/10"
+      },
+      "0.5": {
+        "worst_risk": 0.3333333333333333,
+        "exact": "1/3"
+      }
+    },
+    "random_then_exact": {
+      "0.05": {
+        "worst_risk": 0.0,
+        "exact": "0"
+      },
+      "0.2": {
+        "worst_risk": 0.14285714285714285,
+        "exact": "1/7"
+      },
+      "0.5": {
+        "worst_risk": 0.3333333333333333,
+        "exact": "1/3"
+      }
+    },
+    "mostly_exact": {
+      "0.05": {
+        "worst_risk": 0.0,
+        "exact": "0"
+      },
+      "0.2": {
+        "worst_risk": 0.14285714285714285,
+        "exact": "1/7"
+      },
+      "0.5": {
+        "worst_risk": 0.3333333333333333,
+        "exact": "1/3"
+      }
+    }
+  },
+  "exact_population_policy_cases": 1270,
+  "paths": 128266,
+  "support_boundary_nodes": 100232,
+  "failures": 0
+}

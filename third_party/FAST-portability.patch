@@ -1,0 +1,68 @@
+diff --git a/src/CMakeLists.txt b/src/CMakeLists.txt
+index 0b7e792..9dfbc8d 100644
+--- a/src/CMakeLists.txt
++++ b/src/CMakeLists.txt
+@@ -36,14 +36,9 @@ find_package(absl CONFIG REQUIRED)
+ find_package(Boost REQUIRED OPTIONAL_COMPONENTS program_options)
+ find_package(nlohmann_json CONFIG REQUIRED)
+ 
+-ExternalProject_Add(tree-similarity
+-        GIT_REPOSITORY https://frosch.cosy.sbg.ac.at/dschmitt/tree-similarity.git
+-        GIT_TAG origin/master
+-        INSTALL_DIR external/tsim
+-        CMAKE_ARGS -DCMAKE_INSTALL_PREFIX=${CMAKE_BINARY_DIR}/external/tsim
+-)
+-ExternalProject_Get_property(tree-similarity INSTALL_DIR)
+-set(TREE_SIMILARITY_INCLUDE "${INSTALL_DIR}/include")
++# Local header-only dependency; preserves upstream algorithms.
++add_custom_target(tree-similarity)
++set(TREE_SIMILARITY_INCLUDE "${CMAKE_CURRENT_SOURCE_DIR}/../.deps/include")
+ 
+ # ExternalProject_Add(ankerl-unordered-dense
+ #        GIT_REPOSITORY https://github.com/martinus/unordered_dense.git
+@@ -110,3 +105,10 @@ target_compile_definitions(fast_dbg PRIVATE STATISTICS TIMING FAST_DEBUG)
+ 
+ get_target_property(compile_options fast_stats COMPILE_OPTIONS)
+ message(STATUS "Compile options: ${compile_options}")
++
++# Validation-only target: emits result row ids to stderr; not used for timings.
++add_executable(fast_test ${SOURCES})
++add_dependencies(fast_test tree-similarity)
++target_link_libraries(fast_test PRIVATE ${LINK_LIBS})
++target_include_directories(fast_test SYSTEM PRIVATE ${INCLUDE_LIBS})
++target_compile_definitions(fast_test PRIVATE STATISTICS TIMING FAST_TEST_PAIRS)
+diff --git a/src/join/timeslice_static.hh b/src/join/timeslice_static.hh
+index 90cf8d0..893ffe0 100644
+--- a/src/join/timeslice_static.hh
++++ b/src/join/timeslice_static.hh
+@@ -46,7 +46,16 @@ inline void evaluate_microbatch(types::Dataset& data,
+                         ipbatch,
+                         reduction_cache,
+                         plan_statistics);
+-  // types::print_result_pairs(std::cerr, handler.results, data);
++#ifdef FAST_TEST_PAIRS
++  std::visit([&](const auto& dataset) {
++    for (const auto& pair : handler.results) {
++      auto i = dataset.data[pair.first].id;
++      auto j = dataset.data[pair.second].id;
++      if (i > j) std::swap(i, j);
++      std::cerr << "PAIR\t" << i << "\t" << j << '\n';
++    }
++  }, data);
++#endif
+   plan_statistics.result_size.add(static_cast<int64_t>(handler.results.size()));
+   handler.results.clear();
+ }
+diff --git a/src/ontology/uct.hh b/src/ontology/uct.hh
+index 419551c..9478a79 100644
+--- a/src/ontology/uct.hh
++++ b/src/ontology/uct.hh
+@@ -173,7 +173,7 @@ public:
+ 
+ private:
+   // a reasonable estimated upper bound for avg. reward * sqrt(2)
+-  std::shared_ptr<UCTConfig> config = std::make_shared<UCTConfig>(std::sqrt(2) * 1e-2);
++  std::shared_ptr<UCTConfig> config = std::make_shared<UCTConfig>(UCTConfig{std::sqrt(2) * 1e-2});
+   UCTNode root{config};
+ };
+ 

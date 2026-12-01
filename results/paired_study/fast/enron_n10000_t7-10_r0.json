@@ -1,0 +1,111 @@
+{
+  "dataset": "enron",
+  "n": 10000,
+  "requested": 10000,
+  "input": "inputs/enron_n10000.sets",
+  "input_sha256": "49fbe240b0894bf9e2e1cda27a0add71940e60d5bdb8dac39251edbb1c19a503",
+  "source_sha256": "297a597aeab4e7bf489f5948b6b6adfd1e03e885cb31c5f11dd6e6c0f216ab25",
+  "distinct": false,
+  "sample_seed": 20261201,
+  "p": 7,
+  "q": 10,
+  "tau": 0.7,
+  "suite": "scale",
+  "workload": "enron_n10000_t7-10",
+  "plan": "partition",
+  "rep": 0,
+  "contract": "retained-sorted",
+  "phase": "paired-confirmation",
+  "source_commit": "3722c056e5f0c60d12711597f9fef04f82ff0259",
+  "binary_sha256": "7b6333020c04f4fdf7640f55b8c95843294fa47cad3669bb07157da3e97e1b7c",
+  "output_patch_sha256": "255628d82ff205cb0b2b22fbd588fb2dab7e2d3d86a59ea0f49af456ea6536d5",
+  "subprocess_wall_seconds": 0.2515314999909606,
+  "peak_rss_bytes": 42057728,
+  "user_cpu_seconds": 0.228685,
+  "system_cpu_seconds": 0.009108999999999999,
+  "stderr": "",
+  "expected_count": 4221,
+  "expected_fnv1a64_le": 12582354694646511118,
+  "status": "complete",
+  "timing": {
+    "build_time": 0.026096167,
+    "join_time": 0.08621375
+  },
+  "total_seconds": 0.11230991700000001,
+  "result_count": 4221,
+  "retained_output": {
+    "checksum_in_timing": false,
+    "count": 4221,
+    "fnv1a64_le": 12582354694646511118,
+    "sorted": true
+  },
+  "author_output": {
+    "dataset_statistics": {
+      "count": 10000
+    },
+    "global_statistics": {
+      "index_skips": 0,
+      "indexed_ratio": 1.0,
+      "join_verifications": 251561,
+      "result_size": 4221
+    },
+    "local_statistics": {
+      "partition": {
+        "bandit_weights": 5.394619299776744,
+        "description": {
+          "algorithm": "partition",
+          "reduction": []
+        },
+        "index_skips": 0,
+        "indexed_ratio": 1.0,
+        "intermediary_sizes": [
+          251561,
+          4221
+        ],
+        "join_verifications": 251561,
+        "reduction_cache": {
+          "probing_signature_cache_hitrate": null,
+          "probing_signature_cache_hits": 0,
+          "probing_signature_cache_misses": 0,
+          "reduction_cache_hitrate": null,
+          "reduction_cache_hits": 0,
+          "reduction_cache_misses": 0
+        },
+        "result_size": 4221,
+        "selection_count": 1
+      }
+    },
+    "meta": {
+      "build": {
+        "commit_sha1": "3722c056e5f0c60d12711597f9fef04f82ff0259+retained-output-v1",
+        "type": "statistics"
+      },
+      "dataset": "enron_n10000.sets",
+      "dataset_shuffled": false,
+      "dataset_truncated": 9223372036854775807,
+      "datatype": "set",
+      "date": {
+        "$date": "2026-12-01T21:16:38Z"
+      },
+      "label": "ASJ-v2-paired",
+      "mode": "time-static",
+      "prefer_presorted": false,
+      "similarity": "jaccard",
+      "threshold": 0.7,
+      "timeslice": 0.2,
+      "warmup": false,
+      "warmup_flush_hwcache": false
+    },
+    "retained_output": {
+      "checksum_in_timing": false,
+      "count": 4221,
+      "fnv1a64_le": 12582354694646511118,
+      "sorted": true
+    },
+    "timing": {
+      "build_time": 0.026096167,
+      "join_time": 0.08621375
+    }
+  },
+  "count_and_checksum_match": true
+}

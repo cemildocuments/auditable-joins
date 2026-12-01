@@ -1,0 +1,102 @@
+Retained-output FAST comparator
+
+Source and build
+https://github.com/DatabaseGroup/fast-similarity-evaluation
+Commit 3722c056e5f0c60d12711597f9fef04f82ff0259
+
+First follow ../FAST_BUILD.md, relative to this file, to obtain the pinned
+source, apply ../FAST-portability.patch, and build its dependencies. From the
+experiment project root, add the retained-output target:
+
+  cd third_party/fast-similarity-evaluation
+  git apply ../fast/FAST-retained-output.patch
+  .buildenv/bin/cmake -S src -B .build
+  .buildenv/bin/cmake --build .build --target fast_retained -j2
+  cd ../..
+
+The binaries are third_party/fast-similarity-evaluation/.build/bin/fast_retained
+and the original fast_stats target. Retention additions are guarded by
+FAST_RETAIN_RESULTS. The existing CMake cache retains the dependency paths
+configured according to ../FAST_BUILD.md.
+
+Output contract and provenance
+The variant appends verified original-row i*n+j identifiers, retains those
+unsigned 64-bit values, and sorts them before the join timer stops. Its final
+count and FNV-1a64 checksum are emitted after timing. Candidate generation,
+similarity verification, and UCT selection-policy code are unchanged. Storage
+work affects measured microbatch costs and can change the realized UCT choices.
+
+The executed local build used a copy of the pinned, portability-patched source
+and the same compiler and dependencies as the original build. Its generated
+metadata tag was 3722c056e5f0c60d12711597f9fef04f82ff0259+retained-output-v1.
+The driver records the base commit, output-patch checksum, and executable
+checksum separately. Rebuilding inside the pinned checkout can report the base
+commit without this local metadata suffix; the driver accepts both forms.
+
+Five native configurations
+portfolio: author-script prefix-signature plus Palloc configuration.
+prefix: prefix-signature only.
+palloc: deletion-enabled Palloc only.
+full: default prefix-signature, Palloc, and partition portfolio.
+partition: deletion-disabled partition filter only.
+
+Correctness commands, from the experiment project root
+After preparing the public datasets:
+
+  python third_party/fast/prepare_fixtures.py --data-dir data/prepared --out-dir data/fast-fixtures
+  python third_party/fast/validate_retained.py --binary third_party/fast-similarity-evaluation/.build/bin/fast_retained --fixtures data/fast-fixtures --output results/reproduced_native_validation.json --plans portfolio prefix palloc full partition
+
+This evaluates 11 fixtures, three thresholds, and five configurations: 165
+fixture-threshold-configuration combinations against rational brute force.
+The supplied validation files contain 99 checks for the first three settings
+and 66 for the two added settings; the earlier 33-check portfolio subset is
+also retained.
+
+Reproduce selection measurements
+All following commands are run from the experiment project root. Stop other
+experiment workers while measuring times. The five-configuration selection
+stage contains 50 workloads x five configurations x three fresh processes,
+or 750 native runs:
+
+  python third_party/fast/run_baselines.py --phase prepare --data-dir data/prepared --out-dir data/workloads
+  python third_party/fast/run_baselines.py --phase benchmark --out-dir data/workloads --binary third_party/fast-similarity-evaluation/.build/bin/fast_retained --contract retained-sorted --plans portfolio prefix palloc full partition --repetitions 3
+
+Regenerated selection measurements are written to
+  data/workloads/results/retained-sorted/<configuration>/
+The supplied selection measurements are stored in results/fast/retained-sorted.
+Both layouts are accepted through the paired driver's --fast-reference option.
+
+Reproduce the interleaved primary comparison
+The paired driver chooses the smallest complete three-run selection median for
+each workload, then interleaves fresh selected-FAST, ASJ, and two matched exact
+controls in one shuffled serial schedule. Selection cost is not charged to
+FAST. The matrix contains 600 fresh cases, including 150 native runs:
+
+  python run_paired_study.py --workload-dir data/workloads --fast-reference data/workloads/results --fast-binary third_party/fast-similarity-evaluation/.build/bin/fast_retained --out-dir results/reproduced_paired
+
+Use --fast-reference results/fast to use the supplied selection records.
+run_paired_fast.py is the portable single-case helper used by this schedule;
+it accepts both plain and compressed JSON references and checks input identity,
+exact output count, and sorted-pair checksum before accepting a fresh result.
+
+Reproduce streaming diagnostics
+The original executable consumes materialized microbatches. These separate
+300 runs cover the author-script and default portfolios on all 50 workloads:
+
+  python third_party/fast/run_baselines.py --phase benchmark --out-dir data/workloads --binary third_party/fast-similarity-evaluation/.build/bin/fast_stats --contract streaming --plans portfolio full --repetitions 3
+
+These files are written to data/workloads/results/streaming. Keep this study
+separate from the interleaved timing window. --resume skips existing recorded
+runs. Each timeout or failed run remains explicit in the results.
+
+Audit the saved native records
+The audit checks all 1,200 native records, required workload/configuration/
+repetition combinations, frozen selection-record hashes, source revision,
+timing sums, exact output counts, and retained-pair checksums:
+
+  python third_party/fast/audit_native_study.py --workload-dir data/workloads --selection-dir results/fast/retained-sorted --paired-dir results/paired_study --streaming-dir results/fast/streaming --output results/native_study_audit.json
+
+For regenerated runs, replace results/fast with data/workloads/results and
+results/paired_study with results/reproduced_paired. The audit reads both
+plain and compressed JSON. The fresh paired native records remain in the
+paired study directory and are not copied into the selection results.

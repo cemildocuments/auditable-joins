@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "population": 1000,
+  "positive_counts": [
+    0,
+    1,
+    5,
+    20,
+    100
+  ],
+  "orders": [
+    "shuffled",
+    "positives_first",
+    "positives_last"
+  ],
+  "paths_per_cell": 5000,
+  "production_validation_paths_per_cell": 200,
+  "master_seed": 20261201,
+  "random_batch": 5,
+  "exact_prefix_span": 20,
+  "delta": 0.05,
+  "atom_weight": 0.5,
+  "sampling": "Uniform without replacement among slots not already revealed; exact steps advance a fixed index prefix and skip previously sampled slots.",
+  "inspections": "After every nonempty random batch and every nonempty exact step, continuing until the full population has been revealed.",
+  "primary_event": "At least one inspection excludes the fixed true count from the two-sided confidence set (log e-value greater than log(1/delta) plus the production outward numerical tolerance).",
+  "comparison": "Invalid uniform-inference diagnostic: feed all exact and random observations into the ordinary without-replacement confidence sequence.",
+  "validation": "Replay the first prespecified paths in every cell through the production inference classes, compare direct true-count log evidence, and measure the actual running upper endpoint.",
+  "interval": "One-sided 95% Clopper-Pearson binomial upper confidence limit for each path-level exclusion rate.",
+  "seed_assignment": "SeedSequence([master_seed, cell_index]).generate_state(paths_per_cell, dtype=uint32); cell order is positive-count-major then population-order-minor."
+}

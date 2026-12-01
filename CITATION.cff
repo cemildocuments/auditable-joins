@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Please cite this software when using the implementation or experiment results."
+title: "Auditable Similarity Joins"
+type: software
+authors:
+  - name: "Anonymous research contributors"
+version: 2.0.0
+date-released: 2026-12-01
+license: MIT
+keywords:
+  - similarity joins
+  - recall certification
+  - finite-population sampling
+  - confidence sequences

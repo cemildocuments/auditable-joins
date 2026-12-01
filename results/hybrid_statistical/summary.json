@@ -1,0 +1,709 @@
+{
+  "protocol": {
+    "version": 1,
+    "population": 1000,
+    "positive_counts": [
+      0,
+      1,
+      5,
+      20,
+      100
+    ],
+    "orders": [
+      "shuffled",
+      "positives_first",
+      "positives_last"
+    ],
+    "paths_per_cell": 5000,
+    "production_validation_paths_per_cell": 200,
+    "master_seed": 20261201,
+    "random_batch": 5,
+    "exact_prefix_span": 20,
+    "delta": 0.05,
+    "atom_weight": 0.5,
+    "sampling": "Uniform without replacement among slots not already revealed; exact steps advance a fixed index prefix and skip previously sampled slots.",
+    "inspections": "After every nonempty random batch and every nonempty exact step, continuing until the full population has been revealed.",
+    "primary_event": "At least one inspection excludes the fixed true count from the two-sided confidence set (log e-value greater than log(1/delta) plus the production outward numerical tolerance).",
+    "comparison": "Invalid uniform-inference diagnostic: feed all exact and random observations into the ordinary without-replacement confidence sequence.",
+    "validation": "Replay the first prespecified paths in every cell through the production inference classes, compare direct true-count log evidence, and measure the actual running upper endpoint.",
+    "interval": "One-sided 95% Clopper-Pearson binomial upper confidence limit for each path-level exclusion rate.",
+    "seed_assignment": "SeedSequence([master_seed, cell_index]).generate_state(paths_per_cell, dtype=uint32); cell order is positive-count-major then population-order-minor."
+  },
+  "cells": [
+    {
+      "cell": 0,
+      "population": 1000,
+      "positive_count": 0,
+      "population_order": "shuffled",
+      "hybrid_two_sided": {
+        "events": 0,
+        "paths": 5000,
+        "rate": 0.0,
+        "one_sided_95pct_ucl": 0.0005989670023149134
+      },
+      "naive_uniform_two_sided": {
+        "events": 0,
+        "paths": 5000,
+        "rate": 0.0,
+        "one_sided_95pct_ucl": 0.0005989670023149134
+      },
+      "production_upper_subset": {
+        "hybrid": {
+          "events": 0,
+          "paths": 200,
+          "rate": 0.0,
+          "one_sided_95pct_ucl": 0.014867039231272056
+        },
+        "naive_uniform": {
+          "events": 0,
+          "paths": 200,
+          "rate": 0.0,
+          "one_sided_95pct_ucl": 0.014867039231272056
+        }
+      },
+      "max_production_log_evalue_absolute_error": {
+        "hybrid": 9.992007221626409e-16,
+        "naive_uniform": 5.094813460004843e-13
+      },
+      "random_draws_range": [
+        241,
+        250
+      ],
+      "inspection_count_range": [
+        96,
+        100
+      ],
+      "path_file": "N1000_M0_shuffled.npz"
+    },
+    {
+      "cell": 1,
+      "population": 1000,
+      "positive_count": 0,
+      "population_order": "positives_first",
+      "hybrid_two_sided": {
+        "events": 0,
+        "paths": 5000,
+        "rate": 0.0,
+        "one_sided_95pct_ucl": 0.0005989670023149134
+      },
+      "naive_uniform_two_sided": {
+        "events": 0,
+        "paths": 5000,
+        "rate": 0.0,
+        "one_sided_95pct_ucl": 0.0005989670023149134
+      },
+      "production_upper_subset": {
+        "hybrid": {
+          "events": 0,
+          "paths": 200,
+          "rate": 0.0,
+          "one_sided_95pct_ucl": 0.014867039231272056
+        },
+        "naive_uniform": {
+          "events": 0,
+          "paths": 200,
+          "rate": 0.0,
+          "one_sided_95pct_ucl": 0.014867039231272056
+        }
+      },
+      "max_production_log_evalue_absolute_error": {
+        "hybrid": 9.992007221626409e-16,
+        "naive_uniform": 5.094813460004843e-13
+      },
+      "random_draws_range": [
+        242,
+        250
+      ],
+      "inspection_count_range": [
+        96,
+        100
+      ],
+      "path_file": "N1000_M0_positives_first.npz"
+    },
+    {
+      "cell": 2,
+      "population": 1000,
+      "positive_count": 0,
+      "population_order": "positives_last",
+      "hybrid_two_sided": {
+        "events": 0,
+        "paths": 5000,
+        "rate": 0.0,
+        "one_sided_95pct_ucl": 0.0005989670023149134
+      },
+      "naive_uniform_two_sided": {
+        "events": 0,
+        "paths": 5000,
+        "rate": 0.0,
+        "one_sided_95pct_ucl": 0.0005989670023149134
+      },
+      "production_upper_subset": {
+        "hybrid": {
+          "events": 0,
+          "paths": 200,
+          "rate": 0.0,
+          "one_sided_95pct_ucl": 0.014867039231272056
+        },
+        "naive_uniform": {
+          "events": 0,
+          "paths": 200,
+          "rate": 0.0,
+          "one_sided_95pct_ucl": 0.014867039231272056
+        }
+      },
+      "max_production_log_evalue_absolute_error": {
+        "hybrid": 9.992007221626409e-16,
+        "naive_uniform": 5.094813460004843e-13
+      },
+      "random_draws_range": [
+        241,
+        250
+      ],
+      "inspection_count_range": [
+        96,
+        100
+      ],
+      "path_file": "N1000_M0_positives_last.npz"
+    },
+    {
+      "cell": 3,
+      "population": 1000,
+      "positive_count": 1,
+      "population_order": "shuffled",
+      "hybrid_two_sided": {
+        "events": 0,
+        "paths": 5000,
+        "rate": 0.0,
+        "one_sided_95pct_ucl": 0.0005989670023149134
+      },
+      "naive_uniform_two_sided": {
+        "events": 108,
+        "paths": 5000,
+        "rate": 0.0216,
+        "one_sided_95pct_ucl": 0.02529680464834243
+      },
+      "production_upper_subset": {
+        "hybrid": {
+          "events": 0,
+          "paths": 200,
+          "rate": 0.0,
+          "one_sided_95pct_ucl": 0.014867039231272056
+        },
+        "naive_uniform": {
+          "events": 4,
+          "paths": 200,
+          "rate": 0.02,
+          "one_sided_95pct_ucl": 0.045180414994718726
+        }
+      },
+      "max_production_log_evalue_absolute_error": {
+        "hybrid": 1.2542855643005169e-11,
+        "naive_uniform": 3.2382985182266566e-12
+      },
+      "random_draws_range": [
+        241,
+        250
+      ],
+      "inspection_count_range": [
+        96,
+        100
+      ],
+      "path_file": "N1000_M1_shuffled.npz"
+    },
+    {
+      "cell": 4,
+      "population": 1000,
+      "positive_count": 1,
+      "population_order": "positives_first",
+      "hybrid_two_sided": {
+        "events": 0,
+        "paths": 5000,
+        "rate": 0.0,
+        "one_sided_95pct_ucl": 0.0005989670023149134
+      },
+      "naive_uniform_two_sided": {
+        "events": 0,
+        "paths": 5000,
+        "rate": 0.0,
+        "one_sided_95pct_ucl": 0.0005989670023149134
+      },
+      "production_upper_subset": {
+        "hybrid": {
+          "events": 0,
+          "paths": 200,
+          "rate": 0.0,
+          "one_sided_95pct_ucl": 0.014867039231272056
+        },
+        "naive_uniform": {
+          "events": 0,
+          "paths": 200,
+          "rate": 0.0,
+          "one_sided_95pct_ucl": 0.014867039231272056
+        }
+      },
+      "max_production_log_evalue_absolute_error": {
+        "hybrid": 2.19912976717751e-12,
+        "naive_uniform": 3.2382985182266566e-12
+      },
+      "random_draws_range": [
+        241,
+        250
+      ],
+      "inspection_count_range": [
+        96,
+        100
+      ],
+      "path_file": "N1000_M1_positives_first.npz"
+    },
+    {
+      "cell": 5,
+      "population": 1000,
+      "positive_count": 1,
+      "population_order": "positives_last",
+      "hybrid_two_sided": {
+        "events": 1,
+        "paths": 5000,
+        "rate": 0.0002,
+        "one_sided_95pct_ucl": 0.000948417770004379
+      },
+      "naive_uniform_two_sided": {
+        "events": 1661,
+        "paths": 5000,
+        "rate": 0.3322,
+        "one_sided_95pct_ucl": 0.34332693614994486
+      },
+      "production_upper_subset": {
+        "hybrid": {
+          "events": 0,
+          "paths": 200,
+          "rate": 0.0,
+          "one_sided_95pct_ucl": 0.014867039231272056
+        },
+        "naive_uniform": {
+          "events": 59,
+          "paths": 200,
+          "rate": 0.295,
+          "one_sided_95pct_ucl": 0.35260361527993417
+        }
+      },
+      "max_production_log_evalue_absolute_error": {
+        "hybrid": 1.2346568212251441e-11,
+        "naive_uniform": 3.2382985182266566e-12
+      },
+      "random_draws_range": [
+        242,
+        250
+      ],
+      "inspection_count_range": [
+        96,
+        100
+      ],
+      "path_file": "N1000_M1_positives_last.npz"
+    },
+    {
+      "cell": 6,
+      "population": 1000,
+      "positive_count": 5,
+      "population_order": "shuffled",
+      "hybrid_two_sided": {
+        "events": 14,
+        "paths": 5000,
+        "rate": 0.0028,
+        "one_sided_95pct_ucl": 0.004373844634511962
+      },
+      "naive_uniform_two_sided": {
+        "events": 121,
+        "paths": 5000,
+        "rate": 0.0242,
+        "one_sided_95pct_ucl": 0.028087952081941557
+      },
+      "production_upper_subset": {
+        "hybrid": {
+          "events": 2,
+          "paths": 200,
+          "rate": 0.01,
+          "one_sided_95pct_ucl": 0.031142599414083726
+        },
+        "naive_uniform": {
+          "events": 4,
+          "paths": 200,
+          "rate": 0.02,
+          "one_sided_95pct_ucl": 0.045180414994718726
+        }
+      },
+      "max_production_log_evalue_absolute_error": {
+        "hybrid": 1.3166023826727269e-11,
+        "naive_uniform": 3.2365221613872563e-12
+      },
+      "random_draws_range": [
+        241,
+        250
+      ],
+      "inspection_count_range": [
+        96,
+        100
+      ],
+      "path_file": "N1000_M5_shuffled.npz"
+    },
+    {
+      "cell": 7,
+      "population": 1000,
+      "positive_count": 5,
+      "population_order": "positives_first",
+      "hybrid_two_sided": {
+        "events": 0,
+        "paths": 5000,
+        "rate": 0.0,
+        "one_sided_95pct_ucl": 0.0005989670023149134
+      },
+      "naive_uniform_two_sided": {
+        "events": 5000,
+        "paths": 5000,
+        "rate": 1.0,
+        "one_sided_95pct_ucl": 1.0
+      },
+      "production_upper_subset": {
+        "hybrid": {
+          "events": 0,
+          "paths": 200,
+          "rate": 0.0,
+          "one_sided_95pct_ucl": 0.014867039231272056
+        },
+        "naive_uniform": {
+          "events": 0,
+          "paths": 200,
+          "rate": 0.0,
+          "one_sided_95pct_ucl": 0.014867039231272056
+        }
+      },
+      "max_production_log_evalue_absolute_error": {
+        "hybrid": 1.6786572132332367e-12,
+        "naive_uniform": 2.5011104298755527e-12
+      },
+      "random_draws_range": [
+        242,
+        250
+      ],
+      "inspection_count_range": [
+        96,
+        100
+      ],
+      "path_file": "N1000_M5_positives_first.npz"
+    },
+    {
+      "cell": 8,
+      "population": 1000,
+      "positive_count": 5,
+      "population_order": "positives_last",
+      "hybrid_two_sided": {
+        "events": 101,
+        "paths": 5000,
+        "rate": 0.0202,
+        "one_sided_95pct_ucl": 0.023788759385948988
+      },
+      "naive_uniform_two_sided": {
+        "events": 2530,
+        "paths": 5000,
+        "rate": 0.506,
+        "one_sided_95pct_ucl": 0.5177252452166793
+      },
+      "production_upper_subset": {
+        "hybrid": {
+          "events": 3,
+          "paths": 200,
+          "rate": 0.015,
+          "one_sided_95pct_ucl": 0.03830970849856934
+        },
+        "naive_uniform": {
+          "events": 107,
+          "paths": 200,
+          "rate": 0.535,
+          "one_sided_95pct_ucl": 0.5948258538821611
+        }
+      },
+      "max_production_log_evalue_absolute_error": {
+        "hybrid": 1.0546230555519287e-11,
+        "naive_uniform": 3.3519853559482726e-12
+      },
+      "random_draws_range": [
+        241,
+        250
+      ],
+      "inspection_count_range": [
+        96,
+        100
+      ],
+      "path_file": "N1000_M5_positives_last.npz"
+    },
+    {
+      "cell": 9,
+      "population": 1000,
+      "positive_count": 20,
+      "population_order": "shuffled",
+      "hybrid_two_sided": {
+        "events": 131,
+        "paths": 5000,
+        "rate": 0.0262,
+        "one_sided_95pct_ucl": 0.030227575833235733
+      },
+      "naive_uniform_two_sided": {
+        "events": 124,
+        "paths": 5000,
+        "rate": 0.0248,
+        "one_sided_95pct_ucl": 0.028730473121218802
+      },
+      "production_upper_subset": {
+        "hybrid": {
+          "events": 4,
+          "paths": 200,
+          "rate": 0.02,
+          "one_sided_95pct_ucl": 0.045180414994718726
+        },
+        "naive_uniform": {
+          "events": 3,
+          "paths": 200,
+          "rate": 0.015,
+          "one_sided_95pct_ucl": 0.03830970849856934
+        }
+      },
+      "max_production_log_evalue_absolute_error": {
+        "hybrid": 8.428813202954188e-12,
+        "naive_uniform": 3.3502089991088724e-12
+      },
+      "random_draws_range": [
+        241,
+        250
+      ],
+      "inspection_count_range": [
+        96,
+        100
+      ],
+      "path_file": "N1000_M20_shuffled.npz"
+    },
+    {
+      "cell": 10,
+      "population": 1000,
+      "positive_count": 20,
+      "population_order": "positives_first",
+      "hybrid_two_sided": {
+        "events": 26,
+        "paths": 5000,
+        "rate": 0.0052,
+        "one_sided_95pct_ucl": 0.0072080470636214505
+      },
+      "naive_uniform_two_sided": {
+        "events": 5000,
+        "paths": 5000,
+        "rate": 1.0,
+        "one_sided_95pct_ucl": 1.0
+      },
+      "production_upper_subset": {
+        "hybrid": {
+          "events": 0,
+          "paths": 200,
+          "rate": 0.0,
+          "one_sided_95pct_ucl": 0.014867039231272056
+        },
+        "naive_uniform": {
+          "events": 0,
+          "paths": 200,
+          "rate": 0.0,
+          "one_sided_95pct_ucl": 0.014867039231272056
+        }
+      },
+      "max_production_log_evalue_absolute_error": {
+        "hybrid": 9.841016890277388e-13,
+        "naive_uniform": 3.126388037344441e-12
+      },
+      "random_draws_range": [
+        241,
+        250
+      ],
+      "inspection_count_range": [
+        96,
+        100
+      ],
+      "path_file": "N1000_M20_positives_first.npz"
+    },
+    {
+      "cell": 11,
+      "population": 1000,
+      "positive_count": 20,
+      "population_order": "positives_last",
+      "hybrid_two_sided": {
+        "events": 145,
+        "paths": 5000,
+        "rate": 0.029,
+        "one_sided_95pct_ucl": 0.033213657372609555
+      },
+      "naive_uniform_two_sided": {
+        "events": 4916,
+        "paths": 5000,
+        "rate": 0.9832,
+        "one_sided_95pct_ucl": 0.9860783105450328
+      },
+      "production_upper_subset": {
+        "hybrid": {
+          "events": 7,
+          "paths": 200,
+          "rate": 0.035,
+          "one_sided_95pct_ucl": 0.06473252213684852
+        },
+        "naive_uniform": {
+          "events": 199,
+          "paths": 200,
+          "rate": 0.995,
+          "one_sided_95pct_ucl": 0.9997435664127765
+        }
+      },
+      "max_production_log_evalue_absolute_error": {
+        "hybrid": 9.137579581874888e-12,
+        "naive_uniform": 3.751665644813329e-12
+      },
+      "random_draws_range": [
+        241,
+        250
+      ],
+      "inspection_count_range": [
+        96,
+        100
+      ],
+      "path_file": "N1000_M20_positives_last.npz"
+    },
+    {
+      "cell": 12,
+      "population": 1000,
+      "positive_count": 100,
+      "population_order": "shuffled",
+      "hybrid_two_sided": {
+        "events": 140,
+        "paths": 5000,
+        "rate": 0.028,
+        "one_sided_95pct_ucl": 0.03214837308593734
+      },
+      "naive_uniform_two_sided": {
+        "events": 42,
+        "paths": 5000,
+        "rate": 0.0084,
+        "one_sided_95pct_ucl": 0.010851383916341977
+      },
+      "production_upper_subset": {
+        "hybrid": {
+          "events": 7,
+          "paths": 200,
+          "rate": 0.035,
+          "one_sided_95pct_ucl": 0.06473252213684852
+        },
+        "naive_uniform": {
+          "events": 1,
+          "paths": 200,
+          "rate": 0.005,
+          "one_sided_95pct_ucl": 0.023498470434950704
+        }
+      },
+      "max_production_log_evalue_absolute_error": {
+        "hybrid": 1.3251622021925868e-11,
+        "naive_uniform": 3.694822225952521e-12
+      },
+      "random_draws_range": [
+        241,
+        250
+      ],
+      "inspection_count_range": [
+        96,
+        100
+      ],
+      "path_file": "N1000_M100_shuffled.npz"
+    },
+    {
+      "cell": 13,
+      "population": 1000,
+      "positive_count": 100,
+      "population_order": "positives_first",
+      "hybrid_two_sided": {
+        "events": 13,
+        "paths": 5000,
+        "rate": 0.0026,
+        "one_sided_95pct_ucl": 0.004130543586169094
+      },
+      "naive_uniform_two_sided": {
+        "events": 5000,
+        "paths": 5000,
+        "rate": 1.0,
+        "one_sided_95pct_ucl": 1.0
+      },
+      "production_upper_subset": {
+        "hybrid": {
+          "events": 0,
+          "paths": 200,
+          "rate": 0.0,
+          "one_sided_95pct_ucl": 0.014867039231272056
+        },
+        "naive_uniform": {
+          "events": 0,
+          "paths": 200,
+          "rate": 0.0,
+          "one_sided_95pct_ucl": 0.014867039231272056
+        }
+      },
+      "max_production_log_evalue_absolute_error": {
+        "hybrid": 4.4142467459096224e-12,
+        "naive_uniform": 2.9558577807620168e-12
+      },
+      "random_draws_range": [
+        241,
+        250
+      ],
+      "inspection_count_range": [
+        96,
+        100
+      ],
+      "path_file": "N1000_M100_positives_first.npz"
+    },
+    {
+      "cell": 14,
+      "population": 1000,
+      "positive_count": 100,
+      "population_order": "positives_last",
+      "hybrid_two_sided": {
+        "events": 103,
+        "paths": 5000,
+        "rate": 0.0206,
+        "one_sided_95pct_ucl": 0.02422002542939476
+      },
+      "naive_uniform_two_sided": {
+        "events": 5000,
+        "paths": 5000,
+        "rate": 1.0,
+        "one_sided_95pct_ucl": 1.0
+      },
+      "production_upper_subset": {
+        "hybrid": {
+          "events": 4,
+          "paths": 200,
+          "rate": 0.02,
+          "one_sided_95pct_ucl": 0.045180414994718726
+        },
+        "naive_uniform": {
+          "events": 200,
+          "paths": 200,
+          "rate": 1.0,
+          "one_sided_95pct_ucl": 1.0
+        }
+      },
+      "max_production_log_evalue_absolute_error": {
+        "hybrid": 1.4587442365154857e-11,
+        "naive_uniform": 3.922195901395753e-12
+      },
+      "random_draws_range": [
+        241,
+        250
+      ],
+      "inspection_count_range": [
+        97,
+        100
+      ],
+      "path_file": "N1000_M100_positives_last.npz"
+    }
+  ]
+}

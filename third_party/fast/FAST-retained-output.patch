@@ -1,0 +1,78 @@
+--- a/src/join/timeslice_static.hh
++++ b/src/join/timeslice_static.hh
+@@ -9,6 +9,11 @@
+ #include "execution_cache.hh"
+ 
+ namespace join {
++
++#ifdef FAST_RETAIN_RESULTS
++// Output-contract variant: retain original-row pair identifiers and sort them.
++inline std::vector<uint64_t> retained_pair_ids;
++#endif
+ 
+ inline void evaluate_microbatch(types::Dataset& data,
+                                 similarity::Similarity& similarity,
+@@ -56,6 +61,17 @@
+     }
+   }, data);
+ #endif
++#ifdef FAST_RETAIN_RESULTS
++  std::visit([&](const auto& dataset) {
++    const uint64_t n = dataset.data.size();
++    for (const auto& pair : handler.results) {
++      uint64_t i = dataset.data[pair.first].id;
++      uint64_t j = dataset.data[pair.second].id;
++      if (i > j) std::swap(i, j);
++      retained_pair_ids.push_back(i * n + j);
++    }
++  }, data);
++#endif
+   plan_statistics.result_size.add(static_cast<int64_t>(handler.results.size()));
+   handler.results.clear();
+ }
+@@ -224,6 +240,9 @@
+ 
+     uct.update(action, reward, time_required / timeslice);
+   }
++#ifdef FAST_RETAIN_RESULTS
++  std::sort(retained_pair_ids.begin(), retained_pair_ids.end());
++#endif
+   timing.join_time.stop();
+ 
+   uct.for_each_action(
+--- a/src/cmdline/cmdline.cc
++++ b/src/cmdline/cmdline.cc
+@@ -343,6 +343,20 @@
+   result["global_statistics"] = global_statistics->to_json();
+   result["timing"] = timing->to_json();
+ 
++#ifdef FAST_RETAIN_RESULTS
++  // Checksum is outside the algorithm timer, as in the Python runner.
++  uint64_t checksum = UINT64_C(14695981039346656037);
++  for (uint64_t pair : join::retained_pair_ids) {
++    for (int byte = 0; byte < 8; ++byte) {
++      checksum ^= (pair >> (8 * byte)) & UINT64_C(255);
++      checksum *= UINT64_C(1099511628211);
++    }
++  }
++  result["retained_output"] = {{"count", join::retained_pair_ids.size()},
++                               {"fnv1a64_le", checksum},
++                               {"sorted", true},
++                               {"checksum_in_timing", false}};
++#endif
+   std::cout << result.dump(4) << std::endl;
+ 
+   return 0;
+--- a/src/CMakeLists.txt
++++ b/src/CMakeLists.txt
+@@ -112,3 +112,10 @@
+ target_link_libraries(fast_test PRIVATE ${LINK_LIBS})
+ target_include_directories(fast_test SYSTEM PRIVATE ${INCLUDE_LIBS})
+ target_compile_definitions(fast_test PRIVATE STATISTICS TIMING FAST_TEST_PAIRS)
++
++# Output-contract benchmark; candidate generation and verification unchanged.
++add_executable(fast_retained ${SOURCES})
++add_dependencies(fast_retained tree-similarity)
++target_link_libraries(fast_retained PRIVATE ${LINK_LIBS})
++target_include_directories(fast_retained SYSTEM PRIVATE ${INCLUDE_LIBS})
++target_compile_definitions(fast_retained PRIVATE STATISTICS TIMING FAST_RETAIN_RESULTS)

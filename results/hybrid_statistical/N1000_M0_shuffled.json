@@ -1,0 +1,45 @@
+{
+  "cell": 0,
+  "population": 1000,
+  "positive_count": 0,
+  "population_order": "shuffled",
+  "hybrid_two_sided": {
+    "events": 0,
+    "paths": 5000,
+    "rate": 0.0,
+    "one_sided_95pct_ucl": 0.0005989670023149134
+  },
+  "naive_uniform_two_sided": {
+    "events": 0,
+    "paths": 5000,
+    "rate": 0.0,
+    "one_sided_95pct_ucl": 0.0005989670023149134
+  },
+  "production_upper_subset": {
+    "hybrid": {
+      "events": 0,
+      "paths": 200,
+      "rate": 0.0,
+      "one_sided_95pct_ucl": 0.014867039231272056
+    },
+    "naive_uniform": {
+      "events": 0,
+      "paths": 200,
+      "rate": 0.0,
+      "one_sided_95pct_ucl": 0.014867039231272056
+    }
+  },
+  "max_production_log_evalue_absolute_error": {
+    "hybrid": 9.992007221626409e-16,
+    "naive_uniform": 5.094813460004843e-13
+  },
+  "random_draws_range": [
+    241,
+    250
+  ],
+  "inspection_count_range": [
+    96,
+    100
+  ],
+  "path_file": "N1000_M0_shuffled.npz"
+}

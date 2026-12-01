@@ -1,0 +1,297 @@
+{
+  "retained_runs": 750,
+  "workload_configurations": 50,
+  "native_settings": 5,
+  "failed": 0,
+  "cross_plan_count_errors": {},
+  "cross_plan_checksum_errors": {},
+  "v1_exact_count_checks": [
+    {
+      "workload": "retail_n5000_t9-10",
+      "native_counts": [
+        2319
+      ],
+      "reference_count": 2319,
+      "passed": true
+    },
+    {
+      "workload": "enron_n5000_t5-10",
+      "native_counts": [
+        2232
+      ],
+      "reference_count": 2232,
+      "passed": true
+    },
+    {
+      "workload": "kosarak_n5000_t7-10",
+      "native_counts": [
+        45093
+      ],
+      "reference_count": 45093,
+      "passed": true
+    },
+    {
+      "workload": "nips_n1500_t9-10",
+      "native_counts": [
+        0
+      ],
+      "reference_count": 0,
+      "passed": true
+    },
+    {
+      "workload": "kos_n3430_t5-10",
+      "native_counts": [
+        7675
+      ],
+      "reference_count": 7675,
+      "passed": true
+    },
+    {
+      "workload": "pumsb_n5000_t9-10",
+      "native_counts": [
+        4555
+      ],
+      "reference_count": 4555,
+      "passed": true
+    },
+    {
+      "workload": "online_retail_n5000_t9-10",
+      "native_counts": [
+        299
+      ],
+      "reference_count": 299,
+      "passed": true
+    },
+    {
+      "workload": "kos_n3430_t7-10",
+      "native_counts": [
+        1127
+      ],
+      "reference_count": 1127,
+      "passed": true
+    },
+    {
+      "workload": "accidents_n5000_t9-10",
+      "native_counts": [
+        6
+      ],
+      "reference_count": 6,
+      "passed": true
+    },
+    {
+      "workload": "enron_n5000_t7-10",
+      "native_counts": [
+        1025
+      ],
+      "reference_count": 1025,
+      "passed": true
+    },
+    {
+      "workload": "kosarak_n5000_t5-10",
+      "native_counts": [
+        335186
+      ],
+      "reference_count": 335186,
+      "passed": true
+    },
+    {
+      "workload": "retail_n5000_t7-10",
+      "native_counts": [
+        2516
+      ],
+      "reference_count": 2516,
+      "passed": true
+    },
+    {
+      "workload": "kosarak_n5000_t9-10",
+      "native_counts": [
+        39874
+      ],
+      "reference_count": 39874,
+      "passed": true
+    },
+    {
+      "workload": "pumsb_n5000_t7-10",
+      "native_counts": [
+        569839
+      ],
+      "reference_count": 569839,
+      "passed": true
+    },
+    {
+      "workload": "nips_n1500_t7-10",
+      "native_counts": [
+        0
+      ],
+      "reference_count": 0,
+      "passed": true
+    },
+    {
+      "workload": "online_retail_n5000_t7-10",
+      "native_counts": [
+        342
+      ],
+      "reference_count": 342,
+      "passed": true
+    },
+    {
+      "workload": "accidents_n5000_t5-10",
+      "native_counts": [
+        1180758
+      ],
+      "reference_count": 1180758,
+      "passed": true
+    },
+    {
+      "workload": "pumsb_n5000_t5-10",
+      "native_counts": [
+        2649924
+      ],
+      "reference_count": 2649924,
+      "passed": true
+    },
+    {
+      "workload": "kos_n3430_t9-10",
+      "native_counts": [
+        40
+      ],
+      "reference_count": 40,
+      "passed": true
+    },
+    {
+      "workload": "nips_n1500_t5-10",
+      "native_counts": [
+        1
+      ],
+      "reference_count": 1,
+      "passed": true
+    },
+    {
+      "workload": "accidents_n5000_t7-10",
+      "native_counts": [
+        9609
+      ],
+      "reference_count": 9609,
+      "passed": true
+    },
+    {
+      "workload": "online_retail_n5000_t5-10",
+      "native_counts": [
+        882
+      ],
+      "reference_count": 882,
+      "passed": true
+    },
+    {
+      "workload": "enron_n5000_t9-10",
+      "native_counts": [
+        633
+      ],
+      "reference_count": 633,
+      "passed": true
+    },
+    {
+      "workload": "retail_n5000_t5-10",
+      "native_counts": [
+        18887
+      ],
+      "reference_count": 18887,
+      "passed": true
+    },
+    {
+      "workload": "retail_n20000_t7-10",
+      "native_counts": [
+        29433
+      ],
+      "reference_count": 29433,
+      "passed": true
+    },
+    {
+      "workload": "enron_n39861_t7-10",
+      "native_counts": [
+        86934
+      ],
+      "reference_count": 86934,
+      "passed": true
+    },
+    {
+      "workload": "enron_n20000_t7-10",
+      "native_counts": [
+        19973
+      ],
+      "reference_count": 19973,
+      "passed": true
+    },
+    {
+      "workload": "retail_n50000_t7-10",
+      "native_counts": [
+        182976
+      ],
+      "reference_count": 182976,
+      "passed": true
+    },
+    {
+      "workload": "retail_n10000_t7-10",
+      "native_counts": [
+        8376
+      ],
+      "reference_count": 8376,
+      "passed": true
+    },
+    {
+      "workload": "enron_n10000_t7-10",
+      "native_counts": [
+        4221
+      ],
+      "reference_count": 4221,
+      "passed": true
+    },
+    {
+      "workload": "kosarak_n10000_t7-10",
+      "native_counts": [
+        170776
+      ],
+      "reference_count": 170776,
+      "passed": true
+    },
+    {
+      "workload": "kosarak_n100000_t7-10",
+      "native_counts": [
+        18462728
+      ],
+      "reference_count": 18462728,
+      "passed": true
+    },
+    {
+      "workload": "kosarak_n20000_t7-10",
+      "native_counts": [
+        780442
+      ],
+      "reference_count": 780442,
+      "passed": true
+    },
+    {
+      "workload": "kosarak_n50000_t7-10",
+      "native_counts": [
+        4775420
+      ],
+      "reference_count": 4775420,
+      "passed": true
+    },
+    {
+      "workload": "retail_n88162_t7-10",
+      "native_counts": [
+        609104
+      ],
+      "reference_count": 609104,
+      "passed": true
+    }
+  ],
+  "max_peak_rss_gib": 0.9426422119140625,
+  "selection_winners": {
+    "full": 2,
+    "palloc": 8,
+    "prefix": 22,
+    "partition": 18
+  }
+}

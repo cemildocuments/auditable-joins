@@ -1,0 +1,144 @@
+{
+  "dataset": "kosarak",
+  "n": 20000,
+  "requested": 20000,
+  "input": "inputs/kosarak_n20000.sets",
+  "input_sha256": "f892ef028221217f79fbb14c56e3b9d517e8c79a8d07d20c776d654eb9b2b878",
+  "source_sha256": "cb4270629d786207143bb3c4002c36aedc3824f55294c7b3d5538c8023cec314",
+  "distinct": false,
+  "sample_seed": 20261201,
+  "p": 7,
+  "q": 10,
+  "tau": 0.7,
+  "suite": "scale",
+  "workload": "kosarak_n20000_t7-10",
+  "plan": "full",
+  "rep": 1,
+  "contract": "streaming",
+  "status": "complete",
+  "source_commit": "3722c056e5f0c60d12711597f9fef04f82ff0259",
+  "output_patch_sha256": null,
+  "binary_sha256": "538eef295bce697df162903128c913d7621e2ea73072f2617874988ac270bcd2",
+  "timing": {
+    "build_time": 0.028541,
+    "join_time": 0.068630833
+  },
+  "total_seconds": 0.097171833,
+  "subprocess_wall_seconds": 0.163284875015961,
+  "result_count": 780442,
+  "retained_output": null,
+  "peak_rss_bytes": 33652736,
+  "user_cpu_seconds": 0.135154,
+  "system_cpu_seconds": 0.0072829999999999995,
+  "stderr": "",
+  "author_output": {
+    "dataset_statistics": {
+      "count": 20000
+    },
+    "global_statistics": {
+      "index_skips": 0,
+      "indexed_ratio": 3.0,
+      "join_verifications": 3040663,
+      "result_size": 780442
+    },
+    "local_statistics": {
+      "palloc": {
+        "bandit_weights": null,
+        "description": {
+          "algorithm": "palloc",
+          "reduction": []
+        },
+        "index_skips": 0,
+        "indexed_ratio": 1.0,
+        "intermediary_sizes": [
+          0,
+          0
+        ],
+        "join_verifications": 0,
+        "reduction_cache": {
+          "probing_signature_cache_hitrate": null,
+          "probing_signature_cache_hits": 0,
+          "probing_signature_cache_misses": 0,
+          "reduction_cache_hitrate": null,
+          "reduction_cache_hits": 0,
+          "reduction_cache_misses": 0
+        },
+        "result_size": 0,
+        "selection_count": 0
+      },
+      "partition": {
+        "bandit_weights": 8.49299760939201,
+        "description": {
+          "algorithm": "partition",
+          "reduction": []
+        },
+        "index_skips": 0,
+        "indexed_ratio": 1.0,
+        "intermediary_sizes": [
+          3040663,
+          780442
+        ],
+        "join_verifications": 3040663,
+        "reduction_cache": {
+          "probing_signature_cache_hitrate": null,
+          "probing_signature_cache_hits": 0,
+          "probing_signature_cache_misses": 0,
+          "reduction_cache_hitrate": null,
+          "reduction_cache_hits": 0,
+          "reduction_cache_misses": 0
+        },
+        "result_size": 780442,
+        "selection_count": 1
+      },
+      "prefix-signature": {
+        "bandit_weights": null,
+        "description": {
+          "algorithm": "prefix-signature",
+          "reduction": []
+        },
+        "index_skips": 0,
+        "indexed_ratio": 1.0,
+        "intermediary_sizes": [
+          0,
+          0
+        ],
+        "join_verifications": 0,
+        "reduction_cache": {
+          "probing_signature_cache_hitrate": null,
+          "probing_signature_cache_hits": 0,
+          "probing_signature_cache_misses": 0,
+          "reduction_cache_hitrate": null,
+          "reduction_cache_hits": 0,
+          "reduction_cache_misses": 0
+        },
+        "result_size": 0,
+        "selection_count": 0
+      }
+    },
+    "meta": {
+      "build": {
+        "commit_sha1": "3722c056e5f0c60d12711597f9fef04f82ff0259",
+        "type": "statistics"
+      },
+      "dataset": "kosarak_n20000.sets",
+      "dataset_shuffled": false,
+      "dataset_truncated": 9223372036854775807,
+      "datatype": "set",
+      "date": {
+        "$date": "2026-12-01T22:04:09Z"
+      },
+      "label": "ASJ-v2",
+      "mode": "time-static",
+      "prefer_presorted": false,
+      "similarity": "jaccard",
+      "threshold": 0.7,
+      "timeslice": 0.2,
+      "warmup": false,
+      "warmup_flush_hwcache": false
+    },
+    "timing": {
+      "build_time": 0.028541,
+      "join_time": 0.068630833
+    }
+  }
+}

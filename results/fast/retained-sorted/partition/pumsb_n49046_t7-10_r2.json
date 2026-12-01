@@ -1,0 +1,107 @@
+{
+  "dataset": "pumsb",
+  "n": 49046,
+  "requested": 49046,
+  "input": "inputs/pumsb_n49046.sets",
+  "input_sha256": "0dd5059e2bb7c03ce528c0ac4bc965a767d195dc5151ac60dc738bd0c8b4176e",
+  "source_sha256": "0dd5059e2bb7c03ce528c0ac4bc965a767d195dc5151ac60dc738bd0c8b4176e",
+  "distinct": false,
+  "sample_seed": 20261201,
+  "p": 7,
+  "q": 10,
+  "tau": 0.7,
+  "suite": "scale",
+  "workload": "pumsb_n49046_t7-10",
+  "plan": "partition",
+  "rep": 2,
+  "contract": "retained-sorted",
+  "status": "complete",
+  "source_commit": "3722c056e5f0c60d12711597f9fef04f82ff0259",
+  "output_patch_sha256": "255628d82ff205cb0b2b22fbd588fb2dab7e2d3d86a59ea0f49af456ea6536d5",
+  "binary_sha256": "7b6333020c04f4fdf7640f55b8c95843294fa47cad3669bb07157da3e97e1b7c",
+  "timing": {
+    "build_time": 0.02352075,
+    "join_time": 168.81080975
+  },
+  "total_seconds": 168.8343305,
+  "subprocess_wall_seconds": 169.70562849999988,
+  "result_count": 56812054,
+  "retained_output": {
+    "checksum_in_timing": false,
+    "count": 56812054,
+    "fnv1a64_le": 7536393421173160648,
+    "sorted": true
+  },
+  "peak_rss_bytes": 892485632,
+  "user_cpu_seconds": 169.228931,
+  "system_cpu_seconds": 0.439525,
+  "stderr": "",
+  "author_output": {
+    "dataset_statistics": {
+      "count": 49046
+    },
+    "global_statistics": {
+      "index_skips": 0,
+      "indexed_ratio": 1.0,
+      "join_verifications": 781829640,
+      "result_size": 56812054
+    },
+    "local_statistics": {
+      "partition": {
+        "bandit_weights": 0.0010789109986646392,
+        "description": {
+          "algorithm": "partition",
+          "reduction": []
+        },
+        "index_skips": 0,
+        "indexed_ratio": 1.0,
+        "intermediary_sizes": [
+          781829640,
+          56812054
+        ],
+        "join_verifications": 781829640,
+        "reduction_cache": {
+          "probing_signature_cache_hitrate": null,
+          "probing_signature_cache_hits": 0,
+          "probing_signature_cache_misses": 0,
+          "reduction_cache_hitrate": null,
+          "reduction_cache_hits": 0,
+          "reduction_cache_misses": 0
+        },
+        "result_size": 56812054,
+        "selection_count": 744
+      }
+    },
+    "meta": {
+      "build": {
+        "commit_sha1": "3722c056e5f0c60d12711597f9fef04f82ff0259+retained-output-v1",
+        "type": "statistics"
+      },
+      "dataset": "pumsb_n49046.sets",
+      "dataset_shuffled": false,
+      "dataset_truncated": 9223372036854775807,
+      "datatype": "set",
+      "date": {
+        "$date": "2026-12-01T20:20:57Z"
+      },
+      "label": "ASJ-v2",
+      "mode": "time-static",
+      "prefer_presorted": false,
+      "similarity": "jaccard",
+      "threshold": 0.7,
+      "timeslice": 0.2,
+      "warmup": false,
+      "warmup_flush_hwcache": false
+    },
+    "retained_output": {
+      "checksum_in_timing": false,
+      "count": 56812054,
+      "fnv1a64_le": 7536393421173160648,
+      "sorted": true
+    },
+    "timing": {
+      "build_time": 0.02352075,
+      "join_time": 168.81080975
+    }
+  }
+}

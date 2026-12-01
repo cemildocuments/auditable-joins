@@ -1,0 +1,329 @@
+{"workload": "accidents_n5000_t9-10", "method": "residual-random", "rep": 0, "total_seconds": 0.06779124998138286, "output_count": 6, "certified": true, "route": "random"}
+{"workload": "accidents_n5000_t9-10", "method": "residual-random", "rep": 0, "schedule_position": 0, "status": "complete", "process_wall_seconds": 0.8337923329963814, "finished_utc": "2026-12-01T22:13:30.044612+00:00"}
+{"workload": "kos_n3430_t7-10", "method": "residual-random", "rep": 1, "total_seconds": 0.033502374979434535, "output_count": 1126, "certified": true, "route": "random"}
+{"workload": "kos_n3430_t7-10", "method": "residual-random", "rep": 1, "schedule_position": 1, "status": "complete", "process_wall_seconds": 0.4458835419791285, "finished_utc": "2026-12-01T22:13:30.491919+00:00"}
+{"workload": "enron_n5000_t9-10", "method": "residual-random", "rep": 0, "total_seconds": 0.028471625002566725, "output_count": 633, "certified": true, "route": "random"}
+{"workload": "enron_n5000_t9-10", "method": "residual-random", "rep": 0, "schedule_position": 2, "status": "complete", "process_wall_seconds": 0.6652574169856962, "finished_utc": "2026-12-01T22:13:31.158351+00:00"}
+{"workload": "accidents_n5000_t5-10", "method": "asj", "rep": 0, "total_seconds": 1.5392897500132676, "output_count": 1155751, "certified": true, "route": "hybrid"}
+{"workload": "accidents_n5000_t5-10", "method": "asj", "rep": 0, "schedule_position": 3, "status": "complete", "process_wall_seconds": 1.981339999998454, "finished_utc": "2026-12-01T22:13:33.141644+00:00"}
+{"workload": "retail_n5000_t7-10", "method": "asj", "rep": 1, "total_seconds": 0.0060866670100949705, "output_count": 2516, "certified": true, "route": "hybrid"}
+{"workload": "retail_n5000_t7-10", "method": "asj", "rep": 1, "schedule_position": 4, "status": "complete", "process_wall_seconds": 0.4056431250064634, "finished_utc": "2026-12-01T22:13:33.548359+00:00"}
+{"workload": "online_retail_n5000_t7-10", "method": "residual-random", "rep": 2, "total_seconds": 0.012948374991538003, "output_count": 340, "certified": true, "route": "random"}
+{"workload": "online_retail_n5000_t7-10", "method": "residual-random", "rep": 2, "schedule_position": 5, "status": "complete", "process_wall_seconds": 0.40545954200206324, "finished_utc": "2026-12-01T22:13:33.954945+00:00"}
+{"workload": "online_retail_n5000_t7-10", "method": "asj", "rep": 2, "total_seconds": 0.011104000004706904, "output_count": 342, "certified": true, "route": "exact"}
+{"workload": "online_retail_n5000_t7-10", "method": "asj", "rep": 2, "schedule_position": 6, "status": "complete", "process_wall_seconds": 0.44780350002110936, "finished_utc": "2026-12-01T22:13:34.403906+00:00"}
+{"workload": "retail_n5000_t9-10", "method": "asj", "rep": 1, "total_seconds": 0.005301750003127381, "output_count": 2319, "certified": true, "route": "hybrid"}
+{"workload": "retail_n5000_t9-10", "method": "asj", "rep": 1, "schedule_position": 7, "status": "complete", "process_wall_seconds": 0.4042136250063777, "finished_utc": "2026-12-01T22:13:34.809222+00:00"}
+{"workload": "retail_n5000_t7-10", "method": "residual-random", "rep": 0, "total_seconds": 0.006049957999493927, "output_count": 2503, "certified": true, "route": "random"}
+{"workload": "retail_n5000_t7-10", "method": "residual-random", "rep": 0, "schedule_position": 8, "status": "complete", "process_wall_seconds": 0.39878529199631885, "finished_utc": "2026-12-01T22:13:35.209080+00:00"}
+{"workload": "retail_n5000_t9-10", "method": "residual-random", "rep": 1, "total_seconds": 0.005208249989664182, "output_count": 2319, "certified": true, "route": "random"}
+{"workload": "retail_n5000_t9-10", "method": "residual-random", "rep": 1, "schedule_position": 9, "status": "complete", "process_wall_seconds": 0.40140829197480343, "finished_utc": "2026-12-01T22:13:35.611534+00:00"}
+{"workload": "kosarak_n5000_t7-10", "method": "asj", "rep": 1, "total_seconds": 0.00864054198609665, "output_count": 44463, "certified": true, "route": "hybrid"}
+{"workload": "kosarak_n5000_t7-10", "method": "asj", "rep": 1, "schedule_position": 10, "status": "complete", "process_wall_seconds": 0.3945678749878425, "finished_utc": "2026-12-01T22:13:36.007351+00:00"}
+{"workload": "kosarak_n5000_t7-10", "method": "residual-random", "rep": 0, "total_seconds": 0.009588917018845677, "output_count": 43201, "certified": true, "route": "random"}
+{"workload": "kosarak_n5000_t7-10", "method": "residual-random", "rep": 0, "schedule_position": 11, "status": "complete", "process_wall_seconds": 0.4043069579929579, "finished_utc": "2026-12-01T22:13:36.412821+00:00"}
+{"workload": "nips_n1500_t5-10", "method": "asj", "rep": 2, "total_seconds": 1.757273666007677, "output_count": 1, "certified": true, "route": "exact"}
+{"workload": "nips_n1500_t5-10", "method": "asj", "rep": 2, "schedule_position": 12, "status": "complete", "process_wall_seconds": 2.1867124999989755, "finished_utc": "2026-12-01T22:13:38.600670+00:00"}
+{"workload": "pumsb_n5000_t7-10", "method": "asj", "rep": 0, "total_seconds": 0.5141981250199024, "output_count": 567451, "certified": true, "route": "hybrid"}
+{"workload": "pumsb_n5000_t7-10", "method": "asj", "rep": 0, "schedule_position": 13, "status": "complete", "process_wall_seconds": 0.943279375002021, "finished_utc": "2026-12-01T22:13:39.545081+00:00"}
+{"workload": "pumsb_n5000_t9-10", "method": "asj", "rep": 1, "total_seconds": 0.03157700001611374, "output_count": 4555, "certified": true, "route": "hybrid"}
+{"workload": "pumsb_n5000_t9-10", "method": "asj", "rep": 1, "schedule_position": 14, "status": "complete", "process_wall_seconds": 0.45428004101268016, "finished_utc": "2026-12-01T22:13:40.000618+00:00"}
+{"workload": "accidents_n5000_t7-10", "method": "asj", "rep": 2, "total_seconds": 0.17500625000684522, "output_count": 9376, "certified": true, "route": "hybrid"}
+{"workload": "accidents_n5000_t7-10", "method": "asj", "rep": 2, "schedule_position": 15, "status": "complete", "process_wall_seconds": 0.5657306670036633, "finished_utc": "2026-12-01T22:13:40.567449+00:00"}
+{"workload": "kos_n3430_t7-10", "method": "asj", "rep": 1, "total_seconds": 0.032439792004879564, "output_count": 1126, "certified": true, "route": "hybrid"}
+{"workload": "kos_n3430_t7-10", "method": "asj", "rep": 1, "schedule_position": 16, "status": "complete", "process_wall_seconds": 0.46221699999296106, "finished_utc": "2026-12-01T22:13:41.030690+00:00"}
+{"workload": "nips_n1500_t7-10", "method": "asj", "rep": 0, "total_seconds": 0.2486720840097405, "output_count": 0, "certified": true, "route": "exact"}
+{"workload": "nips_n1500_t7-10", "method": "asj", "rep": 0, "schedule_position": 17, "status": "complete", "process_wall_seconds": 0.7340242089994717, "finished_utc": "2026-12-01T22:13:41.765800+00:00"}
+{"workload": "pumsb_n5000_t9-10", "method": "residual-random", "rep": 0, "total_seconds": 0.031149874994298443, "output_count": 4555, "certified": true, "route": "random"}
+{"workload": "pumsb_n5000_t9-10", "method": "residual-random", "rep": 0, "schedule_position": 18, "status": "complete", "process_wall_seconds": 0.46240716602187604, "finished_utc": "2026-12-01T22:13:42.229440+00:00"}
+{"workload": "retail_n5000_t7-10", "method": "residual-random", "rep": 2, "total_seconds": 0.006135792005807161, "output_count": 2502, "certified": true, "route": "random"}
+{"workload": "retail_n5000_t7-10", "method": "residual-random", "rep": 2, "schedule_position": 19, "status": "complete", "process_wall_seconds": 0.40041666600154713, "finished_utc": "2026-12-01T22:13:42.630834+00:00"}
+{"workload": "enron_n5000_t9-10", "method": "asj", "rep": 0, "total_seconds": 0.0243220420088619, "output_count": 633, "certified": true, "route": "exact"}
+{"workload": "enron_n5000_t9-10", "method": "asj", "rep": 0, "schedule_position": 20, "status": "complete", "process_wall_seconds": 0.4605597920017317, "finished_utc": "2026-12-01T22:13:43.092479+00:00"}
+{"workload": "accidents_n5000_t9-10", "method": "residual-random", "rep": 1, "total_seconds": 0.0671476659772452, "output_count": 6, "certified": true, "route": "random"}
+{"workload": "accidents_n5000_t9-10", "method": "residual-random", "rep": 1, "schedule_position": 21, "status": "complete", "process_wall_seconds": 0.46095775000867434, "finished_utc": "2026-12-01T22:13:43.554441+00:00"}
+{"workload": "enron_n5000_t9-10", "method": "residual-random", "rep": 1, "total_seconds": 0.025415124982828274, "output_count": 633, "certified": true, "route": "random"}
+{"workload": "enron_n5000_t9-10", "method": "residual-random", "rep": 1, "schedule_position": 22, "status": "complete", "process_wall_seconds": 0.4525614579906687, "finished_utc": "2026-12-01T22:13:44.008097+00:00"}
+{"workload": "accidents_n5000_t9-10", "method": "asj", "rep": 0, "total_seconds": 0.01793629099847749, "output_count": 6, "certified": true, "route": "exact"}
+{"workload": "accidents_n5000_t9-10", "method": "asj", "rep": 0, "schedule_position": 23, "status": "complete", "process_wall_seconds": 0.4022658329922706, "finished_utc": "2026-12-01T22:13:44.411376+00:00"}
+{"workload": "nips_n1500_t5-10", "method": "asj", "rep": 0, "total_seconds": 1.8264525829872582, "output_count": 1, "certified": true, "route": "exact"}
+{"workload": "nips_n1500_t5-10", "method": "asj", "rep": 0, "schedule_position": 24, "status": "complete", "process_wall_seconds": 2.303050540998811, "finished_utc": "2026-12-01T22:13:46.715541+00:00"}
+{"workload": "online_retail_n5000_t9-10", "method": "asj", "rep": 2, "total_seconds": 0.008602708025136963, "output_count": 299, "certified": true, "route": "exact"}
+{"workload": "online_retail_n5000_t9-10", "method": "asj", "rep": 2, "schedule_position": 25, "status": "complete", "process_wall_seconds": 0.4544186669809278, "finished_utc": "2026-12-01T22:13:47.171073+00:00"}
+{"workload": "retail_n5000_t5-10", "method": "residual-random", "rep": 1, "total_seconds": 0.014877999987220392, "output_count": 18273, "certified": true, "route": "random"}
+{"workload": "retail_n5000_t5-10", "method": "residual-random", "rep": 1, "schedule_position": 26, "status": "complete", "process_wall_seconds": 0.4550677500083111, "finished_utc": "2026-12-01T22:13:47.627475+00:00"}
+{"workload": "kos_n3430_t7-10", "method": "asj", "rep": 0, "total_seconds": 0.030754332983633503, "output_count": 1125, "certified": true, "route": "hybrid"}
+{"workload": "kos_n3430_t7-10", "method": "asj", "rep": 0, "schedule_position": 27, "status": "complete", "process_wall_seconds": 0.5085332090093289, "finished_utc": "2026-12-01T22:13:48.137352+00:00"}
+{"workload": "pumsb_n5000_t9-10", "method": "residual-random", "rep": 1, "total_seconds": 0.031912125006783754, "output_count": 4555, "certified": true, "route": "random"}
+{"workload": "pumsb_n5000_t9-10", "method": "residual-random", "rep": 1, "schedule_position": 28, "status": "complete", "process_wall_seconds": 0.45957137501682155, "finished_utc": "2026-12-01T22:13:48.598029+00:00"}
+{"workload": "kos_n3430_t5-10", "method": "asj", "rep": 2, "total_seconds": 0.10441254198667593, "output_count": 7570, "certified": true, "route": "hybrid"}
+{"workload": "kos_n3430_t5-10", "method": "asj", "rep": 2, "schedule_position": 29, "status": "complete", "process_wall_seconds": 0.5516108339943457, "finished_utc": "2026-12-01T22:13:49.150736+00:00"}
+{"workload": "kos_n3430_t9-10", "method": "residual-random", "rep": 0, "total_seconds": 0.019365167012438178, "output_count": 40, "certified": true, "route": "random"}
+{"workload": "kos_n3430_t9-10", "method": "residual-random", "rep": 0, "schedule_position": 30, "status": "complete", "process_wall_seconds": 0.5071820409793872, "finished_utc": "2026-12-01T22:13:49.658972+00:00"}
+{"workload": "accidents_n5000_t9-10", "method": "asj", "rep": 1, "total_seconds": 0.0181969580007717, "output_count": 6, "certified": true, "route": "exact"}
+{"workload": "accidents_n5000_t9-10", "method": "asj", "rep": 1, "schedule_position": 31, "status": "complete", "process_wall_seconds": 0.45311691699316725, "finished_utc": "2026-12-01T22:13:50.113237+00:00"}
+{"workload": "kosarak_n5000_t5-10", "method": "asj", "rep": 1, "total_seconds": 0.025980459002312273, "output_count": 333884, "certified": true, "route": "hybrid"}
+{"workload": "kosarak_n5000_t5-10", "method": "asj", "rep": 1, "schedule_position": 32, "status": "complete", "process_wall_seconds": 0.44652658299310133, "finished_utc": "2026-12-01T22:13:50.560902+00:00"}
+{"workload": "kos_n3430_t5-10", "method": "asj", "rep": 1, "total_seconds": 0.10456679199705832, "output_count": 7573, "certified": true, "route": "hybrid"}
+{"workload": "kos_n3430_t5-10", "method": "asj", "rep": 1, "schedule_position": 33, "status": "complete", "process_wall_seconds": 0.5623884579981677, "finished_utc": "2026-12-01T22:13:51.124554+00:00"}
+{"workload": "pumsb_n5000_t5-10", "method": "asj", "rep": 0, "total_seconds": 2.8622965829854365, "output_count": 2612387, "certified": true, "route": "hybrid"}
+{"workload": "pumsb_n5000_t5-10", "method": "asj", "rep": 0, "schedule_position": 34, "status": "complete", "process_wall_seconds": 3.334842957992805, "finished_utc": "2026-12-01T22:13:54.460827+00:00"}
+{"workload": "retail_n5000_t9-10", "method": "asj", "rep": 2, "total_seconds": 0.005595958005869761, "output_count": 2319, "certified": true, "route": "hybrid"}
+{"workload": "retail_n5000_t9-10", "method": "asj", "rep": 2, "schedule_position": 35, "status": "complete", "process_wall_seconds": 0.45876191701972857, "finished_utc": "2026-12-01T22:13:54.920710+00:00"}
+{"workload": "retail_n5000_t5-10", "method": "asj", "rep": 1, "total_seconds": 0.008915000013075769, "output_count": 18072, "certified": true, "route": "hybrid"}
+{"workload": "retail_n5000_t5-10", "method": "asj", "rep": 1, "schedule_position": 36, "status": "complete", "process_wall_seconds": 0.5605702500033658, "finished_utc": "2026-12-01T22:13:55.482428+00:00"}
+{"workload": "accidents_n5000_t7-10", "method": "residual-random", "rep": 0, "total_seconds": 0.3131087500078138, "output_count": 9417, "certified": true, "route": "random"}
+{"workload": "accidents_n5000_t7-10", "method": "residual-random", "rep": 0, "schedule_position": 37, "status": "complete", "process_wall_seconds": 0.7702355830115266, "finished_utc": "2026-12-01T22:13:56.253821+00:00"}
+{"workload": "nips_n1500_t7-10", "method": "residual-random", "rep": 2, "total_seconds": 0.2841919579950627, "output_count": 0, "certified": true, "route": "random"}
+{"workload": "nips_n1500_t7-10", "method": "residual-random", "rep": 2, "schedule_position": 38, "status": "complete", "process_wall_seconds": 0.7275568339973688, "finished_utc": "2026-12-01T22:13:56.982555+00:00"}
+{"workload": "kosarak_n5000_t5-10", "method": "asj", "rep": 2, "total_seconds": 0.02735575000406243, "output_count": 333914, "certified": true, "route": "hybrid"}
+{"workload": "kosarak_n5000_t5-10", "method": "asj", "rep": 2, "schedule_position": 39, "status": "complete", "process_wall_seconds": 0.4624556249764282, "finished_utc": "2026-12-01T22:13:57.446084+00:00"}
+{"workload": "online_retail_n5000_t9-10", "method": "residual-random", "rep": 0, "total_seconds": 0.008897457999410108, "output_count": 299, "certified": true, "route": "random"}
+{"workload": "online_retail_n5000_t9-10", "method": "residual-random", "rep": 0, "schedule_position": 40, "status": "complete", "process_wall_seconds": 0.3973895000235643, "finished_utc": "2026-12-01T22:13:57.844929+00:00"}
+{"workload": "kos_n3430_t9-10", "method": "asj", "rep": 0, "total_seconds": 0.017742333991918713, "output_count": 40, "certified": true, "route": "exact"}
+{"workload": "kos_n3430_t9-10", "method": "asj", "rep": 0, "schedule_position": 41, "status": "complete", "process_wall_seconds": 0.44873479098896496, "finished_utc": "2026-12-01T22:13:58.294787+00:00"}
+{"workload": "kosarak_n5000_t7-10", "method": "residual-random", "rep": 2, "total_seconds": 0.009538000012980774, "output_count": 43216, "certified": true, "route": "random"}
+{"workload": "kosarak_n5000_t7-10", "method": "residual-random", "rep": 2, "schedule_position": 42, "status": "complete", "process_wall_seconds": 0.40761904197279364, "finished_utc": "2026-12-01T22:13:58.703669+00:00"}
+{"workload": "accidents_n5000_t7-10", "method": "residual-random", "rep": 1, "total_seconds": 0.2941371659981087, "output_count": 9409, "certified": true, "route": "random"}
+{"workload": "accidents_n5000_t7-10", "method": "residual-random", "rep": 1, "schedule_position": 43, "status": "complete", "process_wall_seconds": 0.7379440829972737, "finished_utc": "2026-12-01T22:13:59.442726+00:00"}
+{"workload": "enron_n5000_t7-10", "method": "residual-random", "rep": 0, "total_seconds": 0.03849850001279265, "output_count": 1008, "certified": true, "route": "random"}
+{"workload": "enron_n5000_t7-10", "method": "residual-random", "rep": 0, "schedule_position": 44, "status": "complete", "process_wall_seconds": 0.5129634590120986, "finished_utc": "2026-12-01T22:13:59.956868+00:00"}
+{"workload": "retail_n5000_t9-10", "method": "asj", "rep": 0, "total_seconds": 0.005259665980702266, "output_count": 2319, "certified": true, "route": "hybrid"}
+{"workload": "retail_n5000_t9-10", "method": "asj", "rep": 0, "schedule_position": 45, "status": "complete", "process_wall_seconds": 0.4532645840081386, "finished_utc": "2026-12-01T22:14:00.411362+00:00"}
+{"workload": "retail_n5000_t5-10", "method": "asj", "rep": 0, "total_seconds": 0.008185083977878094, "output_count": 18070, "certified": true, "route": "hybrid"}
+{"workload": "retail_n5000_t5-10", "method": "asj", "rep": 0, "schedule_position": 46, "status": "complete", "process_wall_seconds": 0.399673875013832, "finished_utc": "2026-12-01T22:14:00.812382+00:00"}
+{"workload": "accidents_n5000_t7-10", "method": "residual-random", "rep": 2, "total_seconds": 0.17805645798216574, "output_count": 9376, "certified": true, "route": "random"}
+{"workload": "accidents_n5000_t7-10", "method": "residual-random", "rep": 2, "schedule_position": 47, "status": "complete", "process_wall_seconds": 0.6064020000048913, "finished_utc": "2026-12-01T22:14:01.419791+00:00"}
+{"workload": "enron_n5000_t7-10", "method": "residual-random", "rep": 1, "total_seconds": 0.036810040997806937, "output_count": 1008, "certified": true, "route": "random"}
+{"workload": "enron_n5000_t7-10", "method": "residual-random", "rep": 1, "schedule_position": 48, "status": "complete", "process_wall_seconds": 0.5062895829905756, "finished_utc": "2026-12-01T22:14:01.927392+00:00"}
+{"workload": "enron_n5000_t5-10", "method": "residual-random", "rep": 2, "total_seconds": 0.12721108298865147, "output_count": 2156, "certified": true, "route": "random"}
+{"workload": "enron_n5000_t5-10", "method": "residual-random", "rep": 2, "schedule_position": 49, "status": "complete", "process_wall_seconds": 0.5576420419965871, "finished_utc": "2026-12-01T22:14:02.486397+00:00"}
+{"workload": "nips_n1500_t9-10", "method": "asj", "rep": 2, "total_seconds": 0.039515749987913296, "output_count": 0, "certified": true, "route": "exact"}
+{"workload": "nips_n1500_t9-10", "method": "asj", "rep": 2, "schedule_position": 50, "status": "complete", "process_wall_seconds": 0.49973270899499767, "finished_utc": "2026-12-01T22:14:02.987302+00:00"}
+{"workload": "nips_n1500_t9-10", "method": "residual-random", "rep": 1, "total_seconds": 0.040843124996172264, "output_count": 0, "certified": true, "route": "random"}
+{"workload": "nips_n1500_t9-10", "method": "residual-random", "rep": 1, "schedule_position": 51, "status": "complete", "process_wall_seconds": 0.5111424999777228, "finished_utc": "2026-12-01T22:14:03.499657+00:00"}
+{"workload": "nips_n1500_t9-10", "method": "residual-random", "rep": 0, "total_seconds": 0.03991008299635723, "output_count": 0, "certified": true, "route": "random"}
+{"workload": "nips_n1500_t9-10", "method": "residual-random", "rep": 0, "schedule_position": 52, "status": "complete", "process_wall_seconds": 0.5048112079966813, "finished_utc": "2026-12-01T22:14:04.005681+00:00"}
+{"workload": "kos_n3430_t9-10", "method": "asj", "rep": 1, "total_seconds": 0.01752929200301878, "output_count": 40, "certified": true, "route": "exact"}
+{"workload": "kos_n3430_t9-10", "method": "asj", "rep": 1, "schedule_position": 53, "status": "complete", "process_wall_seconds": 0.46072804200230166, "finished_utc": "2026-12-01T22:14:04.467551+00:00"}
+{"workload": "kos_n3430_t9-10", "method": "residual-random", "rep": 2, "total_seconds": 0.017927125009009615, "output_count": 40, "certified": true, "route": "random"}
+{"workload": "kos_n3430_t9-10", "method": "residual-random", "rep": 2, "schedule_position": 54, "status": "complete", "process_wall_seconds": 0.46050712501164526, "finished_utc": "2026-12-01T22:14:04.929390+00:00"}
+{"workload": "enron_n5000_t7-10", "method": "asj", "rep": 2, "total_seconds": 0.036671207984909415, "output_count": 1022, "certified": true, "route": "hybrid"}
+{"workload": "enron_n5000_t7-10", "method": "asj", "rep": 2, "schedule_position": 55, "status": "complete", "process_wall_seconds": 0.4623181660135742, "finished_utc": "2026-12-01T22:14:05.393076+00:00"}
+{"workload": "retail_n5000_t5-10", "method": "residual-random", "rep": 0, "total_seconds": 0.014705290988786146, "output_count": 18259, "certified": true, "route": "random"}
+{"workload": "retail_n5000_t5-10", "method": "residual-random", "rep": 0, "schedule_position": 56, "status": "complete", "process_wall_seconds": 0.4023859590233769, "finished_utc": "2026-12-01T22:14:05.796542+00:00"}
+{"workload": "kosarak_n5000_t9-10", "method": "asj", "rep": 1, "total_seconds": 0.005891584005439654, "output_count": 39874, "certified": true, "route": "hybrid"}
+{"workload": "kosarak_n5000_t9-10", "method": "asj", "rep": 1, "schedule_position": 57, "status": "complete", "process_wall_seconds": 0.40680337499361485, "finished_utc": "2026-12-01T22:14:06.204399+00:00"}
+{"workload": "kos_n3430_t7-10", "method": "residual-random", "rep": 0, "total_seconds": 0.03133587501361035, "output_count": 1125, "certified": true, "route": "random"}
+{"workload": "kos_n3430_t7-10", "method": "residual-random", "rep": 0, "schedule_position": 58, "status": "complete", "process_wall_seconds": 0.46228787500876933, "finished_utc": "2026-12-01T22:14:06.667831+00:00"}
+{"workload": "pumsb_n5000_t5-10", "method": "asj", "rep": 2, "total_seconds": 2.9142161660129204, "output_count": 2624065, "certified": true, "route": "hybrid"}
+{"workload": "pumsb_n5000_t5-10", "method": "asj", "rep": 2, "schedule_position": 59, "status": "complete", "process_wall_seconds": 3.3860727499995846, "finished_utc": "2026-12-01T22:14:10.055137+00:00"}
+{"workload": "enron_n5000_t5-10", "method": "asj", "rep": 1, "total_seconds": 0.10783933399943635, "output_count": 2232, "certified": true, "route": "hybrid"}
+{"workload": "enron_n5000_t5-10", "method": "asj", "rep": 1, "schedule_position": 60, "status": "complete", "process_wall_seconds": 0.564615125011187, "finished_utc": "2026-12-01T22:14:10.620922+00:00"}
+{"workload": "enron_n5000_t7-10", "method": "asj", "rep": 1, "total_seconds": 0.03781187502318062, "output_count": 1023, "certified": true, "route": "hybrid"}
+{"workload": "enron_n5000_t7-10", "method": "asj", "rep": 1, "schedule_position": 61, "status": "complete", "process_wall_seconds": 0.5066175419779029, "finished_utc": "2026-12-01T22:14:11.128697+00:00"}
+{"workload": "pumsb_n5000_t5-10", "method": "residual-random", "rep": 1, "total_seconds": 2.1857503750070464, "output_count": 2577205, "certified": true, "route": "random"}
+{"workload": "pumsb_n5000_t5-10", "method": "residual-random", "rep": 1, "schedule_position": 62, "status": "complete", "process_wall_seconds": 2.6908522919984534, "finished_utc": "2026-12-01T22:14:13.820719+00:00"}
+{"workload": "enron_n5000_t9-10", "method": "asj", "rep": 2, "total_seconds": 0.024595166993094608, "output_count": 633, "certified": true, "route": "exact"}
+{"workload": "enron_n5000_t9-10", "method": "asj", "rep": 2, "schedule_position": 63, "status": "complete", "process_wall_seconds": 0.4593111250142101, "finished_utc": "2026-12-01T22:14:14.281636+00:00"}
+{"workload": "retail_n5000_t7-10", "method": "residual-random", "rep": 1, "total_seconds": 0.006018957996275276, "output_count": 2504, "certified": true, "route": "random"}
+{"workload": "retail_n5000_t7-10", "method": "residual-random", "rep": 1, "schedule_position": 64, "status": "complete", "process_wall_seconds": 0.40749508299632, "finished_utc": "2026-12-01T22:14:14.690264+00:00"}
+{"workload": "nips_n1500_t5-10", "method": "residual-random", "rep": 0, "total_seconds": 2.6478881250077393, "output_count": 1, "certified": true, "route": "random"}
+{"workload": "nips_n1500_t5-10", "method": "residual-random", "rep": 0, "schedule_position": 65, "status": "complete", "process_wall_seconds": 3.138261624990264, "finished_utc": "2026-12-01T22:14:17.829842+00:00"}
+{"workload": "kosarak_n5000_t5-10", "method": "asj", "rep": 0, "total_seconds": 0.026418083027238026, "output_count": 333897, "certified": true, "route": "hybrid"}
+{"workload": "kosarak_n5000_t5-10", "method": "asj", "rep": 0, "schedule_position": 66, "status": "complete", "process_wall_seconds": 0.4512596249987837, "finished_utc": "2026-12-01T22:14:18.282389+00:00"}
+{"workload": "online_retail_n5000_t7-10", "method": "asj", "rep": 1, "total_seconds": 0.011433958017732948, "output_count": 342, "certified": true, "route": "exact"}
+{"workload": "online_retail_n5000_t7-10", "method": "asj", "rep": 1, "schedule_position": 67, "status": "complete", "process_wall_seconds": 0.39856283299741335, "finished_utc": "2026-12-01T22:14:18.682340+00:00"}
+{"workload": "online_retail_n5000_t9-10", "method": "asj", "rep": 1, "total_seconds": 0.008379333012271672, "output_count": 299, "certified": true, "route": "exact"}
+{"workload": "online_retail_n5000_t9-10", "method": "asj", "rep": 1, "schedule_position": 68, "status": "complete", "process_wall_seconds": 0.4035224170074798, "finished_utc": "2026-12-01T22:14:19.087018+00:00"}
+{"workload": "nips_n1500_t9-10", "method": "asj", "rep": 0, "total_seconds": 0.03882241700193845, "output_count": 0, "certified": true, "route": "exact"}
+{"workload": "nips_n1500_t9-10", "method": "asj", "rep": 0, "schedule_position": 69, "status": "complete", "process_wall_seconds": 0.5050879589980468, "finished_utc": "2026-12-01T22:14:19.593175+00:00"}
+{"workload": "nips_n1500_t9-10", "method": "asj", "rep": 1, "total_seconds": 0.04038970900001004, "output_count": 0, "certified": true, "route": "exact"}
+{"workload": "nips_n1500_t9-10", "method": "asj", "rep": 1, "schedule_position": 70, "status": "complete", "process_wall_seconds": 0.5105250839842483, "finished_utc": "2026-12-01T22:14:20.104945+00:00"}
+{"workload": "enron_n5000_t5-10", "method": "asj", "rep": 0, "total_seconds": 0.11212174998945557, "output_count": 2232, "certified": true, "route": "hybrid"}
+{"workload": "enron_n5000_t5-10", "method": "asj", "rep": 0, "schedule_position": 71, "status": "complete", "process_wall_seconds": 0.5682598749990575, "finished_utc": "2026-12-01T22:14:20.674687+00:00"}
+{"workload": "enron_n5000_t5-10", "method": "residual-random", "rep": 1, "total_seconds": 0.1327359169954434, "output_count": 2166, "certified": true, "route": "random"}
+{"workload": "enron_n5000_t5-10", "method": "residual-random", "rep": 1, "schedule_position": 72, "status": "complete", "process_wall_seconds": 0.569224957987899, "finished_utc": "2026-12-01T22:14:21.245292+00:00"}
+{"workload": "pumsb_n5000_t5-10", "method": "residual-random", "rep": 2, "total_seconds": 2.3166539579979144, "output_count": 2577245, "certified": true, "route": "random"}
+{"workload": "pumsb_n5000_t5-10", "method": "residual-random", "rep": 2, "schedule_position": 73, "status": "complete", "process_wall_seconds": 2.8031865840021055, "finished_utc": "2026-12-01T22:14:24.049602+00:00"}
+{"workload": "online_retail_n5000_t9-10", "method": "asj", "rep": 0, "total_seconds": 0.008637999999336898, "output_count": 299, "certified": true, "route": "exact"}
+{"workload": "online_retail_n5000_t9-10", "method": "asj", "rep": 0, "schedule_position": 74, "status": "complete", "process_wall_seconds": 0.4539450830197893, "finished_utc": "2026-12-01T22:14:24.504947+00:00"}
+{"workload": "accidents_n5000_t5-10", "method": "residual-random", "rep": 2, "total_seconds": 1.854197207983816, "output_count": 1105717, "certified": false, "route": "random"}
+{"workload": "accidents_n5000_t5-10", "method": "residual-random", "rep": 2, "schedule_position": 75, "status": "complete", "process_wall_seconds": 2.3157505830167793, "finished_utc": "2026-12-01T22:14:26.821873+00:00"}
+{"workload": "online_retail_n5000_t9-10", "method": "residual-random", "rep": 2, "total_seconds": 0.008753750007599592, "output_count": 299, "certified": true, "route": "random"}
+{"workload": "online_retail_n5000_t9-10", "method": "residual-random", "rep": 2, "schedule_position": 76, "status": "complete", "process_wall_seconds": 0.5107735000201501, "finished_utc": "2026-12-01T22:14:27.334186+00:00"}
+{"workload": "online_retail_n5000_t5-10", "method": "asj", "rep": 0, "total_seconds": 0.023255000007338822, "output_count": 882, "certified": true, "route": "exact"}
+{"workload": "online_retail_n5000_t5-10", "method": "asj", "rep": 0, "schedule_position": 77, "status": "complete", "process_wall_seconds": 0.4568430829967838, "finished_utc": "2026-12-01T22:14:27.792426+00:00"}
+{"workload": "pumsb_n5000_t7-10", "method": "asj", "rep": 2, "total_seconds": 0.5900414999923669, "output_count": 567451, "certified": true, "route": "hybrid"}
+{"workload": "pumsb_n5000_t7-10", "method": "asj", "rep": 2, "schedule_position": 78, "status": "complete", "process_wall_seconds": 1.0925967920047697, "finished_utc": "2026-12-01T22:14:28.886167+00:00"}
+{"workload": "nips_n1500_t5-10", "method": "asj", "rep": 1, "total_seconds": 1.7833266660163645, "output_count": 1, "certified": true, "route": "exact"}
+{"workload": "nips_n1500_t5-10", "method": "asj", "rep": 1, "schedule_position": 79, "status": "complete", "process_wall_seconds": 2.3534031250164844, "finished_utc": "2026-12-01T22:14:31.242440+00:00"}
+{"workload": "kosarak_n5000_t5-10", "method": "residual-random", "rep": 2, "total_seconds": 0.12286670799949206, "output_count": 318785, "certified": true, "route": "random"}
+{"workload": "kosarak_n5000_t5-10", "method": "residual-random", "rep": 2, "schedule_position": 80, "status": "complete", "process_wall_seconds": 0.5660372080164962, "finished_utc": "2026-12-01T22:14:31.809733+00:00"}
+{"workload": "kos_n3430_t7-10", "method": "residual-random", "rep": 2, "total_seconds": 0.031619500019587576, "output_count": 1125, "certified": true, "route": "random"}
+{"workload": "kos_n3430_t7-10", "method": "residual-random", "rep": 2, "schedule_position": 81, "status": "complete", "process_wall_seconds": 0.4547807910130359, "finished_utc": "2026-12-01T22:14:32.265687+00:00"}
+{"workload": "kosarak_n5000_t9-10", "method": "asj", "rep": 2, "total_seconds": 0.005788499984191731, "output_count": 39874, "certified": true, "route": "hybrid"}
+{"workload": "kosarak_n5000_t9-10", "method": "asj", "rep": 2, "schedule_position": 82, "status": "complete", "process_wall_seconds": 0.3997131670184899, "finished_utc": "2026-12-01T22:14:32.666488+00:00"}
+{"workload": "retail_n5000_t7-10", "method": "asj", "rep": 2, "total_seconds": 0.005991624988382682, "output_count": 2516, "certified": true, "route": "hybrid"}
+{"workload": "retail_n5000_t7-10", "method": "asj", "rep": 2, "schedule_position": 83, "status": "complete", "process_wall_seconds": 0.40430645798915066, "finished_utc": "2026-12-01T22:14:33.071918+00:00"}
+{"workload": "online_retail_n5000_t5-10", "method": "asj", "rep": 1, "total_seconds": 0.023653874988667667, "output_count": 882, "certified": true, "route": "exact"}
+{"workload": "online_retail_n5000_t5-10", "method": "asj", "rep": 1, "schedule_position": 84, "status": "complete", "process_wall_seconds": 0.45184599998174235, "finished_utc": "2026-12-01T22:14:33.524854+00:00"}
+{"workload": "pumsb_n5000_t7-10", "method": "asj", "rep": 1, "total_seconds": 0.5360386249958538, "output_count": 567451, "certified": true, "route": "hybrid"}
+{"workload": "pumsb_n5000_t7-10", "method": "asj", "rep": 1, "schedule_position": 85, "status": "complete", "process_wall_seconds": 0.9577297079958953, "finished_utc": "2026-12-01T22:14:34.483982+00:00"}
+{"workload": "pumsb_n5000_t9-10", "method": "asj", "rep": 2, "total_seconds": 0.03121316697797738, "output_count": 4555, "certified": true, "route": "hybrid"}
+{"workload": "pumsb_n5000_t9-10", "method": "asj", "rep": 2, "schedule_position": 86, "status": "complete", "process_wall_seconds": 0.462401917000534, "finished_utc": "2026-12-01T22:14:34.947375+00:00"}
+{"workload": "enron_n5000_t5-10", "method": "asj", "rep": 2, "total_seconds": 0.10929170800955035, "output_count": 2232, "certified": true, "route": "hybrid"}
+{"workload": "enron_n5000_t5-10", "method": "asj", "rep": 2, "schedule_position": 87, "status": "complete", "process_wall_seconds": 0.5683080420130864, "finished_utc": "2026-12-01T22:14:35.516667+00:00"}
+{"workload": "online_retail_n5000_t5-10", "method": "asj", "rep": 2, "total_seconds": 0.022628208011155948, "output_count": 882, "certified": true, "route": "exact"}
+{"workload": "online_retail_n5000_t5-10", "method": "asj", "rep": 2, "schedule_position": 88, "status": "complete", "process_wall_seconds": 0.4584943329973612, "finished_utc": "2026-12-01T22:14:35.976501+00:00"}
+{"workload": "retail_n5000_t5-10", "method": "residual-random", "rep": 2, "total_seconds": 0.015222916001221165, "output_count": 18280, "certified": true, "route": "random"}
+{"workload": "retail_n5000_t5-10", "method": "residual-random", "rep": 2, "schedule_position": 89, "status": "complete", "process_wall_seconds": 0.46045912499539554, "finished_utc": "2026-12-01T22:14:36.438176+00:00"}
+{"workload": "pumsb_n5000_t7-10", "method": "residual-random", "rep": 2, "total_seconds": 0.5169022089976352, "output_count": 567451, "certified": true, "route": "random"}
+{"workload": "pumsb_n5000_t7-10", "method": "residual-random", "rep": 2, "schedule_position": 90, "status": "complete", "process_wall_seconds": 0.9406132920121308, "finished_utc": "2026-12-01T22:14:37.379953+00:00"}
+{"workload": "kosarak_n5000_t9-10", "method": "asj", "rep": 0, "total_seconds": 0.005908833001740277, "output_count": 39874, "certified": true, "route": "hybrid"}
+{"workload": "kosarak_n5000_t9-10", "method": "asj", "rep": 0, "schedule_position": 91, "status": "complete", "process_wall_seconds": 0.44879387502442114, "finished_utc": "2026-12-01T22:14:37.829856+00:00"}
+{"workload": "kos_n3430_t9-10", "method": "asj", "rep": 2, "total_seconds": 0.017968582978937775, "output_count": 40, "certified": true, "route": "exact"}
+{"workload": "kos_n3430_t9-10", "method": "asj", "rep": 2, "schedule_position": 92, "status": "complete", "process_wall_seconds": 0.4628111250058282, "finished_utc": "2026-12-01T22:14:38.293916+00:00"}
+{"workload": "nips_n1500_t9-10", "method": "residual-random", "rep": 2, "total_seconds": 0.04238008300308138, "output_count": 0, "certified": true, "route": "random"}
+{"workload": "nips_n1500_t9-10", "method": "residual-random", "rep": 2, "schedule_position": 93, "status": "complete", "process_wall_seconds": 0.5132560000056401, "finished_utc": "2026-12-01T22:14:38.808297+00:00"}
+{"workload": "online_retail_n5000_t7-10", "method": "asj", "rep": 0, "total_seconds": 0.01136620799661614, "output_count": 342, "certified": true, "route": "exact"}
+{"workload": "online_retail_n5000_t7-10", "method": "asj", "rep": 0, "schedule_position": 94, "status": "complete", "process_wall_seconds": 0.4075863749894779, "finished_utc": "2026-12-01T22:14:39.217077+00:00"}
+{"workload": "accidents_n5000_t7-10", "method": "asj", "rep": 1, "total_seconds": 0.3420159999805037, "output_count": 9605, "certified": true, "route": "hybrid"}
+{"workload": "accidents_n5000_t7-10", "method": "asj", "rep": 1, "schedule_position": 95, "status": "complete", "process_wall_seconds": 0.7711082499881741, "finished_utc": "2026-12-01T22:14:39.989288+00:00"}
+{"workload": "online_retail_n5000_t5-10", "method": "residual-random", "rep": 2, "total_seconds": 0.04123591599636711, "output_count": 859, "certified": true, "route": "random"}
+{"workload": "online_retail_n5000_t5-10", "method": "residual-random", "rep": 2, "schedule_position": 96, "status": "complete", "process_wall_seconds": 0.46241841599112377, "finished_utc": "2026-12-01T22:14:40.452996+00:00"}
+{"workload": "kosarak_n5000_t5-10", "method": "residual-random", "rep": 0, "total_seconds": 0.11791770797572099, "output_count": 318820, "certified": true, "route": "random"}
+{"workload": "kosarak_n5000_t5-10", "method": "residual-random", "rep": 0, "schedule_position": 97, "status": "complete", "process_wall_seconds": 0.511782666988438, "finished_utc": "2026-12-01T22:14:40.966041+00:00"}
+{"workload": "nips_n1500_t5-10", "method": "residual-random", "rep": 2, "total_seconds": 2.666311000008136, "output_count": 1, "certified": true, "route": "random"}
+{"workload": "nips_n1500_t5-10", "method": "residual-random", "rep": 2, "schedule_position": 98, "status": "complete", "process_wall_seconds": 3.178468583995709, "finished_utc": "2026-12-01T22:14:44.145551+00:00"}
+{"workload": "nips_n1500_t7-10", "method": "asj", "rep": 1, "total_seconds": 0.25824283401016146, "output_count": 0, "certified": true, "route": "exact"}
+{"workload": "nips_n1500_t7-10", "method": "asj", "rep": 1, "schedule_position": 99, "status": "complete", "process_wall_seconds": 0.7229929169989191, "finished_utc": "2026-12-01T22:14:44.869838+00:00"}
+{"workload": "nips_n1500_t7-10", "method": "asj", "rep": 2, "total_seconds": 0.25510800001211464, "output_count": 0, "certified": true, "route": "exact"}
+{"workload": "nips_n1500_t7-10", "method": "asj", "rep": 2, "schedule_position": 100, "status": "complete", "process_wall_seconds": 0.7297681659983937, "finished_utc": "2026-12-01T22:14:45.600820+00:00"}
+{"workload": "kosarak_n5000_t7-10", "method": "residual-random", "rep": 1, "total_seconds": 0.009612624999135733, "output_count": 43243, "certified": true, "route": "random"}
+{"workload": "kosarak_n5000_t7-10", "method": "residual-random", "rep": 1, "schedule_position": 101, "status": "complete", "process_wall_seconds": 0.39846145900082774, "finished_utc": "2026-12-01T22:14:46.000694+00:00"}
+{"workload": "kos_n3430_t5-10", "method": "residual-random", "rep": 0, "total_seconds": 0.11498474999098107, "output_count": 7582, "certified": true, "route": "random"}
+{"workload": "kos_n3430_t5-10", "method": "residual-random", "rep": 0, "schedule_position": 102, "status": "complete", "process_wall_seconds": 0.5679024999844842, "finished_utc": "2026-12-01T22:14:46.569689+00:00"}
+{"workload": "pumsb_n5000_t9-10", "method": "residual-random", "rep": 2, "total_seconds": 0.03245499997865409, "output_count": 4555, "certified": true, "route": "random"}
+{"workload": "pumsb_n5000_t9-10", "method": "residual-random", "rep": 2, "schedule_position": 103, "status": "complete", "process_wall_seconds": 0.507945125020342, "finished_utc": "2026-12-01T22:14:47.079033+00:00"}
+{"workload": "kosarak_n5000_t9-10", "method": "residual-random", "rep": 2, "total_seconds": 0.005964542011497542, "output_count": 39874, "certified": true, "route": "random"}
+{"workload": "kosarak_n5000_t9-10", "method": "residual-random", "rep": 2, "schedule_position": 104, "status": "complete", "process_wall_seconds": 0.5067132079857402, "finished_utc": "2026-12-01T22:14:47.586944+00:00"}
+{"workload": "accidents_n5000_t9-10", "method": "asj", "rep": 2, "total_seconds": 0.01800974999787286, "output_count": 6, "certified": true, "route": "exact"}
+{"workload": "accidents_n5000_t9-10", "method": "asj", "rep": 2, "schedule_position": 105, "status": "complete", "process_wall_seconds": 0.45740066599682905, "finished_utc": "2026-12-01T22:14:48.045707+00:00"}
+{"workload": "kosarak_n5000_t7-10", "method": "asj", "rep": 2, "total_seconds": 0.008545332995709032, "output_count": 44464, "certified": true, "route": "hybrid"}
+{"workload": "kosarak_n5000_t7-10", "method": "asj", "rep": 2, "schedule_position": 106, "status": "complete", "process_wall_seconds": 0.40364975002012216, "finished_utc": "2026-12-01T22:14:48.450656+00:00"}
+{"workload": "kos_n3430_t9-10", "method": "residual-random", "rep": 1, "total_seconds": 0.018010416999459267, "output_count": 40, "certified": true, "route": "random"}
+{"workload": "kos_n3430_t9-10", "method": "residual-random", "rep": 1, "schedule_position": 107, "status": "complete", "process_wall_seconds": 0.4566937079944182, "finished_utc": "2026-12-01T22:14:48.908348+00:00"}
+{"workload": "accidents_n5000_t5-10", "method": "asj", "rep": 2, "total_seconds": 1.5586834999849088, "output_count": 1163612, "certified": true, "route": "hybrid"}
+{"workload": "accidents_n5000_t5-10", "method": "asj", "rep": 2, "schedule_position": 108, "status": "complete", "process_wall_seconds": 1.979595333978068, "finished_utc": "2026-12-01T22:14:50.889133+00:00"}
+{"workload": "kosarak_n5000_t5-10", "method": "residual-random", "rep": 1, "total_seconds": 0.11646375001873821, "output_count": 319009, "certified": true, "route": "random"}
+{"workload": "kosarak_n5000_t5-10", "method": "residual-random", "rep": 1, "schedule_position": 109, "status": "complete", "process_wall_seconds": 0.517877165984828, "finished_utc": "2026-12-01T22:14:51.408139+00:00"}
+{"workload": "retail_n5000_t9-10", "method": "residual-random", "rep": 2, "total_seconds": 0.005406250013038516, "output_count": 2319, "certified": true, "route": "random"}
+{"workload": "retail_n5000_t9-10", "method": "residual-random", "rep": 2, "schedule_position": 110, "status": "complete", "process_wall_seconds": 0.4069226669962518, "finished_utc": "2026-12-01T22:14:51.816073+00:00"}
+{"workload": "nips_n1500_t7-10", "method": "residual-random", "rep": 1, "total_seconds": 0.2798692910000682, "output_count": 0, "certified": true, "route": "random"}
+{"workload": "nips_n1500_t7-10", "method": "residual-random", "rep": 1, "schedule_position": 111, "status": "complete", "process_wall_seconds": 0.7311059999919962, "finished_utc": "2026-12-01T22:14:52.548419+00:00"}
+{"workload": "pumsb_n5000_t5-10", "method": "residual-random", "rep": 0, "total_seconds": 2.2141255830065347, "output_count": 2577236, "certified": true, "route": "random"}
+{"workload": "pumsb_n5000_t5-10", "method": "residual-random", "rep": 0, "schedule_position": 112, "status": "complete", "process_wall_seconds": 2.69357870798558, "finished_utc": "2026-12-01T22:14:55.243208+00:00"}
+{"workload": "enron_n5000_t9-10", "method": "residual-random", "rep": 2, "total_seconds": 0.029452540999045596, "output_count": 633, "certified": true, "route": "random"}
+{"workload": "enron_n5000_t9-10", "method": "residual-random", "rep": 2, "schedule_position": 113, "status": "complete", "process_wall_seconds": 0.45956670900341123, "finished_utc": "2026-12-01T22:14:55.704054+00:00"}
+{"workload": "retail_n5000_t9-10", "method": "residual-random", "rep": 0, "total_seconds": 0.005366583995055407, "output_count": 2319, "certified": true, "route": "random"}
+{"workload": "retail_n5000_t9-10", "method": "residual-random", "rep": 0, "schedule_position": 114, "status": "complete", "process_wall_seconds": 0.4489022920024581, "finished_utc": "2026-12-01T22:14:56.154108+00:00"}
+{"workload": "enron_n5000_t7-10", "method": "residual-random", "rep": 2, "total_seconds": 0.03623824997339398, "output_count": 1008, "certified": true, "route": "random"}
+{"workload": "enron_n5000_t7-10", "method": "residual-random", "rep": 2, "schedule_position": 115, "status": "complete", "process_wall_seconds": 0.45607749998453073, "finished_utc": "2026-12-01T22:14:56.611330+00:00"}
+{"workload": "accidents_n5000_t5-10", "method": "asj", "rep": 1, "total_seconds": 1.3856089580222033, "output_count": 1135632, "certified": true, "route": "hybrid"}
+{"workload": "accidents_n5000_t5-10", "method": "asj", "rep": 1, "schedule_position": 116, "status": "complete", "process_wall_seconds": 1.824764958000742, "finished_utc": "2026-12-01T22:14:58.437139+00:00"}
+{"workload": "online_retail_n5000_t5-10", "method": "residual-random", "rep": 0, "total_seconds": 0.041784832981647924, "output_count": 859, "certified": true, "route": "random"}
+{"workload": "online_retail_n5000_t5-10", "method": "residual-random", "rep": 0, "schedule_position": 117, "status": "complete", "process_wall_seconds": 0.4574058750004042, "finished_utc": "2026-12-01T22:14:58.895996+00:00"}
+{"workload": "kos_n3430_t5-10", "method": "asj", "rep": 0, "total_seconds": 0.15684775001136586, "output_count": 7654, "certified": true, "route": "hybrid"}
+{"workload": "kos_n3430_t5-10", "method": "asj", "rep": 0, "schedule_position": 118, "status": "complete", "process_wall_seconds": 0.5701713339949492, "finished_utc": "2026-12-01T22:14:59.467326+00:00"}
+{"workload": "accidents_n5000_t5-10", "method": "residual-random", "rep": 0, "total_seconds": 1.8541155830025673, "output_count": 1105872, "certified": false, "route": "random"}
+{"workload": "accidents_n5000_t5-10", "method": "residual-random", "rep": 0, "schedule_position": 119, "status": "complete", "process_wall_seconds": 2.3649271670146845, "finished_utc": "2026-12-01T22:15:01.833236+00:00"}
+{"workload": "accidents_n5000_t7-10", "method": "asj", "rep": 0, "total_seconds": 0.3443634159921203, "output_count": 9604, "certified": true, "route": "hybrid"}
+{"workload": "accidents_n5000_t7-10", "method": "asj", "rep": 0, "schedule_position": 120, "status": "complete", "process_wall_seconds": 0.7794822500145528, "finished_utc": "2026-12-01T22:15:02.613923+00:00"}
+{"workload": "enron_n5000_t7-10", "method": "asj", "rep": 0, "total_seconds": 0.03776520802057348, "output_count": 1022, "certified": true, "route": "hybrid"}
+{"workload": "enron_n5000_t7-10", "method": "asj", "rep": 0, "schedule_position": 121, "status": "complete", "process_wall_seconds": 0.5055484589829575, "finished_utc": "2026-12-01T22:15:03.120789+00:00"}
+{"workload": "pumsb_n5000_t7-10", "method": "residual-random", "rep": 0, "total_seconds": 0.5334752920025494, "output_count": 567451, "certified": true, "route": "random"}
+{"workload": "pumsb_n5000_t7-10", "method": "residual-random", "rep": 0, "schedule_position": 122, "status": "complete", "process_wall_seconds": 1.0028889170207549, "finished_utc": "2026-12-01T22:15:04.124830+00:00"}
+{"workload": "kos_n3430_t5-10", "method": "residual-random", "rep": 1, "total_seconds": 0.11140962500940077, "output_count": 7573, "certified": true, "route": "random"}
+{"workload": "kos_n3430_t5-10", "method": "residual-random", "rep": 1, "schedule_position": 123, "status": "complete", "process_wall_seconds": 0.5716242080088705, "finished_utc": "2026-12-01T22:15:04.697489+00:00"}
+{"workload": "kosarak_n5000_t9-10", "method": "residual-random", "rep": 0, "total_seconds": 0.006053666991647333, "output_count": 39874, "certified": true, "route": "random"}
+{"workload": "kosarak_n5000_t9-10", "method": "residual-random", "rep": 0, "schedule_position": 124, "status": "complete", "process_wall_seconds": 0.4074847919982858, "finished_utc": "2026-12-01T22:15:05.106322+00:00"}
+{"workload": "pumsb_n5000_t9-10", "method": "asj", "rep": 0, "total_seconds": 0.031081833003554493, "output_count": 4555, "certified": true, "route": "hybrid"}
+{"workload": "pumsb_n5000_t9-10", "method": "asj", "rep": 0, "schedule_position": 125, "status": "complete", "process_wall_seconds": 0.45158504199935123, "finished_utc": "2026-12-01T22:15:05.559073+00:00"}
+{"workload": "accidents_n5000_t5-10", "method": "residual-random", "rep": 1, "total_seconds": 1.8962230410252232, "output_count": 1105810, "certified": false, "route": "random"}
+{"workload": "accidents_n5000_t5-10", "method": "residual-random", "rep": 1, "schedule_position": 126, "status": "complete", "process_wall_seconds": 2.3523036249971483, "finished_utc": "2026-12-01T22:15:07.912408+00:00"}
+{"workload": "kos_n3430_t5-10", "method": "residual-random", "rep": 2, "total_seconds": 0.09853737498633564, "output_count": 7570, "certified": true, "route": "random"}
+{"workload": "kos_n3430_t5-10", "method": "residual-random", "rep": 2, "schedule_position": 127, "status": "complete", "process_wall_seconds": 0.5614526249992196, "finished_utc": "2026-12-01T22:15:08.475028+00:00"}
+{"workload": "pumsb_n5000_t7-10", "method": "residual-random", "rep": 1, "total_seconds": 0.5327146249765065, "output_count": 567451, "certified": true, "route": "random"}
+{"workload": "pumsb_n5000_t7-10", "method": "residual-random", "rep": 1, "schedule_position": 128, "status": "complete", "process_wall_seconds": 0.9508679170103278, "finished_utc": "2026-12-01T22:15:09.427078+00:00"}
+{"workload": "online_retail_n5000_t7-10", "method": "residual-random", "rep": 0, "total_seconds": 0.012683042004937306, "output_count": 338, "certified": true, "route": "random"}
+{"workload": "online_retail_n5000_t7-10", "method": "residual-random", "rep": 0, "schedule_position": 129, "status": "complete", "process_wall_seconds": 0.4009570420021191, "finished_utc": "2026-12-01T22:15:09.829066+00:00"}
+{"workload": "pumsb_n5000_t5-10", "method": "asj", "rep": 1, "total_seconds": 2.789703708025627, "output_count": 2611206, "certified": true, "route": "hybrid"}
+{"workload": "pumsb_n5000_t5-10", "method": "asj", "rep": 1, "schedule_position": 130, "status": "complete", "process_wall_seconds": 3.2635305000003427, "finished_utc": "2026-12-01T22:15:13.093635+00:00"}
+{"workload": "online_retail_n5000_t7-10", "method": "residual-random", "rep": 1, "total_seconds": 0.012833125016186386, "output_count": 340, "certified": true, "route": "random"}
+{"workload": "online_retail_n5000_t7-10", "method": "residual-random", "rep": 1, "schedule_position": 131, "status": "complete", "process_wall_seconds": 0.40703141601989046, "finished_utc": "2026-12-01T22:15:13.501905+00:00"}
+{"workload": "retail_n5000_t7-10", "method": "asj", "rep": 0, "total_seconds": 0.0060924589924979955, "output_count": 2516, "certified": true, "route": "hybrid"}
+{"workload": "retail_n5000_t7-10", "method": "asj", "rep": 0, "schedule_position": 132, "status": "complete", "process_wall_seconds": 0.40566975000547245, "finished_utc": "2026-12-01T22:15:13.908734+00:00"}
+{"workload": "nips_n1500_t7-10", "method": "residual-random", "rep": 0, "total_seconds": 0.2836564590106718, "output_count": 0, "certified": true, "route": "random"}
+{"workload": "nips_n1500_t7-10", "method": "residual-random", "rep": 0, "schedule_position": 133, "status": "complete", "process_wall_seconds": 0.7312305830128025, "finished_utc": "2026-12-01T22:15:14.641108+00:00"}
+{"workload": "retail_n5000_t5-10", "method": "asj", "rep": 2, "total_seconds": 0.00819662498543039, "output_count": 18074, "certified": true, "route": "hybrid"}
+{"workload": "retail_n5000_t5-10", "method": "asj", "rep": 2, "schedule_position": 134, "status": "complete", "process_wall_seconds": 0.3990255829994567, "finished_utc": "2026-12-01T22:15:15.041253+00:00"}
+{"workload": "online_retail_n5000_t5-10", "method": "residual-random", "rep": 1, "total_seconds": 0.043357665999792516, "output_count": 876, "certified": true, "route": "random"}
+{"workload": "online_retail_n5000_t5-10", "method": "residual-random", "rep": 1, "schedule_position": 135, "status": "complete", "process_wall_seconds": 0.5126801249862183, "finished_utc": "2026-12-01T22:15:15.555084+00:00"}
+{"workload": "kosarak_n5000_t9-10", "method": "residual-random", "rep": 1, "total_seconds": 0.006173875008244067, "output_count": 39874, "certified": true, "route": "random"}
+{"workload": "kosarak_n5000_t9-10", "method": "residual-random", "rep": 1, "schedule_position": 136, "status": "complete", "process_wall_seconds": 0.40604300002451055, "finished_utc": "2026-12-01T22:15:15.962468+00:00"}
+{"workload": "kosarak_n5000_t7-10", "method": "asj", "rep": 0, "total_seconds": 0.00847887501004152, "output_count": 44470, "certified": true, "route": "hybrid"}
+{"workload": "kosarak_n5000_t7-10", "method": "asj", "rep": 0, "schedule_position": 137, "status": "complete", "process_wall_seconds": 0.39898125000763685, "finished_utc": "2026-12-01T22:15:16.362497+00:00"}
+{"workload": "nips_n1500_t5-10", "method": "residual-random", "rep": 1, "total_seconds": 2.655360499978997, "output_count": 1, "certified": true, "route": "random"}
+{"workload": "nips_n1500_t5-10", "method": "residual-random", "rep": 1, "schedule_position": 138, "status": "complete", "process_wall_seconds": 3.134941833006451, "finished_utc": "2026-12-01T22:15:19.498500+00:00"}
+{"workload": "enron_n5000_t9-10", "method": "asj", "rep": 1, "total_seconds": 0.024997959000756964, "output_count": 633, "certified": true, "route": "exact"}
+{"workload": "enron_n5000_t9-10", "method": "asj", "rep": 1, "schedule_position": 139, "status": "complete", "process_wall_seconds": 0.45504550001351163, "finished_utc": "2026-12-01T22:15:19.954727+00:00"}
+{"workload": "online_retail_n5000_t9-10", "method": "residual-random", "rep": 1, "total_seconds": 0.00844820900238119, "output_count": 299, "certified": true, "route": "random"}
+{"workload": "online_retail_n5000_t9-10", "method": "residual-random", "rep": 1, "schedule_position": 140, "status": "complete", "process_wall_seconds": 0.39842570800101385, "finished_utc": "2026-12-01T22:15:20.354188+00:00"}
+{"workload": "accidents_n5000_t9-10", "method": "residual-random", "rep": 2, "total_seconds": 0.06771679199300706, "output_count": 6, "certified": true, "route": "random"}
+{"workload": "accidents_n5000_t9-10", "method": "residual-random", "rep": 2, "schedule_position": 141, "status": "complete", "process_wall_seconds": 0.5079540000006091, "finished_utc": "2026-12-01T22:15:20.863399+00:00"}
+{"workload": "enron_n5000_t5-10", "method": "residual-random", "rep": 0, "total_seconds": 0.12862324999878183, "output_count": 2153, "certified": true, "route": "random"}
+{"workload": "enron_n5000_t5-10", "method": "residual-random", "rep": 0, "schedule_position": 142, "status": "complete", "process_wall_seconds": 0.5627144169993699, "finished_utc": "2026-12-01T22:15:21.427486+00:00"}
+{"workload": "kos_n3430_t7-10", "method": "asj", "rep": 2, "total_seconds": 0.031074958009412512, "output_count": 1125, "certified": true, "route": "hybrid"}
+{"workload": "kos_n3430_t7-10", "method": "asj", "rep": 2, "schedule_position": 143, "status": "complete", "process_wall_seconds": 0.46245591700426303, "finished_utc": "2026-12-01T22:15:21.891079+00:00"}
+{
+  "valid": true,
+  "expected_records": 144,
+  "recorded_records": 144,
+  "validation_errors": [],
+  "methods": {
+    "asj": {
+      "expected_runs": 72,
+      "recorded_runs": 72,
+      "completed_runs": 72,
+      "certified_runs": 72,
+      "budget_exits": 0,
+      "failed_runs": 0,
+      "deadline_exits": 0,
+      "false_certificates": 0,
+      "realized_upper_noncoverage_runs": 0
+    },
+    "residual-random": {
+      "expected_runs": 72,
+      "recorded_runs": 72,
+      "completed_runs": 72,
+      "certified_runs": 69,
+      "budget_exits": 3,
+      "failed_runs": 0,
+      "deadline_exits": 0,
+      "false_certificates": 0,
+      "realized_upper_noncoverage_runs": 0
+    }
+  },
+  "certified_latency": {
+    "eligible_workloads": 23,
+    "configured_workloads": 24,
+    "ratio_direction": "residual-random divided by ASJ; above one favors ASJ",
+    "asj_faster_workloads": 18,
+    "random_faster_workloads": 5,
+    "geometric_mean_ratio": 1.232858643962271,
+    "median_ratio": 1.033591036704731,
+    "minimum_ratio": 0.7735486239155394,
+    "maximum_ratio": 4.463522499120903
+  }
+}

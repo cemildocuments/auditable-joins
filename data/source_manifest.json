@@ -1,0 +1,156 @@
+{
+  "schema_version": 1,
+  "observed_on": "2026-12-01",
+  "datasets": [
+    {
+      "name": "retail",
+      "file": "retail.dat.gz",
+      "url": "https://fimi.uantwerpen.be/data/retail.dat.gz",
+      "bytes": 1636819,
+      "sha256": "4a512799ac811b813e7c88bf3e2082403b7e10502785e1330e04177b17b3da84",
+      "retrieved": "2026-12-01",
+      "domain": "Belgian retail baskets",
+      "repository": "FIMI, University of Antwerp",
+      "terms_url": "https://fimi.uantwerpen.be/data/",
+      "terms": "Custom permission: acknowledge the prescribed source paper and provide first-submission and final publication texts to Tom Brijs with the date and publication title, for tracking. The source states that no approval is required when these conditions are met.",
+      "terms_document": "https://fimi.uantwerpen.be/data/retail.pdf",
+      "required_citation": {
+        "authors": [
+          "Tom Brijs",
+          "Gilbert Swinnen",
+          "Koen Vanhoof",
+          "Geert Wets"
+        ],
+        "title": "Using Association Rules for Product Assortment Decisions: A Case Study",
+        "publication": "Proceedings of the Fifth ACM SIGKDD International Conference on Knowledge Discovery and Data Mining",
+        "year": 1999,
+        "pages": "254-260",
+        "source_url": "https://fimi.uantwerpen.be/data/retail.pdf"
+      }
+    },
+    {
+      "name": "accidents",
+      "file": "accidents.dat.gz",
+      "url": "https://fimi.uantwerpen.be/data/accidents.dat.gz",
+      "bytes": 5767536,
+      "sha256": "7c74b99fc577f42e33b83cb25b860646767e12d373f70ff80bef3f05da1abb2a",
+      "retrieved": "2026-12-01",
+      "domain": "Belgian road accidents",
+      "repository": "FIMI, University of Antwerp",
+      "terms_url": "https://fimi.uantwerpen.be/data/",
+      "terms": "Custom permission: acknowledge the prescribed source paper and provide first-submission and final publication texts to Karolien Geurts with the date and publication title, for tracking. The source states that no approval is required when these conditions are met.",
+      "terms_document": "https://fimi.uantwerpen.be/data/accidents.pdf",
+      "required_citation": {
+        "authors": [
+          "Karolien Geurts",
+          "Geert Wets",
+          "Tom Brijs",
+          "Koen Vanhoof"
+        ],
+        "title": "Profiling High Frequency Accident Locations Using Association Rules",
+        "publication": "Electronic Proceedings of the 82nd Annual Meeting of the Transportation Research Board",
+        "year": 2003,
+        "extent": "18 pages",
+        "source_url": "https://documentserver.uhasselt.be/handle/1942/7016"
+      }
+    },
+    {
+      "name": "kosarak",
+      "file": "kosarak.dat.gz",
+      "url": "https://fimi.uantwerpen.be/data/kosarak.dat.gz",
+      "bytes": 12797223,
+      "sha256": "b7f575183ba6e7f61e9a7b51ec386d33ce503a14227832ad5986bb57baaf0102",
+      "retrieved": "2026-12-01",
+      "domain": "Hungarian news portal clickstreams",
+      "repository": "FIMI, University of Antwerp; contributed by Ferenc Bodon",
+      "terms_url": "https://fimi.uantwerpen.be/data/",
+      "terms": "The FIMI repository identifies the data contributor but states no explicit dataset license for this file. The code license applies to this project software; dataset rights remain with their source.",
+      "acknowledgment": "Ferenc Bodon and the FIMI Dataset Repository"
+    },
+    {
+      "name": "pumsb",
+      "file": "pumsb.dat.gz",
+      "url": "https://fimi.uantwerpen.be/data/pumsb.dat.gz",
+      "bytes": 1303578,
+      "sha256": "4b1ab0b7f2e5844544a42b6a2f88a611a154ddd35eb0f45c21a9026403fd1f11",
+      "retrieved": "2026-12-01",
+      "domain": "US public-use census sample",
+      "repository": "FIMI, transformed by Roberto Bayardo",
+      "terms_url": "https://fimi.uantwerpen.be/data/",
+      "terms": "The FIMI repository identifies the data contributor but states no explicit dataset license for this file. The code license applies to this project software; dataset rights remain with their source.",
+      "acknowledgment": "Roberto Bayardo and the FIMI Dataset Repository"
+    },
+    {
+      "name": "enron",
+      "file": "docword.enron.txt.gz",
+      "url": "https://archive.ics.uci.edu/ml/machine-learning-databases/bag-of-words/docword.enron.txt.gz",
+      "bytes": 12313965,
+      "sha256": "bc8b51ddb8329b04f0777266fb076585db9f93808b1214b76ca2bc9c472567c0",
+      "retrieved": "2026-12-01",
+      "domain": "Email documents",
+      "repository": "UCI Bag of Words",
+      "terms_url": "https://archive.ics.uci.edu/dataset/164/bag+of+words",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "terms": "Provide attribution, a link to the CC BY 4.0 license, and identify preprocessing changes.",
+      "required_citation": {
+        "text": "Newman, D. (2008). Bag of Words [Dataset]. UCI Machine Learning Repository.",
+        "doi": "10.24432/C5ZG6P"
+      }
+    },
+    {
+      "name": "kos",
+      "file": "docword.kos.txt.gz",
+      "url": "https://archive.ics.uci.edu/ml/machine-learning-databases/bag-of-words/docword.kos.txt.gz",
+      "bytes": 1053803,
+      "sha256": "6439c39f2fccb4876563e4b4c9628974d8ccbeada43d661292a5024911389e30",
+      "retrieved": "2026-12-01",
+      "domain": "Blog entries",
+      "repository": "UCI Bag of Words",
+      "terms_url": "https://archive.ics.uci.edu/dataset/164/bag+of+words",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "terms": "Provide attribution, a link to the CC BY 4.0 license, and identify preprocessing changes.",
+      "required_citation": {
+        "text": "Newman, D. (2008). Bag of Words [Dataset]. UCI Machine Learning Repository.",
+        "doi": "10.24432/C5ZG6P"
+      }
+    },
+    {
+      "name": "nips",
+      "file": "docword.nips.txt.gz",
+      "url": "https://archive.ics.uci.edu/ml/machine-learning-databases/bag-of-words/docword.nips.txt.gz",
+      "bytes": 2288169,
+      "sha256": "d45f9f7ceeadf118117e14346f018273007b765593a4dbe02915d37a1faa58b7",
+      "retrieved": "2026-12-01",
+      "domain": "Scientific papers",
+      "repository": "UCI Bag of Words",
+      "terms_url": "https://archive.ics.uci.edu/dataset/164/bag+of+words",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "terms": "Provide attribution, a link to the CC BY 4.0 license, and identify preprocessing changes.",
+      "required_citation": {
+        "text": "Newman, D. (2008). Bag of Words [Dataset]. UCI Machine Learning Repository.",
+        "doi": "10.24432/C5ZG6P"
+      }
+    },
+    {
+      "name": "online_retail",
+      "file": "online_retail.zip",
+      "url": "https://archive.ics.uci.edu/static/public/352/online+retail.zip",
+      "bytes": 23715478,
+      "sha256": "f5385cbb54bbebf7196389109c6b0621faab0c304e3702548165e71c84aede8b",
+      "retrieved": "2026-12-01",
+      "domain": "UK online retail invoice baskets",
+      "repository": "UCI Online Retail",
+      "terms_url": "https://archive.ics.uci.edu/dataset/352/online+retail",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "terms": "Provide attribution, a link to the CC BY 4.0 license, and identify preprocessing changes.",
+      "required_citation": {
+        "text": "Chen, D. (2015). Online Retail [Dataset]. UCI Machine Learning Repository.",
+        "doi": "10.24432/C5BW33"
+      }
+    }
+  ]
+}

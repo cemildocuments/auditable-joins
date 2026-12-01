@@ -1,0 +1,169 @@
+{
+  "dataset": "kosarak",
+  "n": 5000,
+  "requested": 5000,
+  "input": "inputs/kosarak_n5000.sets",
+  "input_sha256": "5f39164f30b16922b45e3f604cd1a83a5f01189222a631f5acd4de3873159d09",
+  "source_sha256": "cb4270629d786207143bb3c4002c36aedc3824f55294c7b3d5538c8023cec314",
+  "distinct": false,
+  "sample_seed": 20261201,
+  "p": 5,
+  "q": 10,
+  "tau": 0.5,
+  "suite": "main",
+  "workload": "kosarak_n5000_t5-10",
+  "method": "asj",
+  "rep": 0,
+  "fraction": 0.5,
+  "target": 0.95,
+  "execution_target": 0.95,
+  "routing_fraction": 0.0625,
+  "exact_chunk": 8192,
+  "encode_seconds": 0.004456167021999136,
+  "frame_seconds": 0.001111124991439283,
+  "initial_seconds": 0.001373209001030773,
+  "completion_seconds": 0.019474041007924825,
+  "total_seconds": 0.026418083027238026,
+  "output_count": 333897,
+  "fnv1a64_le": 1674435656268618041,
+  "output_sha256": "204e9f5a7ac906b5cc06daa445db26549d94e27e71da589458220ae1b6d98c4c",
+  "initial": 98369,
+  "initial_slots": 116510,
+  "residual_slots": 315691,
+  "peak_rss_bytes": 141443072,
+  "independent_output_checks": 1024,
+  "result": {
+    "certified": true,
+    "lower": 0.9961543739893671,
+    "upper": 236817,
+    "repaired": 235528,
+    "revealed": 314402,
+    "samples": 4016,
+    "exact_slots": 310386,
+    "verified": 271455,
+    "policy": "hybrid",
+    "route": "hybrid",
+    "necessary_zero_draws": 182,
+    "frame_size": 315691,
+    "pilot_budget": 1456,
+    "history": [
+      {
+        "revealed": 512,
+        "random": 512,
+        "exact": 0,
+        "found": 391,
+        "upper": 261272,
+        "lower": 0.2746071777133308
+      },
+      {
+        "revealed": 1024,
+        "random": 1024,
+        "exact": 0,
+        "found": 776,
+        "upper": 254326,
+        "lower": 0.2811069053998497
+      },
+      {
+        "revealed": 1456,
+        "random": 1456,
+        "exact": 0,
+        "found": 1114,
+        "upper": 254302,
+        "lower": 0.28208443563547897
+      },
+      {
+        "revealed": 9601,
+        "random": 1456,
+        "exact": 8145,
+        "found": 2249,
+        "upper": 254302,
+        "lower": 0.28530273257511957
+      },
+      {
+        "revealed": 10113,
+        "random": 1968,
+        "exact": 8145,
+        "found": 2639,
+        "upper": 250588,
+        "lower": 0.2894568671784776
+      },
+      {
+        "revealed": 26378,
+        "random": 1968,
+        "exact": 24410,
+        "found": 7461,
+        "upper": 250588,
+        "lower": 0.30327518863355657
+      },
+      {
+        "revealed": 26890,
+        "random": 2480,
+        "exact": 24410,
+        "found": 7876,
+        "upper": 250588,
+        "lower": 0.3044644469089315
+      },
+      {
+        "revealed": 59392,
+        "random": 2480,
+        "exact": 56912,
+        "found": 22547,
+        "upper": 250588,
+        "lower": 0.34650687620537773
+      },
+      {
+        "revealed": 59904,
+        "random": 2992,
+        "exact": 56912,
+        "found": 22980,
+        "upper": 250588,
+        "lower": 0.3477477167673954
+      },
+      {
+        "revealed": 124788,
+        "random": 2992,
+        "exact": 121796,
+        "found": 62444,
+        "upper": 250588,
+        "lower": 0.4608390145490705
+      },
+      {
+        "revealed": 125300,
+        "random": 3504,
+        "exact": 121796,
+        "found": 62912,
+        "upper": 249644,
+        "lower": 0.4634338372417122
+      },
+      {
+        "revealed": 254754,
+        "random": 3504,
+        "exact": 251250,
+        "found": 176350,
+        "upper": 237287,
+        "lower": 0.818454012441309
+      },
+      {
+        "revealed": 255266,
+        "random": 4016,
+        "exact": 251250,
+        "found": 176859,
+        "upper": 237284,
+        "lower": 0.8199777746660987
+      },
+      {
+        "revealed": 314402,
+        "random": 4016,
+        "exact": 310386,
+        "found": 235528,
+        "upper": 236817,
+        "lower": 0.9961543739893671
+      }
+    ],
+    "random_positives": 3329,
+    "segments": 6,
+    "true_recall": null,
+    "seconds": 0.01941804200760089,
+    "initial_verified": 116204
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "method_records": {
+    "asj": 150,
+    "partition-exact": 150,
+    "full-exact": 150
+  },
+  "exact_controls_checked": 300,
+  "asj_certificates_checked": 150,
+  "min_empirical_recall": 0.9521091894080533,
+  "observed_false_certificates": [],
+  "peak_rss_bytes": {
+    "asj": 1816035328,
+    "partition-exact": 1802911744,
+    "full-exact": 1425473536
+  },
+  "record_problems": [],
+  "source_integrity_problems": [],
+  "source_files_checked": 14
+}

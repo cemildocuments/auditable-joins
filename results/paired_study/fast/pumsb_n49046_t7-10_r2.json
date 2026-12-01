@@ -1,0 +1,159 @@
+{
+  "dataset": "pumsb",
+  "n": 49046,
+  "requested": 49046,
+  "input": "inputs/pumsb_n49046.sets",
+  "input_sha256": "0dd5059e2bb7c03ce528c0ac4bc965a767d195dc5151ac60dc738bd0c8b4176e",
+  "source_sha256": "0dd5059e2bb7c03ce528c0ac4bc965a767d195dc5151ac60dc738bd0c8b4176e",
+  "distinct": false,
+  "sample_seed": 20261201,
+  "p": 7,
+  "q": 10,
+  "tau": 0.7,
+  "suite": "scale",
+  "workload": "pumsb_n49046_t7-10",
+  "plan": "full",
+  "rep": 2,
+  "contract": "retained-sorted",
+  "phase": "paired-confirmation",
+  "source_commit": "3722c056e5f0c60d12711597f9fef04f82ff0259",
+  "binary_sha256": "7b6333020c04f4fdf7640f55b8c95843294fa47cad3669bb07157da3e97e1b7c",
+  "output_patch_sha256": "255628d82ff205cb0b2b22fbd588fb2dab7e2d3d86a59ea0f49af456ea6536d5",
+  "subprocess_wall_seconds": 74.76768129100674,
+  "peak_rss_bytes": 1011089408,
+  "user_cpu_seconds": 74.423917,
+  "system_cpu_seconds": 0.29961899999999997,
+  "stderr": "",
+  "expected_count": 56812054,
+  "expected_fnv1a64_le": 7536393421173160648,
+  "status": "complete",
+  "timing": {
+    "build_time": 0.2143035,
+    "join_time": 73.638240333
+  },
+  "total_seconds": 73.852543833,
+  "result_count": 56812054,
+  "retained_output": {
+    "checksum_in_timing": false,
+    "count": 56812054,
+    "fnv1a64_le": 7536393421173160648,
+    "sorted": true
+  },
+  "author_output": {
+    "dataset_statistics": {
+      "count": 49046
+    },
+    "global_statistics": {
+      "index_skips": 0,
+      "indexed_ratio": 3.0,
+      "join_verifications": 579738407,
+      "result_size": 56812054
+    },
+    "local_statistics": {
+      "palloc": {
+        "bandit_weights": 0.0014819797147197834,
+        "description": {
+          "algorithm": "palloc",
+          "reduction": []
+        },
+        "index_skips": 0,
+        "indexed_ratio": 1.0,
+        "intermediary_sizes": [
+          8390188,
+          979055
+        ],
+        "join_verifications": 8390188,
+        "reduction_cache": {
+          "probing_signature_cache_hitrate": null,
+          "probing_signature_cache_hits": 0,
+          "probing_signature_cache_misses": 0,
+          "reduction_cache_hitrate": null,
+          "reduction_cache_hits": 0,
+          "reduction_cache_misses": 0
+        },
+        "result_size": 979055,
+        "selection_count": 9
+      },
+      "partition": {
+        "bandit_weights": 0.0009046905892764241,
+        "description": {
+          "algorithm": "partition",
+          "reduction": []
+        },
+        "index_skips": 0,
+        "indexed_ratio": 1.0,
+        "intermediary_sizes": [
+          4894554,
+          334761
+        ],
+        "join_verifications": 4894554,
+        "reduction_cache": {
+          "probing_signature_cache_hitrate": null,
+          "probing_signature_cache_hits": 0,
+          "probing_signature_cache_misses": 0,
+          "reduction_cache_hitrate": null,
+          "reduction_cache_hits": 0,
+          "reduction_cache_misses": 0
+        },
+        "result_size": 334761,
+        "selection_count": 5
+      },
+      "prefix-signature": {
+        "bandit_weights": 0.00272599439371668,
+        "description": {
+          "algorithm": "prefix-signature",
+          "reduction": []
+        },
+        "index_skips": 0,
+        "indexed_ratio": 1.0,
+        "intermediary_sizes": [
+          566453665,
+          55498238
+        ],
+        "join_verifications": 566453665,
+        "reduction_cache": {
+          "probing_signature_cache_hitrate": null,
+          "probing_signature_cache_hits": 0,
+          "probing_signature_cache_misses": 0,
+          "reduction_cache_hitrate": null,
+          "reduction_cache_hits": 0,
+          "reduction_cache_misses": 0
+        },
+        "result_size": 55498238,
+        "selection_count": 321
+      }
+    },
+    "meta": {
+      "build": {
+        "commit_sha1": "3722c056e5f0c60d12711597f9fef04f82ff0259+retained-output-v1",
+        "type": "statistics"
+      },
+      "dataset": "pumsb_n49046.sets",
+      "dataset_shuffled": false,
+      "dataset_truncated": 9223372036854775807,
+      "datatype": "set",
+      "date": {
+        "$date": "2026-12-01T20:38:38Z"
+      },
+      "label": "ASJ-v2-paired",
+      "mode": "time-static",
+      "prefer_presorted": false,
+      "similarity": "jaccard",
+      "threshold": 0.7,
+      "timeslice": 0.2,
+      "warmup": false,
+      "warmup_flush_hwcache": false
+    },
+    "retained_output": {
+      "checksum_in_timing": false,
+      "count": 56812054,
+      "fnv1a64_le": 7536393421173160648,
+      "sorted": true
+    },
+    "timing": {
+      "build_time": 0.2143035,
+      "join_time": 73.638240333
+    }
+  },
+  "count_and_checksum_match": true
+}

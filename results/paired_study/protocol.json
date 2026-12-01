@@ -1,0 +1,3252 @@
+{
+  "workload_protocol_sha256": "b0446f3853c3e4e1bfb0157b9bf4a54137c8d905aedba3bcdd397a4888b9f22f",
+  "selection": {
+    "retail_n5000_t5-10": {
+      "plan": "prefix",
+      "selection_medians": {
+        "portfolio": 0.06651375,
+        "prefix": 0.008913084,
+        "palloc": 0.0630535,
+        "full": 0.13545320900000002,
+        "partition": 0.126315375
+      },
+      "selection_statuses": {
+        "portfolio": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "prefix": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "palloc": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "full": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "partition": [
+          "complete",
+          "complete",
+          "complete"
+        ]
+      },
+      "reference_sha256": {
+        "portfolio": {
+          "retail_n5000_t5-10_r0.json": "4bd7c1a226189e579d6445c57b567d087f92e2004ac8ccefbc4409bb4213f57e",
+          "retail_n5000_t5-10_r1.json": "8bbd2c73721f2a6b39fa1ed47a4d8898be62aa5a3a590a4da91e9b0555eee639",
+          "retail_n5000_t5-10_r2.json": "01034b84cedc65751d54cbce005d5c7134a013f98254eb3e94cc8cdacc63f4d1"
+        },
+        "prefix": {
+          "retail_n5000_t5-10_r0.json": "ddb5d18633de2eaecbdcc1d3773f85c95d8b616ef7be35a89149895f248afddc",
+          "retail_n5000_t5-10_r1.json": "286c6719fba9ae402e53ea985f92d77716ef02d8a260fc6db035211d2d6b90da",
+          "retail_n5000_t5-10_r2.json": "c9fc852def67c2aabc4eeb5353e4d914322312c5fc81f0cf3e3bb092e9dc3f81"
+        },
+        "palloc": {
+          "retail_n5000_t5-10_r0.json": "bafc0568ca65932a00a52ded285adb8e87a85a5d3ace26b6aed5a694097554ae",
+          "retail_n5000_t5-10_r1.json": "d60a0d7bc525a4af9fb6991edade65ece40862eb62548311449afa93ace6bc1c",
+          "retail_n5000_t5-10_r2.json": "9ba9855db434a75dcc0bcf429b2bd4f3538a0b406d1207da57b31765dd24a380"
+        },
+        "full": {
+          "retail_n5000_t5-10_r0.json": "2144e00bd3ae81fc966ee7f01cdc6eb14af0cfe86819979a774999d8437e3bfe",
+          "retail_n5000_t5-10_r1.json": "38495233f79561c36fd78ac4b0e06902dd389b5c65107ee22e107943374a2e78",
+          "retail_n5000_t5-10_r2.json": "b4d7c700f3894adb2450c8603704f5a5560d8a7f5ebaf332ffc3c13e513eafd5"
+        },
+        "partition": {
+          "retail_n5000_t5-10_r0.json": "a3d770402fc5eea2f2f7e84abe2d0e028ab3cc834569c239415dae387898dc4f",
+          "retail_n5000_t5-10_r1.json": "689dec15e0f971cf772aac284b94f3d96ea10718b2e682953d6b760016b34db3",
+          "retail_n5000_t5-10_r2.json": "5733074d881bc45271f0316671095604bdb04f608eb017e73cf47665ba0f0728"
+        }
+      }
+    },
+    "retail_n5000_t7-10": {
+      "plan": "prefix",
+      "selection_medians": {
+        "portfolio": 0.015470833,
+        "prefix": 0.005008958,
+        "palloc": 0.012869625999999999,
+        "full": 0.015605375000000001,
+        "partition": 0.009075625
+      },
+      "selection_statuses": {
+        "portfolio": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "prefix": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "palloc": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "full": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "partition": [
+          "complete",
+          "complete",
+          "complete"
+        ]
+      },
+      "reference_sha256": {
+        "portfolio": {
+          "retail_n5000_t7-10_r0.json": "de02850b7d1763a948a592429fc11d75083b3912362359effbb2d04acc11d754",
+          "retail_n5000_t7-10_r1.json": "e90f01b5d0e2e6fff932efe676bee15765a9cc80ababc23c8001adfd39637bbe",
+          "retail_n5000_t7-10_r2.json": "887fd977152292b7ce4bee1ee3057f078fee9594f408c2f7bdae3356475ed90b"
+        },
+        "prefix": {
+          "retail_n5000_t7-10_r0.json": "b787a9947862c36d867a1a7b32988e17b01c263ddab9523974cd056cc07d64cc",
+          "retail_n5000_t7-10_r1.json": "a663675880fa0260603f9824c0443585ef89b06bda199fe87fa0693f691976c0",
+          "retail_n5000_t7-10_r2.json": "6e0b8177715c6b53f25406debf474f1416a894fd2ef25e676af4477e4750dd01"
+        },
+        "palloc": {
+          "retail_n5000_t7-10_r0.json": "ff549fb35951e6ef18cde0e62e3bfbbebfc4655637d6502d5ea1bc3bc552dda7",
+          "retail_n5000_t7-10_r1.json": "1e5cdb452db78260762d1857eb34e306c7e6637dddd2d17ed5fb0831d261cd9c",
+          "retail_n5000_t7-10_r2.json": "600078ffa2ca85f141fbd462d2bd64c57ed1113a8188fca9d15fb5176645e69b"
+        },
+        "full": {
+          "retail_n5000_t7-10_r0.json": "d348c6ac673018140fdef0aeeef66b7586c3fa189902233c09024f011d43c7e7",
+          "retail_n5000_t7-10_r1.json": "61be10a1d786aca455f2b512ca71265ab50bd9b20d3e661f492540f15625ef54",
+          "retail_n5000_t7-10_r2.json": "511590a319e9ed557798b422176ee28e658bf9dde9241dc70692267ab8dc24c4"
+        },
+        "partition": {
+          "retail_n5000_t7-10_r0.json": "7f4778753aca7d95aaa39bdc64f7ee4b95a7a8b3a9ec87ac62637f904abcd18d",
+          "retail_n5000_t7-10_r1.json": "82620c72b7d05845bea6adbcabb172f799bc5edd494c3ffbe7d12f45acc6079c",
+          "retail_n5000_t7-10_r2.json": "e17a6323428e55f8ba029c66efd0d24f76af46a2b3dcbeb4827d75f814f2368e"
+        }
+      }
+    },
+    "retail_n5000_t9-10": {
+      "plan": "prefix",
+      "selection_medians": {
+        "portfolio": 0.008839125,
+        "prefix": 0.003154375,
+        "palloc": 0.007204333,
+        "full": 0.008099875,
+        "partition": 0.0032302930000000004
+      },
+      "selection_statuses": {
+        "portfolio": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "prefix": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "palloc": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "full": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "partition": [
+          "complete",
+          "complete",
+          "complete"
+        ]
+      },
+      "reference_sha256": {
+        "portfolio": {
+          "retail_n5000_t9-10_r0.json": "76bffedb54872d68b03a923b62dd8283481d2f7a4be593b5795009aee3979eff",
+          "retail_n5000_t9-10_r1.json": "28edb871a96db4c4a9e831845bc9e3633fc4ef340e15d39184e2b34e507cb446",
+          "retail_n5000_t9-10_r2.json": "483c87ea23885abccafff80db17376425b8ba87320978ee8a1748caa7a55c18a"
+        },
+        "prefix": {
+          "retail_n5000_t9-10_r0.json": "945a5d1ac7d4b114841beaa72ecbffea8870bba0f350e179b27e720f0dfbea3a",
+          "retail_n5000_t9-10_r1.json": "cef8bd51e73fa48e18293c4ec11e1717ac4fffff94282f36d7ae6083474ffd6c",
+          "retail_n5000_t9-10_r2.json": "b123dc76f53d08810536dbbada76f7b8c2878a4c8e9370c756e762b401833e2e"
+        },
+        "palloc": {
+          "retail_n5000_t9-10_r0.json": "2627cb922e74dc95dd206e72db51e0ac595fb15fc1b03a1f49ebb9a68c0fa542",
+          "retail_n5000_t9-10_r1.json": "34c5215e118f2fdfc244f16e498df726f47b902aed997b90234671cc061d7b1a",
+          "retail_n5000_t9-10_r2.json": "54b19d8e884e06629f0463d23d511b3ec946db909fb53c652653492431f3a641"
+        },
+        "full": {
+          "retail_n5000_t9-10_r0.json": "da796606965cf915313a84f910bf45f74138d5734601dbd0dd647a9b4d111ff3",
+          "retail_n5000_t9-10_r1.json": "b3de6b5e7c7d639f582a7b311621fc3fd1605730a94a6ae80e222d4bac7cf181",
+          "retail_n5000_t9-10_r2.json": "eaa0035354a41a262d1114f0a82434fa9040b585697d7ad25005321657c53dff"
+        },
+        "partition": {
+          "retail_n5000_t9-10_r0.json": "7a4220a75c1a882f42bb2599f17fa8e23ecf7daa001f20832c8aebbee3217079",
+          "retail_n5000_t9-10_r1.json": "29385544633035703c4c3bb18c388d728b8846326f4c4f032dbac48b6a768bde",
+          "retail_n5000_t9-10_r2.json": "83079c7ee31d7ec3352aba8b2e015619ab63f1d10791bef276c055f74b498202"
+        }
+      }
+    },
+    "retail_n10000_t7-10": {
+      "plan": "prefix",
+      "selection_medians": {
+        "portfolio": 0.03133975,
+        "prefix": 0.011584666,
+        "palloc": 0.027702083000000002,
+        "full": 0.036171041,
+        "partition": 0.022696083
+      },
+      "selection_statuses": {
+        "portfolio": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "prefix": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "palloc": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "full": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "partition": [
+          "complete",
+          "complete",
+          "complete"
+        ]
+      },
+      "reference_sha256": {
+        "portfolio": {
+          "retail_n10000_t7-10_r0.json": "616d5c2b03dc8bd9596f10b1627b3da95bd1f35c02b86c914f2bfc21a98fd2a7",
+          "retail_n10000_t7-10_r1.json": "e99885dffd0a917806ff8233e4e15cfe4995d2ae0fe00a068bd07b726b35568a",
+          "retail_n10000_t7-10_r2.json": "d46aec519138a553622c5f736084555abd7918a72fa864dba53790a5c6f17c1e"
+        },
+        "prefix": {
+          "retail_n10000_t7-10_r0.json": "117b7fa251a03357565dcb77763127b568d7e238c267d5fd58779122d7781789",
+          "retail_n10000_t7-10_r1.json": "5e05e9c58b7728979b267ee7b33322e1f7b99ce78596175f33db329822bede37",
+          "retail_n10000_t7-10_r2.json": "7f1fa03e5c703649ef01977be3b31489b88ae6995828a1e3ea1fc5e5ff42361d"
+        },
+        "palloc": {
+          "retail_n10000_t7-10_r0.json": "46018c787b15d10a2e351fdbaf577cc060452e4c14f94806b045573cbefbb2c8",
+          "retail_n10000_t7-10_r1.json": "41bd706ed55592d95edbcdd26af8da3beef8c55391d2e2226d792a15bb30156b",
+          "retail_n10000_t7-10_r2.json": "d07610961633b3470474e76587a922971aa65ba900e002ce8b1fd2b4dacfd0ae"
+        },
+        "full": {
+          "retail_n10000_t7-10_r0.json": "b520c301056236d914393fe5503727eb2ff042a085f1ca08a062d784baa4ea2e",
+          "retail_n10000_t7-10_r1.json": "f39cf95da456a467f21cbd70fe1529d49c42400474be480a536a22c69d8bed20",
+          "retail_n10000_t7-10_r2.json": "7dba3bc52402fca91496e870a5503e5a3b8e9084da4d437117b32b2dde85576f"
+        },
+        "partition": {
+          "retail_n10000_t7-10_r0.json": "424fc06884f0da4294301d36e837bedd8ab48af7c41e5d6b2190dfa8090726f1",
+          "retail_n10000_t7-10_r1.json": "9cb95b74a4b168190cebe37d3f5b65bc791506545a1a06440f733099e11d3e78",
+          "retail_n10000_t7-10_r2.json": "cbcdd8f9d8e23372d3c0caf641b545c9e7470cd84e75c59f177ec37c1c06e070"
+        }
+      }
+    },
+    "retail_n20000_t7-10": {
+      "plan": "prefix",
+      "selection_medians": {
+        "portfolio": 0.069113042,
+        "prefix": 0.028718833,
+        "palloc": 0.061840875,
+        "full": 0.095172457,
+        "partition": 0.06554275
+      },
+      "selection_statuses": {
+        "portfolio": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "prefix": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "palloc": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "full": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "partition": [
+          "complete",
+          "complete",
+          "complete"
+        ]
+      },
+      "reference_sha256": {
+        "portfolio": {
+          "retail_n20000_t7-10_r0.json": "fa715435bcaff3119a89bf1f056bcf22d260dc14dc0ec4e7803ac0ad1fa574e9",
+          "retail_n20000_t7-10_r1.json": "ef4aa870f57b818d6cbb91dd9a3afcd50f2d66eaa87fe48ff77a38bbccbe8a13",
+          "retail_n20000_t7-10_r2.json": "ee2e1eec44ed502c9490a35727740d23f47457155761fbe0deff63f02ec0cdda"
+        },
+        "prefix": {
+          "retail_n20000_t7-10_r0.json": "9871078775997c1c88af138cb21a431254e50e94397daf8f0d92ab179525108b",
+          "retail_n20000_t7-10_r1.json": "39fc3f1354012f2ce096e9c4ebfd3b98b1da91ab1cf208e425c77cc94e824bb2",
+          "retail_n20000_t7-10_r2.json": "ede5c8963ffd153e742d86dc86313c0c36e3c4d9843c2dca98744e58801c596a"
+        },
+        "palloc": {
+          "retail_n20000_t7-10_r0.json": "8630ea347cd8e94373c7a8dea96c81c88726adc7fc49310bd55dd16c53704595",
+          "retail_n20000_t7-10_r1.json": "872653ac279a35dee9127a0a3a22cd59dcdb854d179364a103bea219598a594a",
+          "retail_n20000_t7-10_r2.json": "ec0109b85ada350f6e06f514ff5b09a89b076f6f0e74d0765f73d822ac90ab7c"
+        },
+        "full": {
+          "retail_n20000_t7-10_r0.json": "6caaa83e1e43c50c92f28c961e84e5e1d44d9e68c54af392e9eb5d59d6cdca98",
+          "retail_n20000_t7-10_r1.json": "5a6b16e4f7a470b451e6bdea8cb76e1b26fd6fb572a4a541e35874db36656227",
+          "retail_n20000_t7-10_r2.json": "a3ce2d61f92ec71ab3b1e7fb2bc94417fea71788f312133fc33917f1f8f4057b"
+        },
+        "partition": {
+          "retail_n20000_t7-10_r0.json": "8c3cfa9de9d3403186cfa40e509813bb2a86ca97bd1578cf9dfc2758db442cbd",
+          "retail_n20000_t7-10_r1.json": "ee6b5b350d6b513a1a0439faaf253e6d1a711ea270991eb9142468e7f578984c",
+          "retail_n20000_t7-10_r2.json": "899d8c5741933990ff3d3f506197bad1b8d7f40e5f1770e1764e045cf52be9d1"
+        }
+      }
+    },
+    "retail_n50000_t7-10": {
+      "plan": "prefix",
+      "selection_medians": {
+        "portfolio": 0.19578733399999998,
+        "prefix": 0.094036249,
+        "palloc": 0.168478417,
+        "full": 0.347280541,
+        "partition": 0.34289608299999996
+      },
+      "selection_statuses": {
+        "portfolio": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "prefix": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "palloc": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "full": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "partition": [
+          "complete",
+          "complete",
+          "complete"
+        ]
+      },
+      "reference_sha256": {
+        "portfolio": {
+          "retail_n50000_t7-10_r0.json": "8851750f944b72850a1051d8a67d8096bdf4671e10baf3d85cb53004634e1322",
+          "retail_n50000_t7-10_r1.json": "8d617206ebd7fbc7382a5ae28ca8dc29be8f4e291fd693b0c5016d16d833da89",
+          "retail_n50000_t7-10_r2.json": "c04c48c6fa23686a32088209aae746e6ac6d0ca51996db829e064366f99fb580"
+        },
+        "prefix": {
+          "retail_n50000_t7-10_r0.json": "79498ebcdf52760f901dfa2096c540b1b50f342caf00b97c1a93c37e9fdf63fe",
+          "retail_n50000_t7-10_r1.json": "6d1813ac66d77ec295b78fe649de96f22875020964ac073188a3935b85630a2e",
+          "retail_n50000_t7-10_r2.json": "74527aba32fd0848752d684548894cfd3e739dd93c7668a23e2e323ae74dd53a"
+        },
+        "palloc": {
+          "retail_n50000_t7-10_r0.json": "447a08031ace876e08398cf955f2d6e923ac3212ab31da10eb72297b35d51bc5",
+          "retail_n50000_t7-10_r1.json": "ceea223682c0c9b3eae7074ccc727399e4a0d4fe0cb48d1804314c942801edb7",
+          "retail_n50000_t7-10_r2.json": "e4a332ba9a957d5fc17460a1c91a7ef90286c30676448cfb5eb19fb9607e900f"
+        },
+        "full": {
+          "retail_n50000_t7-10_r0.json": "8cafa3c8b3d713a5cc1f2fd1236fea8a496bbd4f8fa87a679259799ff552fe8b",
+          "retail_n50000_t7-10_r1.json": "c1a19bc543d456f03ccb1a8548dcc734c1cced09695d4078b2d27bcec092c5d9",
+          "retail_n50000_t7-10_r2.json": "b9904a6dae3c825449cb2c80759103b745582f2bbfc57f399472c53b880e157b"
+        },
+        "partition": {
+          "retail_n50000_t7-10_r0.json": "d230d5100222441c87be402606456e17181c9b2f3fbbaf89da0e65e7fa66930a",
+          "retail_n50000_t7-10_r1.json": "0a85591c8009202fe41f21c7bf3e2881eda8fcac74ee17c565336c6b50c43649",
+          "retail_n50000_t7-10_r2.json": "ca1f117390ddba1b514f56a100e47da2aba2b6c4e6dd6823c33e6e3fc60eaa76"
+        }
+      }
+    },
+    "retail_n88162_t7-10": {
+      "plan": "prefix",
+      "selection_medians": {
+        "portfolio": 0.397830958,
+        "prefix": 0.229568833,
+        "palloc": 0.364624708,
+        "full": 0.6055620420000001,
+        "partition": 0.952300499
+      },
+      "selection_statuses": {
+        "portfolio": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "prefix": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "palloc": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "full": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "partition": [
+          "complete",
+          "complete",
+          "complete"
+        ]
+      },
+      "reference_sha256": {
+        "portfolio": {
+          "retail_n88162_t7-10_r0.json": "c92ff81c6e81051413d2a1aceb08285cbd7d5c434fd3b5a6bc90621122872013",
+          "retail_n88162_t7-10_r1.json": "4c4892917639632724364b893ebf0757767ea0683e6e1283bdaca08b415ffbec",
+          "retail_n88162_t7-10_r2.json": "863f519f0ffe7d297f32dcceb55c6b5eb15837c3df6548998c2ea57106bbd753"
+        },
+        "prefix": {
+          "retail_n88162_t7-10_r0.json": "8a157bc9f520e7e3b935865e9bbcde27c2f3a197cce9abb8e325053479023737",
+          "retail_n88162_t7-10_r1.json": "fdfb5b5c18bbbda9ebf3a662cdf0e7fe900989522682520e348322af5033a5a8",
+          "retail_n88162_t7-10_r2.json": "5b3cf5794aebbc4ce0775bb0a1a8d6c68a08cbd8444b8beba36c1b288836f6fe"
+        },
+        "palloc": {
+          "retail_n88162_t7-10_r0.json": "d6655f2de3adc3b648d68a67da93b21b8a80f74eb1ee4884be5ad3a79dba1262",
+          "retail_n88162_t7-10_r1.json": "f9e1e9e22c589e1ee9698df624e0ae8e6c0db1d380d84a45c40633dfd15ed381",
+          "retail_n88162_t7-10_r2.json": "a1ae40ef3cf8b126245d44ff6c57028b413cf23542180b720a5005e48ce2597e"
+        },
+        "full": {
+          "retail_n88162_t7-10_r0.json": "6869ed0ca5f35506c235dc46408bb53f35ddd909bf88377b11d2d7bf23996aa1",
+          "retail_n88162_t7-10_r1.json": "ee274785a6d6504893d49e81874eb791ba507b14af263d9c1293217e6dc9b08f",
+          "retail_n88162_t7-10_r2.json": "e5e3792e31783ec521c31cd653a44904a8c8840e81e76778fa121b5ecb056e0a"
+        },
+        "partition": {
+          "retail_n88162_t7-10_r0.json": "c54e118abfac53c7a3747bb2f5e2fdd31a1fdd61b80f64eadaa3fa105dafa406",
+          "retail_n88162_t7-10_r1.json": "8dbedb6c9d68008cff325a7283dd2591c872fcfafb7beb7f5ee56f8002992fd3",
+          "retail_n88162_t7-10_r2.json": "cd9c33a5f8200d0495ab872037150b66c5d73c0b95c77bf160f48c85088d4dfe"
+        }
+      }
+    },
+    "retail_n4830_t7-10_distinct": {
+      "plan": "prefix",
+      "selection_medians": {
+        "portfolio": 0.015385875,
+        "prefix": 0.00485,
+        "palloc": 0.012907918,
+        "full": 0.015369833999999999,
+        "partition": 0.008892791
+      },
+      "selection_statuses": {
+        "portfolio": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "prefix": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "palloc": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "full": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "partition": [
+          "complete",
+          "complete",
+          "complete"
+        ]
+      },
+      "reference_sha256": {
+        "portfolio": {
+          "retail_n4830_t7-10_distinct_r0.json": "42a745da2a12395ffb239762d0c91c4d936c342794e8b11f2a163979099c3387",
+          "retail_n4830_t7-10_distinct_r1.json": "2eaf927bc758b15d595903d773c119d6154bfa2c349a716840b408fb9b22768a",
+          "retail_n4830_t7-10_distinct_r2.json": "ffd982930ffa76a9c3226271be4b88f6f780f2f5d21572c8e8e82d623ae339c8"
+        },
+        "prefix": {
+          "retail_n4830_t7-10_distinct_r0.json": "3900a8c92dbbe0a34258fb63ed3f653c84fb47c7c80cca49b060c10af381f701",
+          "retail_n4830_t7-10_distinct_r1.json": "d358629cd3f43321f3e90ab6493e8ee46aa9012b6f4b35b538fe5b4530213f74",
+          "retail_n4830_t7-10_distinct_r2.json": "83e2acd7b8f10763b9dcafbe44989f3eaff3e1e4fbb16ce966a285b408f03f4f"
+        },
+        "palloc": {
+          "retail_n4830_t7-10_distinct_r0.json": "b152abf468ea12721596cf02fb4f09ec465e740e6d62ecea833f8ef597b09fba",
+          "retail_n4830_t7-10_distinct_r1.json": "d6bd6ecafeb445ac4cd70b704799209262ad36c63b76c448acf0bdf1f49acede",
+          "retail_n4830_t7-10_distinct_r2.json": "56c89ffd01f3f2d087b3d9733ac1378d6c72fcdc2383db2181978c97d314198b"
+        },
+        "full": {
+          "retail_n4830_t7-10_distinct_r0.json": "001c96ca55bbb0e65615ea373fbc564af7fe89e7127349878769267179af292b",
+          "retail_n4830_t7-10_distinct_r1.json": "cce18b99e3e1429d14e1406eed370bd9f3b3af00c351ef083c5b62676afb9256",
+          "retail_n4830_t7-10_distinct_r2.json": "fadb4c79b1fea849506e095356c4a4d2792b656f3b668700a80d0b1b77009e09"
+        },
+        "partition": {
+          "retail_n4830_t7-10_distinct_r0.json": "3094ea61fd45d7bb821a5e1c1c17e6d2e3d304ea8445ad337176e07ed7e15ac5",
+          "retail_n4830_t7-10_distinct_r1.json": "50d083397772d4a458668645fd8d1a36db62959bcb7a223729f5b40bc82f1b73",
+          "retail_n4830_t7-10_distinct_r2.json": "2d5d25df8c0b45205475a61aa1241b09943665363c89783fa38eb3506fb4e39d"
+        }
+      }
+    },
+    "accidents_n5000_t5-10": {
+      "plan": "prefix",
+      "selection_medians": {
+        "portfolio": 1.073967292,
+        "prefix": 1.0023575,
+        "palloc": 1.607482875,
+        "full": 1.180052042,
+        "partition": 1.631008875
+      },
+      "selection_statuses": {
+        "portfolio": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "prefix": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "palloc": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "full": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "partition": [
+          "complete",
+          "complete",
+          "complete"
+        ]
+      },
+      "reference_sha256": {
+        "portfolio": {
+          "accidents_n5000_t5-10_r0.json": "094b25afd681927f3cfd5cee4c586cc4c6ec3a452c6cdc3a819ff20ab4eb286c",
+          "accidents_n5000_t5-10_r1.json": "96e0c08dcb05ef7e599c653e9bba812b3e50a1f4e07b51796123db5c743c81d5",
+          "accidents_n5000_t5-10_r2.json": "cb4ce1fc12f8b74446ba7d73056619d0787e8b59e904533488156f24b10236d2"
+        },
+        "prefix": {
+          "accidents_n5000_t5-10_r0.json": "e43aafbaadcb61cea408e9f1839e57443c5e0b244d4cec70a0649ed2ff523a9d",
+          "accidents_n5000_t5-10_r1.json": "874dea35e5f3bf4550809b60b6b48d82a666c7c16878a29ccb903c9b3dbe86f7",
+          "accidents_n5000_t5-10_r2.json": "17038f5f78f753ea002d87fdb1684f5ddd5921a04cb287a5efbc0282127ba210"
+        },
+        "palloc": {
+          "accidents_n5000_t5-10_r0.json": "578d2cbc67470cfeaa1c86606b150cd8571605962bd727752bbad00e5786cf06",
+          "accidents_n5000_t5-10_r1.json": "136fc385f09d0cd38a74af0fa54f732b2aa2f07e71e9eb2945b79a05fb721ae5",
+          "accidents_n5000_t5-10_r2.json": "bb94ab29bc49787a7303edf042029c89ce38a192aad9fbf281bbf7c37bdc147b"
+        },
+        "full": {
+          "accidents_n5000_t5-10_r0.json": "1f685f85a65c858c12f0aca2486989a56169fee75f40ed1a3ca836ad53a74ffc",
+          "accidents_n5000_t5-10_r1.json": "ab1ae00b3928f7103b1392e97e82e9112f4d404eee368ad7df4f8bb5b69b78c7",
+          "accidents_n5000_t5-10_r2.json": "238f94e32075074494d744115178a45d4d7438822b336c7529aa8f11766aa22d"
+        },
+        "partition": {
+          "accidents_n5000_t5-10_r0.json": "f5ea4dcdff2d0e841a05893e820593b0712b8999bf422525530caddb4f9a1663",
+          "accidents_n5000_t5-10_r1.json": "9dfb831e0a6f604c891ae25b206aca7dca83187f98b8993cc69aa1ad0ac32e0b",
+          "accidents_n5000_t5-10_r2.json": "faba41978940e2802354cf7145cce504bda81d9760a4c1f45d188406c121e267"
+        }
+      }
+    },
+    "accidents_n5000_t7-10": {
+      "plan": "palloc",
+      "selection_medians": {
+        "portfolio": 0.327101916,
+        "prefix": 0.386154834,
+        "palloc": 0.293190084,
+        "full": 0.394762833,
+        "partition": 0.584766292
+      },
+      "selection_statuses": {
+        "portfolio": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "prefix": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "palloc": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "full": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "partition": [
+          "complete",
+          "complete",
+          "complete"
+        ]
+      },
+      "reference_sha256": {
+        "portfolio": {
+          "accidents_n5000_t7-10_r0.json": "088316984ef1f8592d0a78226fea4a9f1ba25f2c6c7b404176030fa693b936db",
+          "accidents_n5000_t7-10_r1.json": "bee738a903d14feeae026e998d2b74a609ae6da89934cf53746cf5a48128ef79",
+          "accidents_n5000_t7-10_r2.json": "348a496f018610c725891035771899a2ad479493f48a1c4b947668d7b40a171d"
+        },
+        "prefix": {
+          "accidents_n5000_t7-10_r0.json": "9d1d2635ad11407813c7c686a0b9b148de34409783816f4de35b14cba8dca343",
+          "accidents_n5000_t7-10_r1.json": "bcebdf15c36b23ded763513b525d7b308639bce1d8570669b98c6920a448cccb",
+          "accidents_n5000_t7-10_r2.json": "dde3255d49207b2553dd621cee663981ac8f513bfb61094f411c7387ecbb9ff3"
+        },
+        "palloc": {
+          "accidents_n5000_t7-10_r0.json": "b891eca0d21b43d0cf06bc57b5115dc8305ea5afff38dda447401dbe1c1d1470",
+          "accidents_n5000_t7-10_r1.json": "b7b8552fb598e8297895a66695878809f69fe8a3255b8dacab1b7d166a328934",
+          "accidents_n5000_t7-10_r2.json": "8899cd69c4a3280c7bf87d9ab8724b12ff517888602dd87fca897cc6ccec69c9"
+        },
+        "full": {
+          "accidents_n5000_t7-10_r0.json": "fe99a7c0d85d1dc94de845d741355eb9c896a7add5901a3849c70495a8c43b71",
+          "accidents_n5000_t7-10_r1.json": "1e99ec096975cec0ba0ab6aa4b3de8f5881bd77f23da60e6df7cdf308883468c",
+          "accidents_n5000_t7-10_r2.json": "56aa3974e2b3e2a10d5cd5d09732e13be01730566ab94757377de04a4be9d219"
+        },
+        "partition": {
+          "accidents_n5000_t7-10_r0.json": "a4d389121b76dbfbcf91d4f86bd1dd6f9079b3d48d5a46d0b87a61f22e47f920",
+          "accidents_n5000_t7-10_r1.json": "f434115e459e135d7ba21c7c88ad05db03b07f3505a9be5f161936d5e41a1950",
+          "accidents_n5000_t7-10_r2.json": "38f9d95485c798c3a2a6f505fef1811ff48a5b55acc12061f67b9d51e16828c1"
+        }
+      }
+    },
+    "accidents_n5000_t9-10": {
+      "plan": "partition",
+      "selection_medians": {
+        "portfolio": 0.022651583,
+        "prefix": 0.053183125000000005,
+        "palloc": 0.019991000000000002,
+        "full": 0.019952833,
+        "partition": 0.007923958
+      },
+      "selection_statuses": {
+        "portfolio": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "prefix": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "palloc": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "full": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "partition": [
+          "complete",
+          "complete",
+          "complete"
+        ]
+      },
+      "reference_sha256": {
+        "portfolio": {
+          "accidents_n5000_t9-10_r0.json": "8a59f52e8e34df0a5e26cea2cf4db0ffc4ac90774a086696a6ef5d832d94a112",
+          "accidents_n5000_t9-10_r1.json": "381c2aee3bda98a162cbb3ff2a234fb62c1d85be57ac6fca8dd9b9a6491bd2dd",
+          "accidents_n5000_t9-10_r2.json": "1048c54b821529c69159af960d0bffdcaa4b315be070320a662cb8d966628dd1"
+        },
+        "prefix": {
+          "accidents_n5000_t9-10_r0.json": "74deef3ef86b1611aeee99ab224891bd4b5275af26f607cb22beecd93b11c2d1",
+          "accidents_n5000_t9-10_r1.json": "ff5d9132a641c44c4978699dfca2ecb5e3b191c4dc6e28301a5b8c36b8086276",
+          "accidents_n5000_t9-10_r2.json": "25c99c54f0489925a247c9322b03d5e6e82926a0812584a90ab710ab53c8ab5f"
+        },
+        "palloc": {
+          "accidents_n5000_t9-10_r0.json": "2bcc2b0b1ec388863d38805d2a20a107d82688451a5f3c9a342b70bccf76fe07",
+          "accidents_n5000_t9-10_r1.json": "a288689d8d6cf95a04e3ce0558910bb95509f6af204d684c40bd8247028bde13",
+          "accidents_n5000_t9-10_r2.json": "525e15ecb65f44bbb8b38a58336b5eac079fc4ff75c7043a866e639ae725c063"
+        },
+        "full": {
+          "accidents_n5000_t9-10_r0.json": "56ae61a1f10b5ff14eb93023effdb651b4ce43cbb82c82b47c07bb3225685376",
+          "accidents_n5000_t9-10_r1.json": "2577950070d7051a4fe808d0cadb5c497c6b1629d0cdf1c077e1fa7946cd0061",
+          "accidents_n5000_t9-10_r2.json": "78b61f7eed65cfbaf8a0ec3bfa8e774b78be864b322608f72baf23ce311c61c7"
+        },
+        "partition": {
+          "accidents_n5000_t9-10_r0.json": "d87564c713c4fe4f68a2b64db06152341e5710d22dcbfbae8b486cb625f23d66",
+          "accidents_n5000_t9-10_r1.json": "dfd84ce43144ffc48ea771fa24b41eb0a03aae3b0f7dbaddda2e6fa1eba02a0c",
+          "accidents_n5000_t9-10_r2.json": "c274f36b0537f16da475682d7008c01d009f7bdab770f3969cdfe69bb738a6f9"
+        }
+      }
+    },
+    "accidents_n10000_t7-10": {
+      "plan": "palloc",
+      "selection_medians": {
+        "portfolio": 1.178089583,
+        "prefix": 1.33438125,
+        "palloc": 1.122505666,
+        "full": 1.2795845,
+        "partition": 2.368368583
+      },
+      "selection_statuses": {
+        "portfolio": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "prefix": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "palloc": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "full": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "partition": [
+          "complete",
+          "complete",
+          "complete"
+        ]
+      },
+      "reference_sha256": {
+        "portfolio": {
+          "accidents_n10000_t7-10_r0.json": "14cd9118d0270a92c24ba6e51d9156673dfc0ed8b0d12ecfa9d229242a9b2576",
+          "accidents_n10000_t7-10_r1.json": "bbe748cc3fbe197664d640de5bcd5f117717ffd3771041da85be8190d44f1e46",
+          "accidents_n10000_t7-10_r2.json": "803bb15b74a92a3c05618e3de44fe550bb71626135610db22afe98a820cdb844"
+        },
+        "prefix": {
+          "accidents_n10000_t7-10_r0.json": "6ce16086c7857eadeaa2a9f8ae730ec969de1422e56ff2d67f74a78b7b8030b7",
+          "accidents_n10000_t7-10_r1.json": "a2adb51cd0f323aef56d7229164c7cd990a899b4bd38178f71db7ddf5676341b",
+          "accidents_n10000_t7-10_r2.json": "b238f3441a141c4031612aecd164958b121e7c5339fcea3be22ddead2a3b82be"
+        },
+        "palloc": {
+          "accidents_n10000_t7-10_r0.json": "150eb2588089ca610ddafcb4172d6c4e5ec946c3512d3461a985aadf9300b9a9",
+          "accidents_n10000_t7-10_r1.json": "b734426382256f97e9d347e83a1d99ae9f474d828b72b20dae059b27a64a35bb",
+          "accidents_n10000_t7-10_r2.json": "bdb20c086bc866a0c5e182f9e2ac3779ef048bd69571f047253f2e3dfe7c1cdb"
+        },
+        "full": {
+          "accidents_n10000_t7-10_r0.json": "875547e6b5ad2b3017dade3608d6901098b37d108c3f54d96a5c5c556a06c3bb",
+          "accidents_n10000_t7-10_r1.json": "fae441665f37a13a190fbf9e21888508287f1d79cc3adb2f6d7fb339128069d3",
+          "accidents_n10000_t7-10_r2.json": "74a57c4ccef4516665424b6662fd3e26d512b0b65caec0d31fbbbad3bc442fa8"
+        },
+        "partition": {
+          "accidents_n10000_t7-10_r0.json": "6509600ef82838dfb60121366ed46a5c69fc9cc1e16937858efafeaaf4682c30",
+          "accidents_n10000_t7-10_r1.json": "0c4734ad83ea3aef2ba34b45cbd65999ba12019004d43e5b2a06c892ad392b48",
+          "accidents_n10000_t7-10_r2.json": "95aafdd1f8ee6d0a09d5bba57efd207a6198a9744e021acf15bb353f78482959"
+        }
+      }
+    },
+    "accidents_n20000_t7-10": {
+      "plan": "palloc",
+      "selection_medians": {
+        "portfolio": 4.645034583,
+        "prefix": 5.391883792,
+        "palloc": 4.355595458000001,
+        "full": 4.749209,
+        "partition": 9.713885292
+      },
+      "selection_statuses": {
+        "portfolio": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "prefix": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "palloc": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "full": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "partition": [
+          "complete",
+          "complete",
+          "complete"
+        ]
+      },
+      "reference_sha256": {
+        "portfolio": {
+          "accidents_n20000_t7-10_r0.json": "661fd99440733c3465ac1a609437906bee2ef1dc90938844850a82780507571c",
+          "accidents_n20000_t7-10_r1.json": "c888a080b2af49a40a10d7c6e4630637e919888b7bca55e95e4b3c71dced25d9",
+          "accidents_n20000_t7-10_r2.json": "d2cf1e29cab567849539255deb204a305d0b526ba94c931fb73d673df5e7861c"
+        },
+        "prefix": {
+          "accidents_n20000_t7-10_r0.json": "8e50112808673539d58895b315c2f1be8d4d1c504a1a29498dc4d66854bb4c86",
+          "accidents_n20000_t7-10_r1.json": "5c836ec1ca1962c4db0a3d3b58970de1e0f8c8b160b49a6454ed0c87bbe2554f",
+          "accidents_n20000_t7-10_r2.json": "cc387424c47ce6a7c2396e11c198f1970fb1c9390959767f88af7fa5088e44f5"
+        },
+        "palloc": {
+          "accidents_n20000_t7-10_r0.json": "6b35323cb48a872fad5b7820b85eb97304a830cda915c002410045695ef9b2f1",
+          "accidents_n20000_t7-10_r1.json": "95cd7b0316f1c401d5a1e74b37aac01fbd4001701645a148cb673b42ff5be01f",
+          "accidents_n20000_t7-10_r2.json": "5d97bc71f2291e387d7cf7e379710843cf06ef033024b1123e9bb0db7bdd0d2f"
+        },
+        "full": {
+          "accidents_n20000_t7-10_r0.json": "6c37f1c98a45265479c66bca7b5d03f6238a3e0a8b6b941ac66ae3aecdd08a02",
+          "accidents_n20000_t7-10_r1.json": "4727f6d5eda309b01885da8f83180f495316d22210539c3451f55c06e9bbebde",
+          "accidents_n20000_t7-10_r2.json": "4846b8558f97802d1b0ef02682e000381dacbc5c244e51de5fc77f28c9f1f47c"
+        },
+        "partition": {
+          "accidents_n20000_t7-10_r0.json": "44d048c31da927420c876feba160eee7eb329f55123be3935b9bda0b8c43cd3a",
+          "accidents_n20000_t7-10_r1.json": "2008b661d7646fd2114e9850dc87be1bf30c7abeda0633f0006039ee4b8612e5",
+          "accidents_n20000_t7-10_r2.json": "81c4ac46a18dfff5876689a96d91487498c1e2905b892647df0d84d54d72d925"
+        }
+      }
+    },
+    "accidents_n50000_t7-10": {
+      "plan": "palloc",
+      "selection_medians": {
+        "portfolio": 30.263534,
+        "prefix": 34.422608415999996,
+        "palloc": 28.751186876000002,
+        "full": 29.246677374999997,
+        "partition": 65.02179745800001
+      },
+      "selection_statuses": {
+        "portfolio": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "prefix": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "palloc": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "full": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "partition": [
+          "complete",
+          "complete",
+          "complete"
+        ]
+      },
+      "reference_sha256": {
+        "portfolio": {
+          "accidents_n50000_t7-10_r0.json": "b941951f1cbf489d16f96718b7c529d67d98469033e39df2f48bbedda64edbaa",
+          "accidents_n50000_t7-10_r1.json": "99075b08d42c987f8e366148b0fc631120524486a85fb56b4570810a34de04ab",
+          "accidents_n50000_t7-10_r2.json": "17ce1bdaa9bd3ff403f05b81ee3151544c9c74e5e5e5eee0c61244baee8302dd"
+        },
+        "prefix": {
+          "accidents_n50000_t7-10_r0.json": "7ccc75ccaadcccf3e739989aa1136712adc285808fa7bcc46dd3ef3648536b08",
+          "accidents_n50000_t7-10_r1.json": "205d73d21046f54976cf4a3cbcfaed8e84fdf47418b72e8306eb8ffbb3437607",
+          "accidents_n50000_t7-10_r2.json": "22505dcdf5a2eb1c44fbe34e017218387418633bdabbc8aedcc732b5c7d323b3"
+        },
+        "palloc": {
+          "accidents_n50000_t7-10_r0.json": "c35af09a0aeea9753fd9a77e0897d37c9340c98f2fa96ac80a1738d230061f6c",
+          "accidents_n50000_t7-10_r1.json": "6c13764ca1a4f01a81fc700f973c44e38aa510129dce04d0d968156118276d40",
+          "accidents_n50000_t7-10_r2.json": "b1e6a270e36310565715151f75c660405703e2f812c292a5f908203c90af47ad"
+        },
+        "full": {
+          "accidents_n50000_t7-10_r0.json": "279278ec773d818f2a19cae42b35a07e75a8c5b370f7fb56a8d90b83bf5713c4",
+          "accidents_n50000_t7-10_r1.json": "0a8069ecce2bf88b9db0026fa85ced795e6677b66a6aa13c39aade8186407624",
+          "accidents_n50000_t7-10_r2.json": "0708df430ed0d614ee73ebf81b9079ff75fc958237d5e4252a1ff3296c131d2c"
+        },
+        "partition": {
+          "accidents_n50000_t7-10_r0.json": "8a2c228e5cdf52124191db4bf88a44a5a9ecda8e9b6546085a6e081b2e885f02",
+          "accidents_n50000_t7-10_r1.json": "d2ae5da1b9017e47119e7830052ce5bdf8f004adaaa75764f8f53ff634bacd61",
+          "accidents_n50000_t7-10_r2.json": "7735c9a3613b088c9444bedda6f12a340126ad1102b23fee781dc96dfe61ef22"
+        }
+      }
+    },
+    "accidents_n100000_t7-10": {
+      "plan": "full",
+      "selection_medians": {
+        "portfolio": 145.443144209,
+        "prefix": 151.272243084,
+        "palloc": 146.50973516599998,
+        "full": 140.793003416,
+        "partition": 324.0680315
+      },
+      "selection_statuses": {
+        "portfolio": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "prefix": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "palloc": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "full": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "partition": [
+          "complete",
+          "complete",
+          "complete"
+        ]
+      },
+      "reference_sha256": {
+        "portfolio": {
+          "accidents_n100000_t7-10_r0.json": "c78e3e0de91fbc3b007cf9107a3707ab89c3d8d20a6466f8cb3326e854159110",
+          "accidents_n100000_t7-10_r1.json": "529c8cd2d325db1d6fbf899a2b6de017a8fc0d25cadbbcb3846ae997e7c3462e",
+          "accidents_n100000_t7-10_r2.json": "4e7764a50331bc6e54e1a495ef8148fc469c8ab50fcba872f0a9f18d1f950389"
+        },
+        "prefix": {
+          "accidents_n100000_t7-10_r0.json": "e8a01b0fe96e49a91021b0bc2f204d38dabd85cc3b14dd4c7471cc6eb57851da",
+          "accidents_n100000_t7-10_r1.json": "adba3559a80ec905165d3e7d14982d9db99a094853e4ccb32f1a285e254c278e",
+          "accidents_n100000_t7-10_r2.json": "c4c1c0655ea661e74a1e0096337185a99f2407daf73473cbf21d51cedcf724d3"
+        },
+        "palloc": {
+          "accidents_n100000_t7-10_r0.json": "2828becc235a9b3f0bd6c6f55a7f7ea017c3bbb4e67ccb51dc2b95a52a5b922c",
+          "accidents_n100000_t7-10_r1.json": "88fac91aabf2701ab403d00afd67507586822bbf450de88a65a6cc3e4b1add21",
+          "accidents_n100000_t7-10_r2.json": "47eea3a6fe6e274d162312371c6e90f054befa2537d1415d5a4a2e881d100acc"
+        },
+        "full": {
+          "accidents_n100000_t7-10_r0.json": "a69e7e594b487323c193d6ddc8af014a4e512286159c627397c62c18a32a206a",
+          "accidents_n100000_t7-10_r1.json": "deadbf196cd714ca7ce488cbba1e7d6f486c5359ddf9e23fd3ca8fbb0bdf8154",
+          "accidents_n100000_t7-10_r2.json": "d01411273c3186e78d3247d5d23844c8613469fea91209799cbc6b2bd777b1a7"
+        },
+        "partition": {
+          "accidents_n100000_t7-10_r0.json": "3024450981e118a1e863ba9725cd7e9cb03b90db7b325bba245fe20922898d3c",
+          "accidents_n100000_t7-10_r1.json": "5f5aef97d6ffdcdb68bc57b6de108ed4135957ba7a688e0127da66150c240334",
+          "accidents_n100000_t7-10_r2.json": "2b41e603f7f46187062ad527182aec33e776ac729143db51370ac296e068b12d"
+        }
+      }
+    },
+    "accidents_n4999_t7-10_distinct": {
+      "plan": "palloc",
+      "selection_medians": {
+        "portfolio": 0.31216670799999996,
+        "prefix": 0.376188667,
+        "palloc": 0.283662334,
+        "full": 0.39016575,
+        "partition": 0.5891642500000001
+      },
+      "selection_statuses": {
+        "portfolio": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "prefix": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "palloc": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "full": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "partition": [
+          "complete",
+          "complete",
+          "complete"
+        ]
+      },
+      "reference_sha256": {
+        "portfolio": {
+          "accidents_n4999_t7-10_distinct_r0.json": "bcaa4c59c6830727d2c01eaf29186c9987c3e1685d3a039bb99a20db5e53f29f",
+          "accidents_n4999_t7-10_distinct_r1.json": "25c9c2fd5044e602e298ff53c9ddd9d01228889071e17c0ee068ffa7c8f5a3eb",
+          "accidents_n4999_t7-10_distinct_r2.json": "419112be6c9edb888757ea014f05d6ec049df035fe8af0dcf6938ddc720fb38c"
+        },
+        "prefix": {
+          "accidents_n4999_t7-10_distinct_r0.json": "74243205ee222a77f9062bdcba839c31e5f2a6a20b261ee7b47f806d6f6da4ea",
+          "accidents_n4999_t7-10_distinct_r1.json": "f3299ab5e64dc89ad1473c8aac902a33f758b86b3fba3e274c0bc13299277447",
+          "accidents_n4999_t7-10_distinct_r2.json": "23dd016febbdfe2c8fee18391281ce48a0c3c5185c781376f23188ff665cd1e1"
+        },
+        "palloc": {
+          "accidents_n4999_t7-10_distinct_r0.json": "c7085dd95ef80815c97070c80ca84ae4b21c4354a421a3b7683809869ab315dc",
+          "accidents_n4999_t7-10_distinct_r1.json": "97707b6d9ab536b24384a91e997985a289828b8c7c054c0fa8f257f98d6ed3b5",
+          "accidents_n4999_t7-10_distinct_r2.json": "5bcb8588d4297cba6ea9c0a806dc3fc67854f2f3513ed22bd1f0d8324a366191"
+        },
+        "full": {
+          "accidents_n4999_t7-10_distinct_r0.json": "8597f9d0a494773c3645ac2e5d60b9095210836ca2eeef92035d4165767116bd",
+          "accidents_n4999_t7-10_distinct_r1.json": "4799b9cabd24d598a0466aa5cfcb57d88f0158e3bb32481f29dc1cccb8beb62b",
+          "accidents_n4999_t7-10_distinct_r2.json": "1b6f51faabdfb4cc46e7038e29710e703d760b5374c1962aa03a1e3826c6aad3"
+        },
+        "partition": {
+          "accidents_n4999_t7-10_distinct_r0.json": "06ab00574167e4b85b8122f9c09356582308d193c54123884e9f5cf23129efa7",
+          "accidents_n4999_t7-10_distinct_r1.json": "52eedc1d300b2633ddcc8ecac5f56130cc5e50edc410ab2e5732fd7ec9b0b030",
+          "accidents_n4999_t7-10_distinct_r2.json": "c21c823b780d1cd7c6dc1e75fba7b158ed5d9ecc40d4ecf818d3b741068cdd35"
+        }
+      }
+    },
+    "kosarak_n5000_t5-10": {
+      "plan": "palloc",
+      "selection_medians": {
+        "portfolio": 0.076453,
+        "prefix": 0.07517675,
+        "palloc": 0.072388375,
+        "full": 0.09926987599999999,
+        "partition": 0.092821584
+      },
+      "selection_statuses": {
+        "portfolio": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "prefix": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "palloc": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "full": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "partition": [
+          "complete",
+          "complete",
+          "complete"
+        ]
+      },
+      "reference_sha256": {
+        "portfolio": {
+          "kosarak_n5000_t5-10_r0.json": "66ca011a38621704d1fb35d49acf72e90605dac78b3cada1246f39c43fa88b86",
+          "kosarak_n5000_t5-10_r1.json": "651ec6f857de0a0a5bcc387b5c70fdb5518325e0ea71ea1edf3241efa76c8110",
+          "kosarak_n5000_t5-10_r2.json": "2509e0f2c22c0ef3a3946e3b9a242c210f40710563ad84faee027a112d8be1cf"
+        },
+        "prefix": {
+          "kosarak_n5000_t5-10_r0.json": "17349d9248a2954fd70be78059f3fa02bf9086ebb13469cc83a62e076d784e81",
+          "kosarak_n5000_t5-10_r1.json": "2082fdd1f189307c8627620b496445c54b31ec9a68781ea01a16b6a0d6058067",
+          "kosarak_n5000_t5-10_r2.json": "017c69d45d2b549f5060f13306687aad8c9b4ca48d8999322e59ccd1a30718a7"
+        },
+        "palloc": {
+          "kosarak_n5000_t5-10_r0.json": "8cc404d7bc554cce139ac0f3fb50a4e539272a5b5add4af517972cc118254212",
+          "kosarak_n5000_t5-10_r1.json": "b716e8fbb1c784068925f71cac536a8e48e1274bbb1b8d992f4a0308d637d322",
+          "kosarak_n5000_t5-10_r2.json": "d9d94704f7224869a759d46cde178a29a2241d12cb122d3e013ed22b40ad3b52"
+        },
+        "full": {
+          "kosarak_n5000_t5-10_r0.json": "d401e7d6c3f9adaca19ad8f734d6af3b668997f885fa4d0f8a5d9bc4c77d2754",
+          "kosarak_n5000_t5-10_r1.json": "0d7b28619415caee331960194d3403f3a984c8e64e799c7c5b349124d3660212",
+          "kosarak_n5000_t5-10_r2.json": "89269b13a19a15ac5b998c99f1ef71557851238f5758210ad8f58807a1f1e5da"
+        },
+        "partition": {
+          "kosarak_n5000_t5-10_r0.json": "932ac987d757a020f0fbf5a2ad7d09c0ea8c7b2ea89865ad9df7fcaab6c111c1",
+          "kosarak_n5000_t5-10_r1.json": "6f333fdf4dee41e1fddfbb955896faf18b4b3546d5d0bac94a4c1b718d35ea2c",
+          "kosarak_n5000_t5-10_r2.json": "59d2ceb1be2dd6a5aab2a8e01a1f18de02468a222ff95e57d4e04dd5036b5737"
+        }
+      }
+    },
+    "kosarak_n5000_t7-10": {
+      "plan": "partition",
+      "selection_medians": {
+        "portfolio": 0.012956542000000001,
+        "prefix": 0.021022459,
+        "palloc": 0.011685208999999998,
+        "full": 0.014105541,
+        "partition": 0.009677791
+      },
+      "selection_statuses": {
+        "portfolio": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "prefix": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "palloc": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "full": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "partition": [
+          "complete",
+          "complete",
+          "complete"
+        ]
+      },
+      "reference_sha256": {
+        "portfolio": {
+          "kosarak_n5000_t7-10_r0.json": "06a212814ad1c82f6971621954a22f4bd15179b1e1b4283fa7072dc89227d6b0",
+          "kosarak_n5000_t7-10_r1.json": "3acb4140a25b72740a415171b1016554f6deb1d8a0b2fbb4dce8a336b042e13d",
+          "kosarak_n5000_t7-10_r2.json": "475f8487fea290b7c5283cf0129adcdd83f06898342da99b5a3beb999e98b231"
+        },
+        "prefix": {
+          "kosarak_n5000_t7-10_r0.json": "2b968cc79ca67b6310bb15c2555a80b48616fff1dd0987496850885ebfa96447",
+          "kosarak_n5000_t7-10_r1.json": "b59e5def64172486ff6c3176bc4ef10ac88e504a3c6fab6e3183e2deae4d94ba",
+          "kosarak_n5000_t7-10_r2.json": "ccace9e453f92d48950f240c0a86450144d023035d1cb796aff8c06c4cd7e6a2"
+        },
+        "palloc": {
+          "kosarak_n5000_t7-10_r0.json": "3b0eed907c773570679f29a36039f548589ee90b42a66ad656acfa30fb0b41fc",
+          "kosarak_n5000_t7-10_r1.json": "57d3fd40878588d8db0584f33b4b2374feeb18d14486e7077fe59e62c3e83e28",
+          "kosarak_n5000_t7-10_r2.json": "4e5f82da9381c137ce357fd8b99c85e7926cb29553418f745555129f1de3e805"
+        },
+        "full": {
+          "kosarak_n5000_t7-10_r0.json": "825c6274a632279d35548b787b7c4d28b0ba22d63208972faa300d27b76d8cc5",
+          "kosarak_n5000_t7-10_r1.json": "412d0d3c4b7ac4420ff59381d7865f89378d551cfdf637f9ca5671597f8b333b",
+          "kosarak_n5000_t7-10_r2.json": "c001030dcfe6dc072aedec6a63beb1e49278e0584de8414c00da6b6a84ab2531"
+        },
+        "partition": {
+          "kosarak_n5000_t7-10_r0.json": "e171fdb980b028cbdefd54609fa9d2a07b848f82d432953cbbeced80523b62e8",
+          "kosarak_n5000_t7-10_r1.json": "2b88b01850e16fe3035f46edabc0899e0699269f4fc9d76519abc4df30e42274",
+          "kosarak_n5000_t7-10_r2.json": "61d96443c21c405b910aa3c0b601aa845ee2977b0b55902e76808cdef406a55d"
+        }
+      }
+    },
+    "kosarak_n5000_t9-10": {
+      "plan": "partition",
+      "selection_medians": {
+        "portfolio": 0.008906375,
+        "prefix": 0.007171542,
+        "palloc": 0.008034208000000001,
+        "full": 0.008066166999999999,
+        "partition": 0.004487375
+      },
+      "selection_statuses": {
+        "portfolio": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "prefix": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "palloc": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "full": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "partition": [
+          "complete",
+          "complete",
+          "complete"
+        ]
+      },
+      "reference_sha256": {
+        "portfolio": {
+          "kosarak_n5000_t9-10_r0.json": "24a61f366736fe84b6503aeecfb9212220f96269295a3c8ebd257c902a2202d2",
+          "kosarak_n5000_t9-10_r1.json": "cc5aaaf45ed28dc09b1a8670582a01ca9b427cf9269a2ca8f9b76250d20d99c1",
+          "kosarak_n5000_t9-10_r2.json": "3a4cc759489826e169213d87e12174cb7c3fe0b8c2f76b6061987227921b52aa"
+        },
+        "prefix": {
+          "kosarak_n5000_t9-10_r0.json": "fdbb5c1d7839a18862d858e6807d333bf3707835077b45eac0fa583353eb65e0",
+          "kosarak_n5000_t9-10_r1.json": "9ab8bdf5d4ed415511434382e7249ebff95b3e91c51bfa5905422941a4b92b4b",
+          "kosarak_n5000_t9-10_r2.json": "412a1163296ba17093390afab31cca72009714930637efa3d1644d13b5ffba3f"
+        },
+        "palloc": {
+          "kosarak_n5000_t9-10_r0.json": "da3d396beac2bcbff68b27a70979c8e6cd77b5f3416238901d212ccda9ec14d8",
+          "kosarak_n5000_t9-10_r1.json": "2befd5554da18b6ffe55a581f947763ec5048b40380c07fea66f1353a9aaa4ed",
+          "kosarak_n5000_t9-10_r2.json": "6165c1278cc3aecea35de74339645eed5d5e2c749907bf9bfc34eceda7baa1c3"
+        },
+        "full": {
+          "kosarak_n5000_t9-10_r0.json": "8a89ea84ca127a5c12d40303d45247203fa8b0e38db0080567b2a45764e21983",
+          "kosarak_n5000_t9-10_r1.json": "d03b83f3befea9fb21220bff789acca6caa2f230985535a0cd93d75ed2f39176",
+          "kosarak_n5000_t9-10_r2.json": "cf71bd97e75cdae4adb3e7b6419950bb0b9d77a35b80f4f4311a59df01467a38"
+        },
+        "partition": {
+          "kosarak_n5000_t9-10_r0.json": "858dfe2f70bb8a6f931f05a109ae08d5d7c7a580c331086bed0e72346a516006",
+          "kosarak_n5000_t9-10_r1.json": "e4f246fc37f20b3998da373fc8c37bcf0cbc42931571196227dbc839d6c18d68",
+          "kosarak_n5000_t9-10_r2.json": "43b204013fc8b6b389f6098baba97d18d25587d2345784a50cd380f4b75b9630"
+        }
+      }
+    },
+    "kosarak_n10000_t7-10": {
+      "plan": "prefix",
+      "selection_medians": {
+        "portfolio": 0.031103875000000003,
+        "prefix": 0.015954416,
+        "palloc": 0.028666,
+        "full": 0.03923075,
+        "partition": 0.028769667
+      },
+      "selection_statuses": {
+        "portfolio": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "prefix": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "palloc": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "full": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "partition": [
+          "complete",
+          "complete",
+          "complete"
+        ]
+      },
+      "reference_sha256": {
+        "portfolio": {
+          "kosarak_n10000_t7-10_r0.json": "d1d91cf765859edf56c875057bff3c1db8948e65e45ecd2b39277af1c8df1a50",
+          "kosarak_n10000_t7-10_r1.json": "ac11a96079082f970f7de47d02b24b7e4e86adc52505ec54d05bcbbfa983c5b6",
+          "kosarak_n10000_t7-10_r2.json": "506b387d925997873f536fbb2db7a7df0897f3aaaebbc0bc363d8f9fbf14105e"
+        },
+        "prefix": {
+          "kosarak_n10000_t7-10_r0.json": "1d6549dcda192e77b49da62a81d61d12d86529cee77800f57cb7a10c1716bfd5",
+          "kosarak_n10000_t7-10_r1.json": "82959eafe2e11a78e2e77f844f2d0c728ba5311eba8fc1de331a7913a15a4e48",
+          "kosarak_n10000_t7-10_r2.json": "ef1bcd743f1cf266f43662cb637029a88d0dd561458f3f3e8673c2a80a430020"
+        },
+        "palloc": {
+          "kosarak_n10000_t7-10_r0.json": "8fc23e6e6c420e4fc0ebced525965d9cd2ead412289888c15a4a22eaa6e06d79",
+          "kosarak_n10000_t7-10_r1.json": "e99c95fd282b96a5a04dc921eb7c5cf6269ed3fe0a658320be521407ec78a2f6",
+          "kosarak_n10000_t7-10_r2.json": "d2736883a79848c9a1f29a723a865d2570bfcf9e84918c738c3f2811f175fad8"
+        },
+        "full": {
+          "kosarak_n10000_t7-10_r0.json": "b75d301586430808113dd71ea628a31f7ebffe36bf8cb47fdd3ed6f2b0313376",
+          "kosarak_n10000_t7-10_r1.json": "cd652b1581ee47148fbfb10f80108ccecd016b9eda4b4162fa4ab862d07d67b5",
+          "kosarak_n10000_t7-10_r2.json": "03a7775766a5d6601eb10cac9d149184f25ffb57f0707d49df7e59b8a4aa2e73"
+        },
+        "partition": {
+          "kosarak_n10000_t7-10_r0.json": "4a615525400af21b1ffa354442cdfeff05ebce77ac49c68a5b7b2fd26a23ffa2",
+          "kosarak_n10000_t7-10_r1.json": "463d6a0dce06bb01192e9e7dc5756740ac1713bf479d44efe91824732a51213f",
+          "kosarak_n10000_t7-10_r2.json": "fa420ae5e061343da0a44503637ec4eb684c836f5d09711f813025d691e2093a"
+        }
+      }
+    },
+    "kosarak_n20000_t7-10": {
+      "plan": "prefix",
+      "selection_medians": {
+        "portfolio": 0.093796083,
+        "prefix": 0.05825245800000001,
+        "palloc": 0.082717458,
+        "full": 0.119884251,
+        "partition": 0.100951375
+      },
+      "selection_statuses": {
+        "portfolio": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "prefix": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "palloc": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "full": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "partition": [
+          "complete",
+          "complete",
+          "complete"
+        ]
+      },
+      "reference_sha256": {
+        "portfolio": {
+          "kosarak_n20000_t7-10_r0.json": "aab6c0c76bc52e5b7ed10bcf1fbfb4bc27cb9a0ac831542e9aa69aa6b6b1daa4",
+          "kosarak_n20000_t7-10_r1.json": "edcd9eaa9a075587ecf1a250576134f238b7f24c267caac95cf0a6c9b2f6ce66",
+          "kosarak_n20000_t7-10_r2.json": "68dcb682b6852db6c5f71cad8f8a2fb7fd936e889cb469e7eda6321bba229fab"
+        },
+        "prefix": {
+          "kosarak_n20000_t7-10_r0.json": "b728c6fcbd10bb2b8510857b884dd8912b8dd2140cc068df053464db5d8392ca",
+          "kosarak_n20000_t7-10_r1.json": "484a5b6ca9bcc77b39c771eadc96f4e45d4f3c378f83e2cfcaf065a70345fec7",
+          "kosarak_n20000_t7-10_r2.json": "bd77e9bf7c99d6e485465fb56e0bae41a396c2b814f658e445456eaddb86e78d"
+        },
+        "palloc": {
+          "kosarak_n20000_t7-10_r0.json": "7ec9c1615c2be477a8aaf548988f887eee82e38aab9e6d1389a30db7388d6ea7",
+          "kosarak_n20000_t7-10_r1.json": "68ffa63359fcff67532034ddc2048a46b3b213dad992cc33404e17af5a42d854",
+          "kosarak_n20000_t7-10_r2.json": "5f5ae913abcb5eddc52dc5a0ada215abf43e8978a6adcaa90897fd73e49372cd"
+        },
+        "full": {
+          "kosarak_n20000_t7-10_r0.json": "f24fe5722b0bebc95dedc704269ea83182570933db12b83eb870f5274b688371",
+          "kosarak_n20000_t7-10_r1.json": "cdee87fd092f8b1208b2c8759b38694896c05db262c311e71ddaa5e248e7a727",
+          "kosarak_n20000_t7-10_r2.json": "df756d2127b15465c6cd7a2cfc420ab8be7d443731095e16405f69355e417f6c"
+        },
+        "partition": {
+          "kosarak_n20000_t7-10_r0.json": "3ded5b8141fceeebcc1a90610c9456bf1eda4b6818f286213f58e5e1bf91fc0d",
+          "kosarak_n20000_t7-10_r1.json": "6e54b00a1ee8c1b102fd4db51ce563935d9cee1e6eaf6072f53536027bc878b2",
+          "kosarak_n20000_t7-10_r2.json": "99ab314004ffe4cc1e83752b768c3e0f8b878ef5183a6045a0e5614c2aa98b0a"
+        }
+      }
+    },
+    "kosarak_n50000_t7-10": {
+      "plan": "prefix",
+      "selection_medians": {
+        "portfolio": 0.39615683300000004,
+        "prefix": 0.315536375,
+        "palloc": 0.377625709,
+        "full": 0.531052874,
+        "partition": 0.596991625
+      },
+      "selection_statuses": {
+        "portfolio": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "prefix": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "palloc": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "full": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "partition": [
+          "complete",
+          "complete",
+          "complete"
+        ]
+      },
+      "reference_sha256": {
+        "portfolio": {
+          "kosarak_n50000_t7-10_r0.json": "00d6742fb866fb5e4971561f843e7792d2d8706c01e4eb5d0df05a87fa107857",
+          "kosarak_n50000_t7-10_r1.json": "78c5ec32ef354ee5deb9443e8d7955581bd158e57c3ddee8d268a8430b9c4a0c",
+          "kosarak_n50000_t7-10_r2.json": "fe80501c9484f5208e8660d3135dccff599de5cb408898c25eb493a58e353fde"
+        },
+        "prefix": {
+          "kosarak_n50000_t7-10_r0.json": "f771091ba986c8d8e9b5847d9b69025108341efc8b381301848bb87aa8be3647",
+          "kosarak_n50000_t7-10_r1.json": "24b005378120dd0ae19b1f0742d006532afa30d8c8954898c7609c04c6dcf065",
+          "kosarak_n50000_t7-10_r2.json": "3da9d15077356ff585296694e9ae2876340d4697a3bbff2e7ee75a5275e0b3fd"
+        },
+        "palloc": {
+          "kosarak_n50000_t7-10_r0.json": "8e7d7cf198b80c923600d2b0b9db91c81ca59f41c2797796d8173741bb08908f",
+          "kosarak_n50000_t7-10_r1.json": "117fae91a757f3ca68c69aafa94234b6b864a0f4e37b03e1b262e65b63b28006",
+          "kosarak_n50000_t7-10_r2.json": "bad56a63734e751520f3877fb8733e0caa6df536ca12dc6e63724115a2f0fd13"
+        },
+        "full": {
+          "kosarak_n50000_t7-10_r0.json": "d147ea3613d5ef84fa566cfd50d85e2a68f1978dd677b909d2375b86e1c42a26",
+          "kosarak_n50000_t7-10_r1.json": "55e7458973beb04e504a070026c1fc16b53a206bd8d3e8df21c0c6fced595c58",
+          "kosarak_n50000_t7-10_r2.json": "c24000da2c4507dc3192bed40bd4ff7749e6e62be4c38db2d669e7bb404b99fb"
+        },
+        "partition": {
+          "kosarak_n50000_t7-10_r0.json": "2498ead59a0aeef635415b3c491a072ecfb04cb3786f024d0dd27cb6be8d488f",
+          "kosarak_n50000_t7-10_r1.json": "a65ce27762eecc5fb44616cbc2612845f891b4bfc0d3aceae9555f136a114d9d",
+          "kosarak_n50000_t7-10_r2.json": "f7fa9de7413c6a830bc856235183c5a575108d0f9412dbe007696997c1c637be"
+        }
+      }
+    },
+    "kosarak_n100000_t7-10": {
+      "plan": "prefix",
+      "selection_medians": {
+        "portfolio": 1.353797291,
+        "prefix": 1.238075209,
+        "palloc": 1.31397425,
+        "full": 1.531953375,
+        "partition": 2.372628208
+      },
+      "selection_statuses": {
+        "portfolio": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "prefix": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "palloc": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "full": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "partition": [
+          "complete",
+          "complete",
+          "complete"
+        ]
+      },
+      "reference_sha256": {
+        "portfolio": {
+          "kosarak_n100000_t7-10_r0.json": "f60dd2d48b97a73b5095e19d6c4b0c7ec85219a851ad5e397eff3a33e1c644a5",
+          "kosarak_n100000_t7-10_r1.json": "e5a6fab54dca6cb9e199ce1b80b63b665b58055d9deb3fd14abb01d8ab376bfa",
+          "kosarak_n100000_t7-10_r2.json": "8f82f59b8a9c6c459384c9bae3e0da4a645b1937c87d3c3c428ee6439305a05d"
+        },
+        "prefix": {
+          "kosarak_n100000_t7-10_r0.json": "85fb51276d7909463d9c4b66a5e0c3b7024c7a6fae4a87db80063106fd5b7af1",
+          "kosarak_n100000_t7-10_r1.json": "df32a1aa94b2c972a3669612b4c135e248796f0832985277aaedcd986c2fdd4e",
+          "kosarak_n100000_t7-10_r2.json": "9025c855ff48fdb1614c423df107533c58cfe15e2e1e4650a95b156f3da9b7e2"
+        },
+        "palloc": {
+          "kosarak_n100000_t7-10_r0.json": "799863f482c85e9456e57531ace16e87017fa37e3dde7303925dbea474d6a210",
+          "kosarak_n100000_t7-10_r1.json": "e6428ee71bde8afab6581f1c97040a424c52d91fc1e165292192c6928762c975",
+          "kosarak_n100000_t7-10_r2.json": "b9133c6bd6c9664a4e7601b627d841f376294326e80d88b1893762091b0e87dd"
+        },
+        "full": {
+          "kosarak_n100000_t7-10_r0.json": "d54a3776b1cf843f6eccc0b081ea4446334913a62b59d1fbf5b30ea076a04654",
+          "kosarak_n100000_t7-10_r1.json": "8c75943cf386afe65ee442ca8b22dc0ec7e114b6f1f7d2cc80ac955164664a43",
+          "kosarak_n100000_t7-10_r2.json": "70db4472b767c6417e950757e7853e5df02a83f377a8480d7d26892cc6716029"
+        },
+        "partition": {
+          "kosarak_n100000_t7-10_r0.json": "a9f4b855b9e4be9413e209e891c6f0f333a982674b677def81f5fc46b47c2dc1",
+          "kosarak_n100000_t7-10_r1.json": "2ab56ac5073b9984fd3215e4f85e9a92053d45cef335bc67f42d047a61381f57",
+          "kosarak_n100000_t7-10_r2.json": "1e481976d66df36bfa10b9c17e67b87adf8e4dc538745a3af0993471e03794a7"
+        }
+      }
+    },
+    "kosarak_n3916_t7-10_distinct": {
+      "plan": "partition",
+      "selection_medians": {
+        "portfolio": 0.010126292,
+        "prefix": 0.016735583000000002,
+        "palloc": 0.008968416,
+        "full": 0.010769457999999999,
+        "partition": 0.006794583
+      },
+      "selection_statuses": {
+        "portfolio": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "prefix": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "palloc": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "full": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "partition": [
+          "complete",
+          "complete",
+          "complete"
+        ]
+      },
+      "reference_sha256": {
+        "portfolio": {
+          "kosarak_n3916_t7-10_distinct_r0.json": "1fa29d8cd2fc42de14271b6b1e399cc60bf70f4a5fa5e982a3d9b74e065b9f69",
+          "kosarak_n3916_t7-10_distinct_r1.json": "89594da48573690a2fdb89c32ccbae0aa582d1476758ec51d9566b7ec55f5759",
+          "kosarak_n3916_t7-10_distinct_r2.json": "2f31aec12def8008cf148c76b91931cd27ec3923c858949b6dc04d8ece8b8c5c"
+        },
+        "prefix": {
+          "kosarak_n3916_t7-10_distinct_r0.json": "d0089e85d39ab829634836751468a22ee368b81af86a64bc29c4992e763278b5",
+          "kosarak_n3916_t7-10_distinct_r1.json": "a1a3508cd299dd5e4f8095d6f45acee202774337bb61ec9a1d85da2d25e472f2",
+          "kosarak_n3916_t7-10_distinct_r2.json": "32060329912c2e6125c99abe66485b101166354577434c6b1b7ed67fa652cd2d"
+        },
+        "palloc": {
+          "kosarak_n3916_t7-10_distinct_r0.json": "0f6b85cada7958819bb45d3a4c5f9bf90f495c970688dd01aaecb68b1a0ef80c",
+          "kosarak_n3916_t7-10_distinct_r1.json": "783d2f8b5eb4c8e78170dcc1aea229cec44bada411eb9727882c9deb61738cf0",
+          "kosarak_n3916_t7-10_distinct_r2.json": "9c1eb7b3b5708336eb67ba14c5892d4ec95baa01b20b52f725c435edfca9836e"
+        },
+        "full": {
+          "kosarak_n3916_t7-10_distinct_r0.json": "bed37a2d068f340e075f90977aeac571d8e966c161f378eb81c8cfffb67b4446",
+          "kosarak_n3916_t7-10_distinct_r1.json": "f8befa7635866c50c605779ffdfe57211c1e88dd85fd65d166f1b09824f108f9",
+          "kosarak_n3916_t7-10_distinct_r2.json": "76660fe8581d79a74837ecd4e35b401597fbf71ba05f74c70d0cc2b899d54a54"
+        },
+        "partition": {
+          "kosarak_n3916_t7-10_distinct_r0.json": "425c0f3286cb41335b8d332886442113117e1e77bdab260541a596d419863dea",
+          "kosarak_n3916_t7-10_distinct_r1.json": "56d8d85caa0e263ba7b8bf59c6d646a43824ca60f32ad2f94712a8cc2afbe9d7",
+          "kosarak_n3916_t7-10_distinct_r2.json": "fcab93678a7a10c326824aeb8bd0b6c46b7cc4d5e6328b4f8f80b16e537f216a"
+        }
+      }
+    },
+    "pumsb_n5000_t5-10": {
+      "plan": "prefix",
+      "selection_medians": {
+        "portfolio": 2.1158434159999997,
+        "prefix": 2.002448583,
+        "palloc": 3.508769333,
+        "full": 2.102633,
+        "partition": 3.6461050420000003
+      },
+      "selection_statuses": {
+        "portfolio": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "prefix": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "palloc": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "full": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "partition": [
+          "complete",
+          "complete",
+          "complete"
+        ]
+      },
+      "reference_sha256": {
+        "portfolio": {
+          "pumsb_n5000_t5-10_r0.json": "b1353b018c3cd1486f15b2d51f89a3b744569e03bde2a6fec79fdbe68c9fc522",
+          "pumsb_n5000_t5-10_r1.json": "7fc0111f13a9c6f998d4a34fb5885322dfd5475c7b5d035219292850c79a77f3",
+          "pumsb_n5000_t5-10_r2.json": "1ca0256a9730346a4c5bfcbe843b279ccb7daf9a41ccf5cc678fb46254c31051"
+        },
+        "prefix": {
+          "pumsb_n5000_t5-10_r0.json": "ddc073bff5ac3ac6c04f37cbaca345f21729bc8f49cb95d799a2b6f169445018",
+          "pumsb_n5000_t5-10_r1.json": "fa714e41475254c3f9c207eda2d87f2221d2c6876475525aaae299e1d5662b9b",
+          "pumsb_n5000_t5-10_r2.json": "662524d0cfaf535395570e2f82497fdaa4f123303c9ef17ac58b541496e0f289"
+        },
+        "palloc": {
+          "pumsb_n5000_t5-10_r0.json": "784b73740ef5f56b8134c9bb87c5c38312e8a0ec85594e390e683b62d06969da",
+          "pumsb_n5000_t5-10_r1.json": "a85dafc8663b31c90bd7c6c2ece79813986839a285b3475f355c150ee5b932d0",
+          "pumsb_n5000_t5-10_r2.json": "69230c6908132e79601065cb2d36aca6fc24a043f5fd4cd6193b6ec1f56c8cfa"
+        },
+        "full": {
+          "pumsb_n5000_t5-10_r0.json": "150eb895e664ae2ec23f9d31014a6fe410ad24149a6246e99cc19ea45eae733e",
+          "pumsb_n5000_t5-10_r1.json": "1093a24e965038e2efc5c42bdd9f3d5010b2143e2950136b8e99e5ab9841eb6d",
+          "pumsb_n5000_t5-10_r2.json": "baf3eb98eb14d1289444cbb046e4d5db18909f38957accaa8d7a1137368312c5"
+        },
+        "partition": {
+          "pumsb_n5000_t5-10_r0.json": "321b317de4854ee26564746e7daa0058e9610b955d93b6218b3f7e705fef9987",
+          "pumsb_n5000_t5-10_r1.json": "ff54a290182a24c7490f77e1e62141b1c33ac5a0ad77a775f5b1e3b66cc96243",
+          "pumsb_n5000_t5-10_r2.json": "759837d729346e3d000a7945c5ce2a3361e2a90452e411fb06f7da7021e19c49"
+        }
+      }
+    },
+    "pumsb_n5000_t7-10": {
+      "plan": "prefix",
+      "selection_medians": {
+        "portfolio": 0.737705417,
+        "prefix": 0.640199542,
+        "palloc": 0.987570625,
+        "full": 0.83691025,
+        "partition": 1.465549167
+      },
+      "selection_statuses": {
+        "portfolio": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "prefix": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "palloc": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "full": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "partition": [
+          "complete",
+          "complete",
+          "complete"
+        ]
+      },
+      "reference_sha256": {
+        "portfolio": {
+          "pumsb_n5000_t7-10_r0.json": "35aa2b913aed3b0347d7e531f58b46e7d79b803c1593a54663606967b49fbb7f",
+          "pumsb_n5000_t7-10_r1.json": "51c27eed1cf041072e915688273fd2c4fb0c3ea35d37429978b40017d0893107",
+          "pumsb_n5000_t7-10_r2.json": "7261bbd6aaa2ee3726a6951a96c5f759689138282149b539cfdc816aeed6fbd6"
+        },
+        "prefix": {
+          "pumsb_n5000_t7-10_r0.json": "0b50f5e5bfaaef90a48fbd41d9d886b9fc7c8c06ebcb8c15446a6b2ee60cdfdf",
+          "pumsb_n5000_t7-10_r1.json": "a6f4ea522d38e699306cbbc7bebaae1b65dbedf2761a84773d8c8ff08f65966b",
+          "pumsb_n5000_t7-10_r2.json": "722fcaa28d6edf174bed641ea6eeaa578b249eb386b4091a157ac18eacffa0d5"
+        },
+        "palloc": {
+          "pumsb_n5000_t7-10_r0.json": "c4efc12d4f42b5201a8cdc761b869eb1dac858ae3db401c61eacd2d631de1eea",
+          "pumsb_n5000_t7-10_r1.json": "b8ec747e3cd40a345bd005b359984b47945f6ebb7dfc1b1bcbf80917f391dc39",
+          "pumsb_n5000_t7-10_r2.json": "24ab76c0234741ba1c4a8107e5147e5f187e0afa245202aa49d2215db2f13be0"
+        },
+        "full": {
+          "pumsb_n5000_t7-10_r0.json": "8aa45d7f423373944ffac75af8e46088b28925a24d71bd00ca84c1424ba3f65c",
+          "pumsb_n5000_t7-10_r1.json": "7669733f900b1e954b30d74b4b1471b16d31184d8362ec18fe63a0e8cb51fadc",
+          "pumsb_n5000_t7-10_r2.json": "3ecbb0f3f1e2a40ef2f0665999db0be146ba2a6d6ade5cbe8de31418fad635f9"
+        },
+        "partition": {
+          "pumsb_n5000_t7-10_r0.json": "97f57ed48d5a1adedeed032f964d27438110e26cd4ed206d392b307fe9cd6c92",
+          "pumsb_n5000_t7-10_r1.json": "2684c5d4b91fd4558704342696fe962f638cb5d3b12b91e0175dd187a9a0d0a1",
+          "pumsb_n5000_t7-10_r2.json": "aef67db50d7c89d59a637018993fa0d42fb0757418d2adc7074050d1ded0a4b3"
+        }
+      }
+    },
+    "pumsb_n5000_t9-10": {
+      "plan": "partition",
+      "selection_medians": {
+        "portfolio": 0.054937375,
+        "prefix": 0.064666458,
+        "palloc": 0.050680167,
+        "full": 0.072737125,
+        "partition": 0.044334334
+      },
+      "selection_statuses": {
+        "portfolio": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "prefix": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "palloc": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "full": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "partition": [
+          "complete",
+          "complete",
+          "complete"
+        ]
+      },
+      "reference_sha256": {
+        "portfolio": {
+          "pumsb_n5000_t9-10_r0.json": "18496b168b9a14e7d4b3d10d96fc800dbac2f2b20013ad936bff80ff0db8a358",
+          "pumsb_n5000_t9-10_r1.json": "0902a8c9011a32dcadc11c74635b1c2df0efb98f2e7143aadff4f91f49eb78cc",
+          "pumsb_n5000_t9-10_r2.json": "397ba4e20704995c8d6e47d1f07a22087f1fba52671d52add2981c95cc96cd73"
+        },
+        "prefix": {
+          "pumsb_n5000_t9-10_r0.json": "4b976bb03e0c593af88a22dcce1f4869c5258ba2102c4c654180576b362859ad",
+          "pumsb_n5000_t9-10_r1.json": "cdf858ac6c3088cd11207f283582aa0b1b74233a886752cddb4f26b16b606701",
+          "pumsb_n5000_t9-10_r2.json": "327a87d73567a124d69474d17d5b45d15b823e8de477ad0873ba8cd26e0f4708"
+        },
+        "palloc": {
+          "pumsb_n5000_t9-10_r0.json": "ddc51c051ae1868d4321686b621e6e942e6a569301368904c156f009e9242d9a",
+          "pumsb_n5000_t9-10_r1.json": "1e605a1b3929d7fd7e38e5658ecc1258ea12eccd309d05bfed72b5d4331ca0d7",
+          "pumsb_n5000_t9-10_r2.json": "6ef58f2de51a9f4d5e11276a232bb954a35c305ba8e1e5d825cd974406abd5ea"
+        },
+        "full": {
+          "pumsb_n5000_t9-10_r0.json": "7ebe32ff65fcd901df3044efc7db37634699d307039f5bfd8b015154fd70ed11",
+          "pumsb_n5000_t9-10_r1.json": "586dd64e2c5117a8dddddeae03ef10d7a9b89e44ecfea4844a3a052ffd625ddd",
+          "pumsb_n5000_t9-10_r2.json": "dd63a255084a8e7d79fde3ed874ba1b528d59ff5df4582faf6ae597e631465ab"
+        },
+        "partition": {
+          "pumsb_n5000_t9-10_r0.json": "527d318491a74965fac296d826043aa7ba631bb1ec290a2da5563b1120ecd7de",
+          "pumsb_n5000_t9-10_r1.json": "448f81f73760bfec2d7eed4110e47037b5c45403f2d954b9d02ec3a608f1a1e1",
+          "pumsb_n5000_t9-10_r2.json": "8747c19d3ae20b3712c458b07e72f472883165fc97dba2d634f8c7e33aeca573"
+        }
+      }
+    },
+    "pumsb_n10000_t7-10": {
+      "plan": "prefix",
+      "selection_medians": {
+        "portfolio": 2.780260208,
+        "prefix": 2.554902792,
+        "palloc": 3.986885542,
+        "full": 2.829888,
+        "partition": 5.987933333
+      },
+      "selection_statuses": {
+        "portfolio": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "prefix": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "palloc": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "full": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "partition": [
+          "complete",
+          "complete",
+          "complete"
+        ]
+      },
+      "reference_sha256": {
+        "portfolio": {
+          "pumsb_n10000_t7-10_r0.json": "967403b13dd7ec701f672fe847fc32341e940e3f9e2ceff9e2cfbe31193875c2",
+          "pumsb_n10000_t7-10_r1.json": "13bcd194ea5e8f935ff0985d6952ecd467537f6de06359a2e9a533be27430275",
+          "pumsb_n10000_t7-10_r2.json": "96e17f693bf8f4fced29169c2fc1358a2e6b0a1cd3a7edd15292fe403716d4b8"
+        },
+        "prefix": {
+          "pumsb_n10000_t7-10_r0.json": "59804e820e77b09f6bd7627558bc1965146c05c2ab0a3d1f7bdf2b249b35dd4e",
+          "pumsb_n10000_t7-10_r1.json": "b0c8754e99c76aaba2cb46eb764fc6c3661e94b570cf6b88a15c7ac19d0bf9c2",
+          "pumsb_n10000_t7-10_r2.json": "da95d138d7cc5a7d2310546170d9057a50033887f33dcb417f17a45c35819c71"
+        },
+        "palloc": {
+          "pumsb_n10000_t7-10_r0.json": "6fb5dfb9a0f2d2a02b653286b93707281bcd05e9d2e9722fe7866fc38dfd12ef",
+          "pumsb_n10000_t7-10_r1.json": "cd3011265f174b4bc980817e85c823a36d78bde8f79b68384744c1e7e82dd01d",
+          "pumsb_n10000_t7-10_r2.json": "98228bb10d3e0b2a8466bf4482a29c9804ca87151de7d66f2075c2c71cde1a50"
+        },
+        "full": {
+          "pumsb_n10000_t7-10_r0.json": "bca99637ac5e476be34e9ae1f14f17645a41ca9e622acd4f72d7b55877cf6cfd",
+          "pumsb_n10000_t7-10_r1.json": "db6399f977358dbfabfad5c62dd13ff2cfc96f66c6ffa9b5cd31b6baffdc286f",
+          "pumsb_n10000_t7-10_r2.json": "0306d979f1c2b5933d5aced084a0cd62b5980e69d522510dc46c6365804ccd8d"
+        },
+        "partition": {
+          "pumsb_n10000_t7-10_r0.json": "03f55b13da3c89d543bf70e09a563d2e7306b85f54c8a3a1e4ca898d51da30ae",
+          "pumsb_n10000_t7-10_r1.json": "26048fbc212341a646207cc9d08e6b2927ad2c81d8a2b41e7f33dbe6fd02013b",
+          "pumsb_n10000_t7-10_r2.json": "412ee6199a4c0061a62f37e8f77be806356f1c49665b1cd827a0f695f47de962"
+        }
+      }
+    },
+    "pumsb_n20000_t7-10": {
+      "plan": "prefix",
+      "selection_medians": {
+        "portfolio": 11.017975833000001,
+        "prefix": 10.632847708,
+        "palloc": 16.468125875,
+        "full": 11.15108125,
+        "partition": 25.164395749
+      },
+      "selection_statuses": {
+        "portfolio": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "prefix": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "palloc": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "full": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "partition": [
+          "complete",
+          "complete",
+          "complete"
+        ]
+      },
+      "reference_sha256": {
+        "portfolio": {
+          "pumsb_n20000_t7-10_r0.json": "0aa5b011fe790f79dcf37f37fa73745a6862773c66aa799eca279ceff25c3276",
+          "pumsb_n20000_t7-10_r1.json": "508ae3f9c18c900c5490b0deb1f88bbef4160f8a4041b12485a6cb830121eb94",
+          "pumsb_n20000_t7-10_r2.json": "96fe04ff4177ce82ce0b2281fa1149aa3da895b5c5b58749a21c859ed26edd23"
+        },
+        "prefix": {
+          "pumsb_n20000_t7-10_r0.json": "0b31278b22434e68155a573cca2c7e80112a7f98497c5bf6fc6b75b4562a40ed",
+          "pumsb_n20000_t7-10_r1.json": "0f49924f0ff39befee57f1e679534f67a72f80c92366ced42a398243f80e19d9",
+          "pumsb_n20000_t7-10_r2.json": "71cfea6c8ccd1a9f2985d0c72d5b264f9192e4bf5614cd96b42ea0def8dac462"
+        },
+        "palloc": {
+          "pumsb_n20000_t7-10_r0.json": "49a58aa2e5e2c87471451c4d849bbd0115da024e4654237c1293be9f2130e428",
+          "pumsb_n20000_t7-10_r1.json": "f1b706f982978066f76cf83d9e39a2b7b0836478504baba81d581a82cbaa1757",
+          "pumsb_n20000_t7-10_r2.json": "a5fd4e7f69c6794166ac335077e553d3eccc162fdb7fc0ab33c34b1858e19b7e"
+        },
+        "full": {
+          "pumsb_n20000_t7-10_r0.json": "c4c2a8c573dcafe72c69d9859236f9fe83dbc168df8eb0702718f6a4f6cfc7b9",
+          "pumsb_n20000_t7-10_r1.json": "aa28307d176356380319c6e93f0bf2e16b65d074faba96c133dd9c9fb726a2d5",
+          "pumsb_n20000_t7-10_r2.json": "4d375ccdec4238533af1c37087146cd71432088596853e28523a3964e3393fc6"
+        },
+        "partition": {
+          "pumsb_n20000_t7-10_r0.json": "98c351746cc6ddecd4ac615696bf83060d0aa98089ea68bd7b8282041426ef63",
+          "pumsb_n20000_t7-10_r1.json": "0539d955f084699775f6553ebabfa2d74a0abe66c32d9625062aaf02dd3a7a9c",
+          "pumsb_n20000_t7-10_r2.json": "b203c29e2f106f07409374fab826ec403ad80b75e8bb1ec6933067760ee70ef5"
+        }
+      }
+    },
+    "pumsb_n49046_t7-10": {
+      "plan": "full",
+      "selection_medians": {
+        "portfolio": 74.807699749,
+        "prefix": 74.31209241699999,
+        "palloc": 110.947084291,
+        "full": 73.78827091699999,
+        "partition": 168.66236925
+      },
+      "selection_statuses": {
+        "portfolio": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "prefix": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "palloc": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "full": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "partition": [
+          "complete",
+          "complete",
+          "complete"
+        ]
+      },
+      "reference_sha256": {
+        "portfolio": {
+          "pumsb_n49046_t7-10_r0.json": "0bd427c0f79f38216fdfe559ce26da5bebbc7c013e756547c54653720e6a696e",
+          "pumsb_n49046_t7-10_r1.json": "325a18936c6864b2a97fae8190d26e42329c276a0bded8eeb0c5e8e64785df94",
+          "pumsb_n49046_t7-10_r2.json": "146ff12821c6a2eba3502815e9e8716cc0ed6790a6416020d8ac067090ed8c61"
+        },
+        "prefix": {
+          "pumsb_n49046_t7-10_r0.json": "8b4eba72c2aafa3b06791b210dd0903f6eb06db3679a9a09e38460403fc4e2b6",
+          "pumsb_n49046_t7-10_r1.json": "657771d828cbb9029e007aff40990d723211b27a4384c4e252ec3b9f5cce9347",
+          "pumsb_n49046_t7-10_r2.json": "035c0c0d238e531ea952b3ff04a213a928cd2ae8803f04fd7991639e60358f1a"
+        },
+        "palloc": {
+          "pumsb_n49046_t7-10_r0.json": "86b0c50b4897b3c6033bd9cd9b52182c926a9831d071929ca0372b375fd71b87",
+          "pumsb_n49046_t7-10_r1.json": "280df4ba2e4d15071c306d82f1c205218cc9a7329aebeef0c4722724e7f6fd7c",
+          "pumsb_n49046_t7-10_r2.json": "96c473ca6cb6dcba5fdb2331abc006e8cab75e98f51b485fd832ad244b8e653b"
+        },
+        "full": {
+          "pumsb_n49046_t7-10_r0.json": "fa508336ea2bfa18b0f01aefd542b27e638725a610a0ad513badb82d056d03e0",
+          "pumsb_n49046_t7-10_r1.json": "b1e662162b5ec8e23acbef872fbf3713eed7e97b98c8507c48f4aeda893e4b02",
+          "pumsb_n49046_t7-10_r2.json": "175ee5bab20c0c0e30e39a867221196d28066c4f138ee4b6fffb6497ea130779"
+        },
+        "partition": {
+          "pumsb_n49046_t7-10_r0.json": "cfe24f129de6993ae7588e4506f99bb82497c04a0ee4671c344197a1aa95fa63",
+          "pumsb_n49046_t7-10_r1.json": "0f08a3b1b9da4d27e5a211a5a6d6c0a6c6517bc05a3416809def77bd80e5249f",
+          "pumsb_n49046_t7-10_r2.json": "1cb2ada60a478a4c35394f850d177060176380dbd150eb2bbb3d272035b24e06"
+        }
+      }
+    },
+    "pumsb_n4991_t7-10_distinct": {
+      "plan": "prefix",
+      "selection_medians": {
+        "portfolio": 0.734181542,
+        "prefix": 0.622454125,
+        "palloc": 0.977789916,
+        "full": 0.829983834,
+        "partition": 1.4625875830000001
+      },
+      "selection_statuses": {
+        "portfolio": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "prefix": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "palloc": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "full": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "partition": [
+          "complete",
+          "complete",
+          "complete"
+        ]
+      },
+      "reference_sha256": {
+        "portfolio": {
+          "pumsb_n4991_t7-10_distinct_r0.json": "a8d5659e90105539374b3f04d3d0b8985cba0b15cd4cdc6928de113acafa908f",
+          "pumsb_n4991_t7-10_distinct_r1.json": "ebc8a91e46ae915f218cf43ff074db301114b13db374c6102b70c0177a65ff56",
+          "pumsb_n4991_t7-10_distinct_r2.json": "7f806cbbe3ecf4b8b7d8f62dddd2daa1ebe6967870e8b58cd0e0e2bcefaf6f4a"
+        },
+        "prefix": {
+          "pumsb_n4991_t7-10_distinct_r0.json": "8d611ca28a7ec253f5251c875c5289b0024bae5f6315dab6a4d1ca520c951549",
+          "pumsb_n4991_t7-10_distinct_r1.json": "f2f95021d4065c823f0ae4b64d67b0199fc603998e0b3e70403d46de170be63b",
+          "pumsb_n4991_t7-10_distinct_r2.json": "e6bafc6c87961346ccc0b90ac89018421c61bde3dddeb47e2119b5a48aa57a6a"
+        },
+        "palloc": {
+          "pumsb_n4991_t7-10_distinct_r0.json": "6d2ffb7e951a722631e23f3161dca7df388fd0f34a1a4074577ad645ff1e329b",
+          "pumsb_n4991_t7-10_distinct_r1.json": "00ba0ccdd52a67854a52f4dcc0d6511a83ce8410801990e6dbef1574002080dc",
+          "pumsb_n4991_t7-10_distinct_r2.json": "c28c7d595c46ef1793ba49dee7dd04ee89dcc5af26d2040d244617fb51b161e9"
+        },
+        "full": {
+          "pumsb_n4991_t7-10_distinct_r0.json": "0da7fc20628102a8fb70b9d632cbc9423fd32f18b470386d9ff178c8fb8aad44",
+          "pumsb_n4991_t7-10_distinct_r1.json": "2fb93354a5f125427d8bbe062d41af0d448f59fa33aa1dc6208efda9f9463aeb",
+          "pumsb_n4991_t7-10_distinct_r2.json": "0dae37d59e7d3e3da0711ffae726aaf0e0af1ee3d7eb52a11f33cf90c453876f"
+        },
+        "partition": {
+          "pumsb_n4991_t7-10_distinct_r0.json": "98832706b6bab93e65bfefa47738dae20883dde6bef5f12ae19f80fc379c0470",
+          "pumsb_n4991_t7-10_distinct_r1.json": "a6820fa9d1cc1e91c5f879e4e8677aa4cbf3104e35595e1fed10646f2ea3993f",
+          "pumsb_n4991_t7-10_distinct_r2.json": "b122033215c28d19c99e6a061222da0febe61ae04173065f0a9ab9a965daf806"
+        }
+      }
+    },
+    "enron_n5000_t5-10": {
+      "plan": "prefix",
+      "selection_medians": {
+        "portfolio": 0.299503833,
+        "prefix": 0.130055292,
+        "palloc": 0.30122841699999997,
+        "full": 0.428041458,
+        "partition": 0.437675833
+      },
+      "selection_statuses": {
+        "portfolio": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "prefix": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "palloc": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "full": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "partition": [
+          "complete",
+          "complete",
+          "complete"
+        ]
+      },
+      "reference_sha256": {
+        "portfolio": {
+          "enron_n5000_t5-10_r0.json": "5f53ea3553120232ca5f030aad8800c1ce5b530b6061febe448d7c76f39b9ef7",
+          "enron_n5000_t5-10_r1.json": "47c5e54c2c853b1401a69a42ad3c41dc6798043184444ef8f260b2cc47617f59",
+          "enron_n5000_t5-10_r2.json": "d81bf90e369a1c8a706e461eef02a233324c676d9f773327a3cbc187fa6b66d4"
+        },
+        "prefix": {
+          "enron_n5000_t5-10_r0.json": "1ea16e45368eb009a78588c624abe5c5f8901c4745937dfb9255105b5b99746e",
+          "enron_n5000_t5-10_r1.json": "fd2e8f91f5b642d0343ed48ede86b4fcd6dd6e350d647f6923fb2388b618f460",
+          "enron_n5000_t5-10_r2.json": "5f66278ff4b591ce359136166af6685b1f39e99a69f40f2289503466aa28dffc"
+        },
+        "palloc": {
+          "enron_n5000_t5-10_r0.json": "dccc4ad45f1ccb4cb817098e7b6e63a6c714d969f7cd5c1bbe6bd28793af0d04",
+          "enron_n5000_t5-10_r1.json": "5df189ed663c56c303fae2bcc32aa8e482bea48d71144fa57e1bf049989841cb",
+          "enron_n5000_t5-10_r2.json": "7ee38aae62d1af20e74d68e79d13d889882be3f6fa4fdfe47de23789dc5e120e"
+        },
+        "full": {
+          "enron_n5000_t5-10_r0.json": "f15e2a312d1999787b058989651bd64ea2677608d18dc7438ac8d331ff63b5a9",
+          "enron_n5000_t5-10_r1.json": "2c56542a0dbd4bafabc1c2d1255a7435f6db2a8d38bf5fd62083e294846ee597",
+          "enron_n5000_t5-10_r2.json": "2b0b9584cef7f2a97cd7a2a19817b6e23fa1194668a6a564a9ce3ee5f527f4e0"
+        },
+        "partition": {
+          "enron_n5000_t5-10_r0.json": "b37f601fdf4330260c113d85067ae7199ce57853bf29f1aa72d668d52750500b",
+          "enron_n5000_t5-10_r1.json": "df2850d71de65a42ba66923b67cf03f165dd32d38213df2d09e1221513f7b1ab",
+          "enron_n5000_t5-10_r2.json": "79185f1cf3342a461e51fa686b9797bc7a5da33b963638a515e91b2b4d8cc31d"
+        }
+      }
+    },
+    "enron_n5000_t7-10": {
+      "plan": "partition",
+      "selection_medians": {
+        "portfolio": 0.105899416,
+        "prefix": 0.057298667,
+        "palloc": 0.07966958399999999,
+        "full": 0.099108166,
+        "partition": 0.04334225
+      },
+      "selection_statuses": {
+        "portfolio": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "prefix": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "palloc": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "full": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "partition": [
+          "complete",
+          "complete",
+          "complete"
+        ]
+      },
+      "reference_sha256": {
+        "portfolio": {
+          "enron_n5000_t7-10_r0.json": "877d349c2cb871cb36b1b6ee79607b4970e9adc7a963c8c4752a74d93a90920f",
+          "enron_n5000_t7-10_r1.json": "52b519bda7c70375f6ffd6b9f346400484a84b3d47bc311399e396f515594045",
+          "enron_n5000_t7-10_r2.json": "614c278e230e98d5dcec84b5d7317021dd56fe6a96f2894c8b292321f95eabbe"
+        },
+        "prefix": {
+          "enron_n5000_t7-10_r0.json": "b2d25bc2b5984e76b5643ff918284e1b780e9b90f16ea8b29a8ff141ca5945a9",
+          "enron_n5000_t7-10_r1.json": "88cdcfbdbb9c679d59c23274ef96e7845aa6a390a31bc4e1a733eebfa501b605",
+          "enron_n5000_t7-10_r2.json": "1127fd938fe9ab2731d2afff3fb3a26788af11a3f00ac509527442252aa461ee"
+        },
+        "palloc": {
+          "enron_n5000_t7-10_r0.json": "75292ceea7cc436cf629da9de68edeb7acc2307c8fdb69863febbf48c97fdc82",
+          "enron_n5000_t7-10_r1.json": "54d407edf64d2c6c86db7a58de5e3f0f09d0029e3c7ef0ee27648cea4e901659",
+          "enron_n5000_t7-10_r2.json": "7a42599cbdac70a7fc554d3e064819e1e48699a600a1c48852ae5dc1c0ea4032"
+        },
+        "full": {
+          "enron_n5000_t7-10_r0.json": "843dd9313fc6180c00e28b16e32598b7cb80dbd187f85de06c79e43d30163972",
+          "enron_n5000_t7-10_r1.json": "bfbf8d40d9391c0cec3ad7c8d995c283ae887a0eedf803742631c745707cc2b3",
+          "enron_n5000_t7-10_r2.json": "202e42e4ac4c0ccad8ad6b52ec654982ac36bb6bbe0308043e296ac51bb5da49"
+        },
+        "partition": {
+          "enron_n5000_t7-10_r0.json": "5da2799ecd5af33d37ea3424f595572c24572c3b67d8ae4b6c1638916d342c8e",
+          "enron_n5000_t7-10_r1.json": "55e29ad7fa5d52a075d5f156cb132cb8bc1ea76fc2e686c72ae71b1848837195",
+          "enron_n5000_t7-10_r2.json": "7644c1d94c8cae02c605648a44b1b9a6a6008e16fd15aab4a33b191e1d22e723"
+        }
+      }
+    },
+    "enron_n5000_t9-10": {
+      "plan": "partition",
+      "selection_medians": {
+        "portfolio": 0.06492795900000001,
+        "prefix": 0.030266583,
+        "palloc": 0.049395793,
+        "full": 0.05139475,
+        "partition": 0.012470542000000001
+      },
+      "selection_statuses": {
+        "portfolio": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "prefix": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "palloc": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "full": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "partition": [
+          "complete",
+          "complete",
+          "complete"
+        ]
+      },
+      "reference_sha256": {
+        "portfolio": {
+          "enron_n5000_t9-10_r0.json": "9ebd0eb8f3573c88280d88dcc31057514c92718e9ff485b03b05b24584c1a78c",
+          "enron_n5000_t9-10_r1.json": "21bf519438f81b657a9b1ea802c9742776a698ba6ae6866e92207383c32a6263",
+          "enron_n5000_t9-10_r2.json": "d8f998e27e66f9e501b6f1ba90ca75f5a457b8c8d19795a4fdd01b0f5ae4b23a"
+        },
+        "prefix": {
+          "enron_n5000_t9-10_r0.json": "dc3038c67e5eaf490dfec952d42dcf9c8aaf7d374f5368ab8d4f40641ee6c4d5",
+          "enron_n5000_t9-10_r1.json": "b5fe02fb4a3c2133e9b422ac657e60e0fe9eb73b5548c807ef74fa513cae13ae",
+          "enron_n5000_t9-10_r2.json": "eb97f45051a7d732930cd4020ce36bda2a3ab729e10885dc0426730552cba826"
+        },
+        "palloc": {
+          "enron_n5000_t9-10_r0.json": "6b79353bbd5c252eb7351fd19b59869c27ca1c16a0e10816d74b462a36f35a81",
+          "enron_n5000_t9-10_r1.json": "632ca21a9758e49733be0fc6f28d73bbefcec32ec10225ced10cd2360d06ee31",
+          "enron_n5000_t9-10_r2.json": "9fa6e11579c65ac3eb40ca3ec4dd13198677f4a03f64c242bff4d13f0c00ed37"
+        },
+        "full": {
+          "enron_n5000_t9-10_r0.json": "3a3f0abdab575c3142feb2a891b753fdb0ac4225a207c61eda31b592c222e2c7",
+          "enron_n5000_t9-10_r1.json": "82fd3ca924b3ec0c4367f6f968c7f29453a4c1f4513cda215c383ccfc8eb82ba",
+          "enron_n5000_t9-10_r2.json": "c8ea8bd9c55b98b736b5d9b0c424883b71144b2f676a5b438500984562bc3b94"
+        },
+        "partition": {
+          "enron_n5000_t9-10_r0.json": "0a47d9be6387b0430f8a6ed4b22c5cfce67458a0a1aaf911c589f5cb620258e5",
+          "enron_n5000_t9-10_r1.json": "2f34df752eea6fd64abaf6b86a69754fdf86caa0e02077665c2d1e22354b26b4",
+          "enron_n5000_t9-10_r2.json": "81b41999390c63c8242a323b6fc6d2d18361f71597cff25c80ebdc709fe38e8b"
+        }
+      }
+    },
+    "enron_n10000_t7-10": {
+      "plan": "partition",
+      "selection_medians": {
+        "portfolio": 0.24519833400000002,
+        "prefix": 0.144902,
+        "palloc": 0.194726959,
+        "full": 0.253685751,
+        "partition": 0.112987166
+      },
+      "selection_statuses": {
+        "portfolio": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "prefix": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "palloc": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "full": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "partition": [
+          "complete",
+          "complete",
+          "complete"
+        ]
+      },
+      "reference_sha256": {
+        "portfolio": {
+          "enron_n10000_t7-10_r0.json": "13f99def9c12b997fca4dc08c95192a81afc9bf0d392dc5381a73e8c5106334c",
+          "enron_n10000_t7-10_r1.json": "716235c51c205f439d3e651a353f25c9bb7a33b71a35cd4c5d99cf7df3b84249",
+          "enron_n10000_t7-10_r2.json": "ec5cd0b7784092202b33de9dbc48fefca4e737151e1a1841c182813da87728e0"
+        },
+        "prefix": {
+          "enron_n10000_t7-10_r0.json": "bff6471f64d52992d2447192d2f4579a1af2a50015587affad7dbe95f344f683",
+          "enron_n10000_t7-10_r1.json": "07cd9e3d7dcb06c0e69e8c9c83e7bdc36ecd8811718ba6110b8b0749bf566649",
+          "enron_n10000_t7-10_r2.json": "75eec9fa26146e832139a1ce5040230cb8250f2c1e09fa0a1225e26dc6bb5a7f"
+        },
+        "palloc": {
+          "enron_n10000_t7-10_r0.json": "4cdc8ad21b57f05e56df1149120f5610220187d4bd37b47931fbf77c5e485538",
+          "enron_n10000_t7-10_r1.json": "4e995984bb2afe72130d59c7893335a09dea78d1d24ec91f3777d535b7b026c4",
+          "enron_n10000_t7-10_r2.json": "6f1a0687814fcec3e66b34e1ec724e12d355a4bbc0077780d5309681676d9195"
+        },
+        "full": {
+          "enron_n10000_t7-10_r0.json": "269ddcf88dfcf1334ef04997d44fd6db1c63360fcb91e344a70d1b6483efeee9",
+          "enron_n10000_t7-10_r1.json": "5481ec4bb3336c7c6358c94251f7ed589f38a537238e2fad44617d2f45b216af",
+          "enron_n10000_t7-10_r2.json": "922b345986b017895217b8628b7ed30c978c71cf736c0b15e61cdff39ea7d4da"
+        },
+        "partition": {
+          "enron_n10000_t7-10_r0.json": "0fae8efa6d3977f6fa6a5238587165a0f2808e660b7a95f61854336b31f4a828",
+          "enron_n10000_t7-10_r1.json": "e54d388af6747c38104be5480d0a5260310f2f05dc1698ca1a3a3b31ce908117",
+          "enron_n10000_t7-10_r2.json": "d51efc9abf82e71ac9e2588592bc2f97ac9e1e665d947d96ba4d0e2ee4753dd7"
+        }
+      }
+    },
+    "enron_n20000_t7-10": {
+      "plan": "partition",
+      "selection_medians": {
+        "portfolio": 0.559954667,
+        "prefix": 0.43043525,
+        "palloc": 0.433096584,
+        "full": 0.622407792,
+        "partition": 0.304310541
+      },
+      "selection_statuses": {
+        "portfolio": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "prefix": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "palloc": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "full": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "partition": [
+          "complete",
+          "complete",
+          "complete"
+        ]
+      },
+      "reference_sha256": {
+        "portfolio": {
+          "enron_n20000_t7-10_r0.json": "b5cac176a936f31c232aafeb2214ea0054b75e97724a035bc8da5b672b2f14b8",
+          "enron_n20000_t7-10_r1.json": "3664d185ac6fecc1c9eaf1d810b03094c464296539ed98a87f0f678a136355ab",
+          "enron_n20000_t7-10_r2.json": "2af0667b25d982c5ab38c9b08ea3049ece89f0c7a36f747dfe38014c2c5709b2"
+        },
+        "prefix": {
+          "enron_n20000_t7-10_r0.json": "2e3f9093f0bd2e1e492b0f8a6c1bb439b0be087af4baa665ef8080a4f0b2889d",
+          "enron_n20000_t7-10_r1.json": "d977a6fa14b04d92ace743508cf517b072204381399b72423f6fc12717ab639b",
+          "enron_n20000_t7-10_r2.json": "5bc89a36c983322a90ea82fa0485ee7d29f7f1dbfd0ee4f9ac87b4c55d578c4f"
+        },
+        "palloc": {
+          "enron_n20000_t7-10_r0.json": "6952a2afe5dd4f522e49a437a62062668b2d4699461affc859f7e5cede5c2d52",
+          "enron_n20000_t7-10_r1.json": "e4de19b97be2de43afd1fc53b2732318888446f212518c52dda34d1bea85ade1",
+          "enron_n20000_t7-10_r2.json": "b8e9d262f007bc1495f31f6caada05a56c2343a517a360970e33db779c140468"
+        },
+        "full": {
+          "enron_n20000_t7-10_r0.json": "5c2f5e5c0ea9f9e555b96942349d22d4b5a1a519fb436ecd5ce8acc745b71af0",
+          "enron_n20000_t7-10_r1.json": "e375797a429a70df6c935e23fc72aea41dada1b83ebeee9b38b74fb957866122",
+          "enron_n20000_t7-10_r2.json": "d360729deca0160a9aaf06f38d0780b1b9c6a48041231432a28ae6cb5739b6b7"
+        },
+        "partition": {
+          "enron_n20000_t7-10_r0.json": "06cdfe3a44b6d66b9ef3d2befdae971cccd9f6db0bb2c3b3116ddf9013bb8ad7",
+          "enron_n20000_t7-10_r1.json": "53d8adc7bdaf8b83963eb4dfa6374874b8fd604c5a8ef0b75197c7bd3dbbb6a7",
+          "enron_n20000_t7-10_r2.json": "099b30a036d31b792a6d314e0919bc468c65200da99bc59fcce83cfcd4a4f8a9"
+        }
+      }
+    },
+    "enron_n39861_t7-10": {
+      "plan": "partition",
+      "selection_medians": {
+        "portfolio": 1.3568647930000002,
+        "prefix": 1.313159041,
+        "palloc": 0.9478312499999999,
+        "full": 1.5126255,
+        "partition": 0.9034810010000001
+      },
+      "selection_statuses": {
+        "portfolio": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "prefix": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "palloc": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "full": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "partition": [
+          "complete",
+          "complete",
+          "complete"
+        ]
+      },
+      "reference_sha256": {
+        "portfolio": {
+          "enron_n39861_t7-10_r0.json": "984b7ceca63237ec7e6fc9b297b14486209ccc49cb68434a93a14f05bc4164cb",
+          "enron_n39861_t7-10_r1.json": "5c51574a3c3ca48599ca63b1c2f0f5e58c62dd15a1702a75ac7aaeb3566014c5",
+          "enron_n39861_t7-10_r2.json": "5b67c24da14e0e5ce0d9b965dbe487e585a8ba627ff4077667b398e7e2f3f3d8"
+        },
+        "prefix": {
+          "enron_n39861_t7-10_r0.json": "cc9bc36a44ef6f401288d3f2cf7353947fe0dbedb212d2045c85dd0cf24e615d",
+          "enron_n39861_t7-10_r1.json": "ccc1d989ee1fddc205aafe87c34b4e84c1b7ab463017f034676ca5150d3559f6",
+          "enron_n39861_t7-10_r2.json": "395f218eae4c5b701919093b87a8accde509806622d987e28334b1d7d799cf8f"
+        },
+        "palloc": {
+          "enron_n39861_t7-10_r0.json": "9c3cf94c96aa87c4633fcb7c6917d32fd2d9774755b1c310ce7ac4da8551f26c",
+          "enron_n39861_t7-10_r1.json": "20b44d0e1560ab10521eed753844d9e5f883dd9a5bb7ab32cc67d801af84c6a8",
+          "enron_n39861_t7-10_r2.json": "479014b5326d48385a4aa0481295d16bc66cb5ba82230fef672cf6d41feb0f80"
+        },
+        "full": {
+          "enron_n39861_t7-10_r0.json": "b556086cc36198d2c4d3f65c890d38563aa70025aced5e75af12b619325fc71c",
+          "enron_n39861_t7-10_r1.json": "d5574c51df96be1bac9583a768bbbbc073707ca2dda8320b7b1eb1b48592074f",
+          "enron_n39861_t7-10_r2.json": "2f5cf6aba9dbc8fbe4e168dfc9926d2e7207c44567f22256a61e09d82d594a04"
+        },
+        "partition": {
+          "enron_n39861_t7-10_r0.json": "8f32b51018b8d678d8eed17c6595f50c421b037c6e052576b90cbf84652de8f9",
+          "enron_n39861_t7-10_r1.json": "bdcf9a1f301089cf92e322eb380f2205293995aad594738f0f2e3889d5faf2b2",
+          "enron_n39861_t7-10_r2.json": "f59d7728b40b6f66bc2d9a4f2b112bfc2e6e03a8fee967cf346ef00225c8a7ee"
+        }
+      }
+    },
+    "enron_n4876_t7-10_distinct": {
+      "plan": "partition",
+      "selection_medians": {
+        "portfolio": 0.104642417,
+        "prefix": 0.056119750999999995,
+        "palloc": 0.078475625,
+        "full": 0.09869454200000001,
+        "partition": 0.042963209
+      },
+      "selection_statuses": {
+        "portfolio": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "prefix": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "palloc": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "full": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "partition": [
+          "complete",
+          "complete",
+          "complete"
+        ]
+      },
+      "reference_sha256": {
+        "portfolio": {
+          "enron_n4876_t7-10_distinct_r0.json": "687b9d9590806a60dcb432fb7d0a112089397298087ef7a69c7c838922b90be2",
+          "enron_n4876_t7-10_distinct_r1.json": "f9bd6dbf68570b08d90721ea6dda55155814287d5afd74290e58cb7fae992953",
+          "enron_n4876_t7-10_distinct_r2.json": "c2191f466a324974963fd650b85bda8617303deb72444b7d02f0e7f505bee347"
+        },
+        "prefix": {
+          "enron_n4876_t7-10_distinct_r0.json": "b6d551b9a9d146b2e267c59aef8c1d803e178a91aa4f0c19e6435a075607a3af",
+          "enron_n4876_t7-10_distinct_r1.json": "56c73a0985cf4a9d958b9941203c19ff8574a977b38d8a4fa1646cd78a72fb43",
+          "enron_n4876_t7-10_distinct_r2.json": "e33fa79ecfccef558e3180e6a7a49415468dd83d98b1e1923d0543a4710cc9d3"
+        },
+        "palloc": {
+          "enron_n4876_t7-10_distinct_r0.json": "d736030844e726141dc42c5848017a29d9e983c643371caa217708c30c408c23",
+          "enron_n4876_t7-10_distinct_r1.json": "76eef4f944b22df4ed1123a8c51d3397d59d5c4acc41574429dbe66af6ca8a2f",
+          "enron_n4876_t7-10_distinct_r2.json": "f98f943cf99439e9408ec632bec85f32772ca74013e12dd6d69f454001f25d1f"
+        },
+        "full": {
+          "enron_n4876_t7-10_distinct_r0.json": "f7cfefedffa379ac27008cbcfeac62cacf06d9123003cc1582d68f3324cc4bdf",
+          "enron_n4876_t7-10_distinct_r1.json": "dc98d94005f7109bc0174d71e4d92f7293b3b7c02b41bdae24f1c7d09c07ad6c",
+          "enron_n4876_t7-10_distinct_r2.json": "720d2caeb8cbfdb896f4a21a42608f8be9eb077c0f84a89861c787c096889504"
+        },
+        "partition": {
+          "enron_n4876_t7-10_distinct_r0.json": "48e99122abe00d9f0216c44e9dc925937869e077948a1fd2460f8bd583208923",
+          "enron_n4876_t7-10_distinct_r1.json": "cea762a60306b57df4734b81228b90cb3e02d8eadfd12b06ab720fa3c1a322ff",
+          "enron_n4876_t7-10_distinct_r2.json": "a64918255aaea8bc32d6886af52c595298c26539917ff51d9dd17b43b51cadc0"
+        }
+      }
+    },
+    "kos_n3430_t5-10": {
+      "plan": "prefix",
+      "selection_medians": {
+        "portfolio": 0.335387333,
+        "prefix": 0.211970207,
+        "palloc": 0.35970224900000003,
+        "full": 0.451268291,
+        "partition": 0.484171833
+      },
+      "selection_statuses": {
+        "portfolio": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "prefix": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "palloc": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "full": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "partition": [
+          "complete",
+          "complete",
+          "complete"
+        ]
+      },
+      "reference_sha256": {
+        "portfolio": {
+          "kos_n3430_t5-10_r0.json": "41742a0e3d467d0d82757087479a9121f671e3873ed36ed04285436099b95ea2",
+          "kos_n3430_t5-10_r1.json": "b9545a6a09f4a35bbd2152b1018f781ba062e50c33878c344417d8d8dfcd6264",
+          "kos_n3430_t5-10_r2.json": "8ad82d9fde45c1367dce13e8bffcc4da9db832c0dbfd935b2d228948d9c764a6"
+        },
+        "prefix": {
+          "kos_n3430_t5-10_r0.json": "0554055aaa03f43e95be8feee8ffa96458597ea150bd96f2b1641b82173af1fc",
+          "kos_n3430_t5-10_r1.json": "cd968749a40871f7d8ab3bf496d6dfc4bbd295d1ea72cd38b4fa8f3ed6f5285e",
+          "kos_n3430_t5-10_r2.json": "e9677a0a53b1de4111eded1f17864064a3011ed44f0c9851101a42c2994a9683"
+        },
+        "palloc": {
+          "kos_n3430_t5-10_r0.json": "0a7b407e22edf86a40b3489f1add0b18912ada268ba5f72f83ee324f92a89acb",
+          "kos_n3430_t5-10_r1.json": "072d07cf16e5f350b75a82c381769e16e29e21d129a5cbeb82a386187c46632a",
+          "kos_n3430_t5-10_r2.json": "d111118d09ef6aafd49766d914e916b17c859c4c2551aec86494c3d94903eb0b"
+        },
+        "full": {
+          "kos_n3430_t5-10_r0.json": "d88227b2268308ebcd0aae3cb1fac55746dca7b9bfe4fcb1c5ba64e4879b807f",
+          "kos_n3430_t5-10_r1.json": "75b9db12cf9eeeafb3da6177d6a13cc636c148e56e95def22e8556521df11cc9",
+          "kos_n3430_t5-10_r2.json": "364facff839da52867d7a83d0d440e16bd39f78ae53bfcc6c0ed45118d4c4ac2"
+        },
+        "partition": {
+          "kos_n3430_t5-10_r0.json": "02f1d2d87673aa74c90f9747c7ae1452b589bd9768f4a6fd61d97a071f209c4f",
+          "kos_n3430_t5-10_r1.json": "7f65a1489e8ce94b5a9b7a74117c5dbe50ea44efb1365f4f959c533d8fa44385",
+          "kos_n3430_t5-10_r2.json": "43c9ed5189606007f1b47103cce07d8af426c5cb8fd65f198bae78daeda1da3d"
+        }
+      }
+    },
+    "kos_n3430_t7-10": {
+      "plan": "partition",
+      "selection_medians": {
+        "portfolio": 0.0840105,
+        "prefix": 0.069986917,
+        "palloc": 0.066941126,
+        "full": 0.086551958,
+        "partition": 0.045054208
+      },
+      "selection_statuses": {
+        "portfolio": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "prefix": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "palloc": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "full": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "partition": [
+          "complete",
+          "complete",
+          "complete"
+        ]
+      },
+      "reference_sha256": {
+        "portfolio": {
+          "kos_n3430_t7-10_r0.json": "f2813a0df0776397e618a04c7c68b14c6db2c911ee3ccde85ec01d44e032e1c6",
+          "kos_n3430_t7-10_r1.json": "ab1ff3b014347cd40a034fc18709cd37e435a17bc85990e9c75aa84774151ba3",
+          "kos_n3430_t7-10_r2.json": "179922857e8d2f3030cf3d28ba16703b97765fdc998de10cd6bc823b10c522b9"
+        },
+        "prefix": {
+          "kos_n3430_t7-10_r0.json": "96e84e7998953d54c53ccdc36fe496a44bed1b6b31081832a90236faa9094628",
+          "kos_n3430_t7-10_r1.json": "63e347e99feaa43039eee40603ce6401b2c76d7893c5a034aec0f61fa06532c1",
+          "kos_n3430_t7-10_r2.json": "d68ae5c49f40b1e4aa6ca261004c8bcb89443fafe63b0624387bde3c7ae50f3c"
+        },
+        "palloc": {
+          "kos_n3430_t7-10_r0.json": "c3233c1488bae1673632495f415f69cb9b357da8f8d812c60cd3f719a19ba00c",
+          "kos_n3430_t7-10_r1.json": "01572c23e425f026d65a074116d08484ed4a6ea471f37262792e092c24b2500e",
+          "kos_n3430_t7-10_r2.json": "1b503e06f74b191c269c6ec3099e28b3f15998b9cf53b98c40a387b022a232c6"
+        },
+        "full": {
+          "kos_n3430_t7-10_r0.json": "bf76277b06b7103383969dd8053bba9bc54de66b6ed4922e2e7da248e93f0966",
+          "kos_n3430_t7-10_r1.json": "841f50df2fb669d8fef5d3decf5dbd6cc2bbe01fe2c793cadbbac402fc703982",
+          "kos_n3430_t7-10_r2.json": "8cb9c8765686943955753ae0a242dc30598e7ff706a0e4a150eff910860858e8"
+        },
+        "partition": {
+          "kos_n3430_t7-10_r0.json": "a1cb174b3dc8e079a9dd1b9c62f0b43f2f7c06e4e1af4896e8182f624c6665d4",
+          "kos_n3430_t7-10_r1.json": "a8feab33406c607f81e274b01a2e34f9883e472a26ff0471cd975f1c76152a6d",
+          "kos_n3430_t7-10_r2.json": "bb2ed8c7147f1dffe969046013764d163d7ef1d7b8982fc38da5783453b67fc8"
+        }
+      }
+    },
+    "kos_n3430_t9-10": {
+      "plan": "partition",
+      "selection_medians": {
+        "portfolio": 0.04940925,
+        "prefix": 0.024051625,
+        "palloc": 0.038012541,
+        "full": 0.038693792000000005,
+        "partition": 0.009564666999999999
+      },
+      "selection_statuses": {
+        "portfolio": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "prefix": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "palloc": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "full": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "partition": [
+          "complete",
+          "complete",
+          "complete"
+        ]
+      },
+      "reference_sha256": {
+        "portfolio": {
+          "kos_n3430_t9-10_r0.json": "c758b220efefc391c241f9d0571310dec5fd6d2efe9a692b19d7a7745525f456",
+          "kos_n3430_t9-10_r1.json": "af30290c2a4412cbd8f22aa8ee32b9d1cba36cb048c86ef8c146906c568990d1",
+          "kos_n3430_t9-10_r2.json": "ab3b0ebd437303c85aeae4552a9d5a6c2e96ce278f5e94867e07e05593785876"
+        },
+        "prefix": {
+          "kos_n3430_t9-10_r0.json": "96e9eaec4748937b6240ab3bbc2fe678423a5ce8c9ebde0fa0b8e8723a7efcf5",
+          "kos_n3430_t9-10_r1.json": "c66b9c2fde977fe2a5b63bede75699762a15f5072b71370863bc76df43f2c091",
+          "kos_n3430_t9-10_r2.json": "24a1340b65f1d8c43fef42f7fc8aa016b7de18002ed62b2f6641a6ff706de01b"
+        },
+        "palloc": {
+          "kos_n3430_t9-10_r0.json": "9196954ff5ff7e134806de816029eba2aec7a8e0d67822400f2c4b15a32ea2db",
+          "kos_n3430_t9-10_r1.json": "19590ce9a29d799ebf13a0bffb0691a241d87f2035ab369ecf0a500ef3e6cabc",
+          "kos_n3430_t9-10_r2.json": "598b117120c17c790e202eddfe625726d1940dfeec10cd6e9af6ef73e7833867"
+        },
+        "full": {
+          "kos_n3430_t9-10_r0.json": "6fa0a15a15645045e814d85519753a1f2eaf177ee766f78d355bc5dea9f3ae69",
+          "kos_n3430_t9-10_r1.json": "41acb286cdb073d20e5bba0fb3a0059eb5aebbf36a7bb68ccfe2153d5f8a1adc",
+          "kos_n3430_t9-10_r2.json": "d335ccb74239b28155dc9e1a347be0a33c4f17f62c9685c376f58aee7c8a72b3"
+        },
+        "partition": {
+          "kos_n3430_t9-10_r0.json": "a7b62405870f836641ccaee30f26d7bd3b9b455aea394cc96319e319e37e6d95",
+          "kos_n3430_t9-10_r1.json": "4557a4f8677602f9ed5b0f47d6dd826fa293b4331c7ebec31d809639c7620d21",
+          "kos_n3430_t9-10_r2.json": "5cff616d845dd19fccfaaedddcb799ba5aec0c4039a7d26624f1d86f86a39be2"
+        }
+      }
+    },
+    "kos_n3430_t7-10_distinct": {
+      "plan": "partition",
+      "selection_medians": {
+        "portfolio": 0.085310251,
+        "prefix": 0.069013291,
+        "palloc": 0.067899166,
+        "full": 0.087592208,
+        "partition": 0.044454666999999996
+      },
+      "selection_statuses": {
+        "portfolio": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "prefix": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "palloc": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "full": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "partition": [
+          "complete",
+          "complete",
+          "complete"
+        ]
+      },
+      "reference_sha256": {
+        "portfolio": {
+          "kos_n3430_t7-10_distinct_r0.json": "5f71edf18b6f487383536ba5b09b19e6cd7198cdf8adef035cbb11e331732080",
+          "kos_n3430_t7-10_distinct_r1.json": "a1e9e4922a8e22c133c6c285a5e3e0c9ae325ee06b888d05c992b74002a8b2a4",
+          "kos_n3430_t7-10_distinct_r2.json": "007e833ecb4c47a9f8e3fe00fab36f934a7a79705c257b1327fdd8d023fb6c95"
+        },
+        "prefix": {
+          "kos_n3430_t7-10_distinct_r0.json": "c6d96f866c1662e22b8d2fc4553328336303652cd15fd8f93226df3badafceec",
+          "kos_n3430_t7-10_distinct_r1.json": "e2c7d26bae52bfa1528ef266fc36c01eec0c02a48898cc527657e296ff684fa2",
+          "kos_n3430_t7-10_distinct_r2.json": "6f1dd2185cf7932d5f528b2e42dba30448154cf793ee0385501721d826494297"
+        },
+        "palloc": {
+          "kos_n3430_t7-10_distinct_r0.json": "a037ce0f55c901cd8828f631b6afa1462e4dbd612aa8d10e4b7301d751b501e6",
+          "kos_n3430_t7-10_distinct_r1.json": "ee82b8a600efab1f39644895f1d9d3161237a4b102c213019d95d40d2bce6fef",
+          "kos_n3430_t7-10_distinct_r2.json": "9471e09c26f69339ce03b21ddc1511491f5b10d4f941e8749a33dc67ff2d030b"
+        },
+        "full": {
+          "kos_n3430_t7-10_distinct_r0.json": "af2bb2a97d4774581932eece688dc939045850da68baa8b6342f882190638f60",
+          "kos_n3430_t7-10_distinct_r1.json": "dd84efc13765c2001969a7cc07da7c4ae19f176105b3f29a7bf84dce90adcacb",
+          "kos_n3430_t7-10_distinct_r2.json": "a8290cf7e9f5349755ab72f994a505491b70b536f000a7f23103e182747ca31e"
+        },
+        "partition": {
+          "kos_n3430_t7-10_distinct_r0.json": "3efeaa9a1ddbba8278d708826a68657fd9aff50affaa0ceac7dbde1e023f4d90",
+          "kos_n3430_t7-10_distinct_r1.json": "95b0043f251014ccbf5fe24bed820ff05fb7c2fa9ddea4bc414f9b0a37a88e3b",
+          "kos_n3430_t7-10_distinct_r2.json": "612b605da6e4d5558463564ef7c42a7cbd4293000b1978cab33309229d1e0105"
+        }
+      }
+    },
+    "nips_n1500_t5-10": {
+      "plan": "prefix",
+      "selection_medians": {
+        "portfolio": 1.003461167,
+        "prefix": 0.934393958,
+        "palloc": 1.017933292,
+        "full": 1.034108542,
+        "partition": 0.94485975
+      },
+      "selection_statuses": {
+        "portfolio": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "prefix": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "palloc": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "full": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "partition": [
+          "complete",
+          "complete",
+          "complete"
+        ]
+      },
+      "reference_sha256": {
+        "portfolio": {
+          "nips_n1500_t5-10_r0.json": "3611f1f3d16ecc9f5aa1c95c00efdfc2f2e87560add45557c82328b38efbfdc9",
+          "nips_n1500_t5-10_r1.json": "7cbcb14acf6742bcbfd9ce93a95a47a01288adab61abf938913fe89ba7acba32",
+          "nips_n1500_t5-10_r2.json": "7c9f3a38a7ebf81979e5cb5267c2fa46331d79a9d53e8a19e4906a9cfea48bfd"
+        },
+        "prefix": {
+          "nips_n1500_t5-10_r0.json": "e54cc9b27daf2e4171110a28e893ae1232cdf0043b377eca6d48f42b8a96788b",
+          "nips_n1500_t5-10_r1.json": "44baad401e7a66368ed6f07dd5739f81c40472cf60e75d0874eea12e35452569",
+          "nips_n1500_t5-10_r2.json": "344cbbb0148a3b13901c1d7b92a177aa6b3851c2b46c6a2dac7ad36431cc3ba4"
+        },
+        "palloc": {
+          "nips_n1500_t5-10_r0.json": "bcf4f76c301016a1e13b2f1179a0aebdf498744e4555e6dd631140c131c3a5a7",
+          "nips_n1500_t5-10_r1.json": "7b8cf9b1040b2b56b8d7f9b3e14016baa993a41dc68c2030a815a6a42217df25",
+          "nips_n1500_t5-10_r2.json": "80b92742b5417d7637c9c263159555112554e412331a4320e79ed44143c6aa10"
+        },
+        "full": {
+          "nips_n1500_t5-10_r0.json": "af808c9a63f3c392515dc4807a223f87e4223d8bf77524f416cf45441ef67edb",
+          "nips_n1500_t5-10_r1.json": "612944badaf777a62c9eeca0883976e77e6387ffa8f2ee03e572195d3e8ccefe",
+          "nips_n1500_t5-10_r2.json": "6f0df1fa27e8ffdfbc3b7754be0b8b8d3c78724caba7450793a3528a91532c5f"
+        },
+        "partition": {
+          "nips_n1500_t5-10_r0.json": "8fa70471e16b2f2f5a47d0dffd9051279e79df058ec14cc69568881a4f7382da",
+          "nips_n1500_t5-10_r1.json": "bd20f70e09da0de0aac4fb8afa381e2352d8022712b48048b626c7ea01ed1107",
+          "nips_n1500_t5-10_r2.json": "db3cb07fce4184487e5b1f0da20bac64288d19f505b1b3173ca72c0e5d79246a"
+        }
+      }
+    },
+    "nips_n1500_t7-10": {
+      "plan": "palloc",
+      "selection_medians": {
+        "portfolio": 0.216484958,
+        "prefix": 0.375436751,
+        "palloc": 0.181413333,
+        "full": 0.35599366600000004,
+        "partition": 0.288169417
+      },
+      "selection_statuses": {
+        "portfolio": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "prefix": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "palloc": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "full": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "partition": [
+          "complete",
+          "complete",
+          "complete"
+        ]
+      },
+      "reference_sha256": {
+        "portfolio": {
+          "nips_n1500_t7-10_r0.json": "b5fad2734d608112fd4d1ff452b061690036ec74ea7cbc4c9945669e58804e35",
+          "nips_n1500_t7-10_r1.json": "1a21731ddbb53f971b5bd9bf3f8e16c2971a886b1047dc7f34598c3834f5804d",
+          "nips_n1500_t7-10_r2.json": "4c47c872d40c7eef65a163bf43a1a6bdee6c0eaffd4decd93f6dc46b94f474ac"
+        },
+        "prefix": {
+          "nips_n1500_t7-10_r0.json": "3905df574221a12d2c6ef85c6e64262ac9bcd57254d10fd10df389bc57223d35",
+          "nips_n1500_t7-10_r1.json": "c0b729e896c9681133df7818631d73107214fa71392351be12afcade47499a29",
+          "nips_n1500_t7-10_r2.json": "41a0ce12bc1407856a218ec9ec0c7070600b04555caab4d3b28eaee752070762"
+        },
+        "palloc": {
+          "nips_n1500_t7-10_r0.json": "f5a496d382c4d740240a0ff05c8b28c9ed6ccdc19d2b687238bcef0abaee6d3e",
+          "nips_n1500_t7-10_r1.json": "3a5e8517d6f21d459e15eaa24d841f31c618a5db9a8af742fe2fe6159bf829ea",
+          "nips_n1500_t7-10_r2.json": "bdb9cf21c3a903c66742459cb02731ae864a36512280f241d19cb01e197c859d"
+        },
+        "full": {
+          "nips_n1500_t7-10_r0.json": "b79450db15abce524dd5ec35720ddd05bd9aa5ef71bb56a80b36412e954c966b",
+          "nips_n1500_t7-10_r1.json": "8374c3209aadc7226e6622fe69e7019ac21d830bb993464293c45015623e5f94",
+          "nips_n1500_t7-10_r2.json": "bb909a2fa317a948b18b38e06b097b65aa629b1e09ffa999e4bbd513c8e00996"
+        },
+        "partition": {
+          "nips_n1500_t7-10_r0.json": "032dfc9ce9ab5302039b38e0ac65026c0be1e1472aa3b6d17ef2511d810f2fb2",
+          "nips_n1500_t7-10_r1.json": "27eebccf50e382636193ffb684a67d611e21b7a4f5830f60f3a765578789c47c",
+          "nips_n1500_t7-10_r2.json": "75949d898a5f8d9378a9fc59326278da3bde1ed3331f8918d36c4ab08a87ec27"
+        }
+      }
+    },
+    "nips_n1500_t9-10": {
+      "plan": "partition",
+      "selection_medians": {
+        "portfolio": 0.107245333,
+        "prefix": 0.07313145800000001,
+        "palloc": 0.08218500000000001,
+        "full": 0.084395375,
+        "partition": 0.013182916999999999
+      },
+      "selection_statuses": {
+        "portfolio": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "prefix": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "palloc": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "full": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "partition": [
+          "complete",
+          "complete",
+          "complete"
+        ]
+      },
+      "reference_sha256": {
+        "portfolio": {
+          "nips_n1500_t9-10_r0.json": "7805a04a080f76cf825de10282e520e8d0728a02fce7dee7fae5b5e989efb552",
+          "nips_n1500_t9-10_r1.json": "d7bf9d02f8f182e393e1556189854638dd64cb700c4c98bd27784b49cb0fda45",
+          "nips_n1500_t9-10_r2.json": "a42cec6930b06ab073ffce582d591a63416767f59eb96069da6f140dc4a27dd8"
+        },
+        "prefix": {
+          "nips_n1500_t9-10_r0.json": "a31c6e482e9ad1c6dc7a949a2657f27cc4efd0fedebf0835921468da4d75750c",
+          "nips_n1500_t9-10_r1.json": "b88f4bac631a0a5c8a9c12e819cc6c6464c5dcf13c7f59eeaa3cb19693712713",
+          "nips_n1500_t9-10_r2.json": "db254855fb9123b699818439c5a2bc623b5b446871591ecf4b770f6b8a292e01"
+        },
+        "palloc": {
+          "nips_n1500_t9-10_r0.json": "2691a0721ee9efa413cca4e3a742252973fead37698ace9e2d50050415e21203",
+          "nips_n1500_t9-10_r1.json": "8bdc30141897e4fcbb05d7f80167154cd076e0406b275bb7ff4271f5f9f9f815",
+          "nips_n1500_t9-10_r2.json": "6eed24405927418c0176f0754c33ad9a6c9c8be8630369f83366f1484e9365b1"
+        },
+        "full": {
+          "nips_n1500_t9-10_r0.json": "4ebe937ccc7189b82908af3083fd66687103ca8021eaa8062e9c7cc2f3c06379",
+          "nips_n1500_t9-10_r1.json": "317f3e5e3533a55babb1ce865d3bb854777adef0daa29c928391ce1d6ebf1cec",
+          "nips_n1500_t9-10_r2.json": "48450d86e92dc746ffc128f18c00bac0dff0316d9a3c0681bc7bfd17731c26bd"
+        },
+        "partition": {
+          "nips_n1500_t9-10_r0.json": "1d6f2feb327d61a81cde5230291d7cd9bd76008ac9809a2c96c9e5325b5e3cee",
+          "nips_n1500_t9-10_r1.json": "964ac509fafd88efcadc8c9fc7167d46d6fc9b2a5dedd2c1170196b072c86ab4",
+          "nips_n1500_t9-10_r2.json": "5c940a2cec325f238ad0ee038d7d3e6e15ee6597d5c2f995612c5532391565a6"
+        }
+      }
+    },
+    "nips_n1500_t7-10_distinct": {
+      "plan": "palloc",
+      "selection_medians": {
+        "portfolio": 0.216514916,
+        "prefix": 0.37373175000000003,
+        "palloc": 0.175625833,
+        "full": 0.350469083,
+        "partition": 0.286155041
+      },
+      "selection_statuses": {
+        "portfolio": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "prefix": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "palloc": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "full": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "partition": [
+          "complete",
+          "complete",
+          "complete"
+        ]
+      },
+      "reference_sha256": {
+        "portfolio": {
+          "nips_n1500_t7-10_distinct_r0.json": "6f5c57a5e52710edcfd3662c5aa93204c77a1fb6212e6d24d3421f281a56aaa1",
+          "nips_n1500_t7-10_distinct_r1.json": "a407173f1af20145f005b4228adfe4acad0692c6b38cbfd3d0553a602aec81b3",
+          "nips_n1500_t7-10_distinct_r2.json": "01e732b69640fb0c6db7e9e75393732c8e738c40809baf40fa291847acf9f0f4"
+        },
+        "prefix": {
+          "nips_n1500_t7-10_distinct_r0.json": "7e9659d2a90ae8e4f6d613b16a4f3f6940e7d3831414be468f191a7d42a685b5",
+          "nips_n1500_t7-10_distinct_r1.json": "744a63217cf198a1042249000dc301c527f0f5e4e710979506b848b8c0cf2886",
+          "nips_n1500_t7-10_distinct_r2.json": "423230fe5fb0d4c3b259393275372d52ef0dba0e4ae3a473502b35eac67cc053"
+        },
+        "palloc": {
+          "nips_n1500_t7-10_distinct_r0.json": "1fc9b7c2d0e6b4dabc9af68448ac8a543d768cc4d907027eabb7801f58b8385b",
+          "nips_n1500_t7-10_distinct_r1.json": "b2c523769b7f2289b5c57ebe14729aacbf8e8fe789d1a5908c61ef67b42c0356",
+          "nips_n1500_t7-10_distinct_r2.json": "ffb069e91c27aea9da9109fe94b46a72406be665831a3b02b3ee925a26579566"
+        },
+        "full": {
+          "nips_n1500_t7-10_distinct_r0.json": "3dcea791660c51564ae0b4d90792d109f1be9488b1721641f645c34897361b46",
+          "nips_n1500_t7-10_distinct_r1.json": "d4d7d1ed1e1eb9fee29123d7b6fbd2141ed58778951da14252beebc2f1d78437",
+          "nips_n1500_t7-10_distinct_r2.json": "28b281a571c69213c7e24177b46ba22dfadefb59f3e717de5123a7de78e81bac"
+        },
+        "partition": {
+          "nips_n1500_t7-10_distinct_r0.json": "e170605213b0081d9297b19bdb44cdd1fc75c90af439930c5673c5ad1982dd92",
+          "nips_n1500_t7-10_distinct_r1.json": "9e7184fadf82b167a18cea4028c19bfed1a623482b3b1893d3a68cfb6547ed30",
+          "nips_n1500_t7-10_distinct_r2.json": "11f283bc214fa8396a12e97eac6b7ebc267d36b09a841d4b90c0c399b8f13790"
+        }
+      }
+    },
+    "online_retail_n5000_t5-10": {
+      "plan": "prefix",
+      "selection_medians": {
+        "portfolio": 0.09830620799999999,
+        "prefix": 0.035866166,
+        "palloc": 0.08689375,
+        "full": 0.176510541,
+        "partition": 0.159970042
+      },
+      "selection_statuses": {
+        "portfolio": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "prefix": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "palloc": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "full": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "partition": [
+          "complete",
+          "complete",
+          "complete"
+        ]
+      },
+      "reference_sha256": {
+        "portfolio": {
+          "online_retail_n5000_t5-10_r0.json": "aea5837c06fb49dc891653405a956147f8aec88a5473104fb7e3001441bee663",
+          "online_retail_n5000_t5-10_r1.json": "720eb0df30be6b58dc0712d1229c7888a542854762c6676c6625a87466455d8b",
+          "online_retail_n5000_t5-10_r2.json": "e2a778e6c4503b00922cd9e786840d0cbf5bed199f3af98e7bfead982ac33417"
+        },
+        "prefix": {
+          "online_retail_n5000_t5-10_r0.json": "8cab40b135fe25f8f4ad502fb93e5c585dc8a12b06187b592f8805ae42fbd992",
+          "online_retail_n5000_t5-10_r1.json": "6457f7a7870c04dd27d816d2cdb1beb90bb238587a5f8db271b1ad9735e36a16",
+          "online_retail_n5000_t5-10_r2.json": "734c1cebece03fe2dd9a1d8e5ab30833d2df2c5412e2b001cba4d02b0800060f"
+        },
+        "palloc": {
+          "online_retail_n5000_t5-10_r0.json": "bb84b17ef77dd989e36c43e0e942a5a38c97c16936bffec2a8f6ca196f42d2a6",
+          "online_retail_n5000_t5-10_r1.json": "cfb395acf4ea369c5be0bd7bc642f26c00e952601d3a24ac9fb722a4ed26d823",
+          "online_retail_n5000_t5-10_r2.json": "fb82fd4a906dca4ca83f7d4a1e42895825d71798dcabb6278133e9aa3da36068"
+        },
+        "full": {
+          "online_retail_n5000_t5-10_r0.json": "ae8b33cc6924eaf0761eecef672d8e44208ad9b3c503769425fa4b501180c703",
+          "online_retail_n5000_t5-10_r1.json": "c81ba6331142702d27ea6b82759b89724e38af28ce6a34c1a9ca12ad5434869d",
+          "online_retail_n5000_t5-10_r2.json": "e5537b828ad0475b7313895da48c62e8d46701276e85999eb248180c4f1f4f56"
+        },
+        "partition": {
+          "online_retail_n5000_t5-10_r0.json": "ea21ce98ebbc2fb4a871ebe5635f3b1b681f44453312aa4afa9c902d1479d2ee",
+          "online_retail_n5000_t5-10_r1.json": "c0b322103cb31decce10c6ac8dc407c8b0cafb135380001959c52fbbd3bd22e3",
+          "online_retail_n5000_t5-10_r2.json": "bafe1fb996bbf6df05b7b9086f8b164d81cbfee837bf14261c701f0f14a6bae7"
+        }
+      }
+    },
+    "online_retail_n5000_t7-10": {
+      "plan": "partition",
+      "selection_medians": {
+        "portfolio": 0.031160291,
+        "prefix": 0.015743083,
+        "palloc": 0.024555874999999998,
+        "full": 0.029353166,
+        "partition": 0.014864833000000001
+      },
+      "selection_statuses": {
+        "portfolio": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "prefix": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "palloc": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "full": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "partition": [
+          "complete",
+          "complete",
+          "complete"
+        ]
+      },
+      "reference_sha256": {
+        "portfolio": {
+          "online_retail_n5000_t7-10_r0.json": "8bbae6cc28a5e6929e62dd8d31d19d6810f5d38e652fb9c22dfcc313f667a04e",
+          "online_retail_n5000_t7-10_r1.json": "26d2bc8715d3e61af42290f0c1566c103de20f6af637a9a0808e3bb152029566",
+          "online_retail_n5000_t7-10_r2.json": "d816eb064a28d4ce081b64e9e7aab08271a816abb6fca7c632937dc42e07f0ea"
+        },
+        "prefix": {
+          "online_retail_n5000_t7-10_r0.json": "0648544ed5ca7eb7745b916bb063cb467c3af8772861c5f23f06b6f5214b9546",
+          "online_retail_n5000_t7-10_r1.json": "2d4b63869c6ce0901fdcc63cc0dc8d32f4270c321f8c976a309d8b64755ee7b2",
+          "online_retail_n5000_t7-10_r2.json": "ece0484321617da1b51d3bed9dd27e3e03738726fec50f3c75438112f555a942"
+        },
+        "palloc": {
+          "online_retail_n5000_t7-10_r0.json": "a9282e99ea2790b423ae4ba74870c41216ead05b79b5fe91d348be503173a1f1",
+          "online_retail_n5000_t7-10_r1.json": "42f738bf0b2c5eb64c6e5e20f9fc0ffdd3b7bf99e32f35f99bf5e924ae56b265",
+          "online_retail_n5000_t7-10_r2.json": "e3f57009cbe0ef577b99d5a9415521bdb1c170e125d3eedacd7720fe5ad8f382"
+        },
+        "full": {
+          "online_retail_n5000_t7-10_r0.json": "44eb457455b450527e649affa11e708312c7affd4c6640796f5cc9a343441ab0",
+          "online_retail_n5000_t7-10_r1.json": "fee7ee8fdfad7b8cccdf98c221109c24660a30332b6f5251170499a7afa80351",
+          "online_retail_n5000_t7-10_r2.json": "850b0098624727c419e73dcad04e5035b551ba3454d9274082b71cbff3a79580"
+        },
+        "partition": {
+          "online_retail_n5000_t7-10_r0.json": "f648900ebbc44fb8d8d77a8e0a73b4db7a8efe712178e24f67957c2b0a934825",
+          "online_retail_n5000_t7-10_r1.json": "4029eee1a571a5434dcab905d6a0ec0c41919d22b6b07a1d5700d0c2fdedadc2",
+          "online_retail_n5000_t7-10_r2.json": "979659907406a50403cc469be31ff6952ac73030939b57dfd55d5b083b7f9233"
+        }
+      }
+    },
+    "online_retail_n5000_t9-10": {
+      "plan": "partition",
+      "selection_medians": {
+        "portfolio": 0.020408375,
+        "prefix": 0.007559125,
+        "palloc": 0.016711042,
+        "full": 0.016489874,
+        "partition": 0.005773334
+      },
+      "selection_statuses": {
+        "portfolio": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "prefix": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "palloc": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "full": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "partition": [
+          "complete",
+          "complete",
+          "complete"
+        ]
+      },
+      "reference_sha256": {
+        "portfolio": {
+          "online_retail_n5000_t9-10_r0.json": "92ca2219c8fc7fd5c6a9cf5fb144ea2194c9e34ab410d29701c4e78db181a535",
+          "online_retail_n5000_t9-10_r1.json": "1dd87134709d6d2512a5f175fa8a4d2c2fb4c331b7dd36160347735ac487ce1d",
+          "online_retail_n5000_t9-10_r2.json": "d92d31f7f7f9c95f076df838dc92c8ddbb48e3e89d5ee0878effd7b8ccfc1093"
+        },
+        "prefix": {
+          "online_retail_n5000_t9-10_r0.json": "50300ad62ab2a7a8165cca7caa3a428ebe47a5bcd5ef878c390cc2667d477e51",
+          "online_retail_n5000_t9-10_r1.json": "7f1fa4a3cb3ff6f9188090d69cadbf172199b285258873554f3cf446d01a4d8e",
+          "online_retail_n5000_t9-10_r2.json": "977ec68a6a7f82ca1143c47a966d72e5399c3c2ff1ba3bd5c5523871a93f0e4d"
+        },
+        "palloc": {
+          "online_retail_n5000_t9-10_r0.json": "fd95af52fb16a652d7e6a16a4c54c001922c930858fe61961cd3fd4c1b3cd985",
+          "online_retail_n5000_t9-10_r1.json": "b774bd1dcdbbae999be33da161f5d31de1e37fc4ce8710cf9fd4022bbb0faddf",
+          "online_retail_n5000_t9-10_r2.json": "31acb58963bef194e09bf91c5b6fd5c26356b48a2e78d8bb5a48fdaf64c8daf4"
+        },
+        "full": {
+          "online_retail_n5000_t9-10_r0.json": "30914d391f5d9ed90a3260bdddbdb65068115b728d479873207a29e493dece83",
+          "online_retail_n5000_t9-10_r1.json": "ead8d3658387d7786de2a722d7b9f03f0f0987566c1b80cbaf405ff922913264",
+          "online_retail_n5000_t9-10_r2.json": "6f8dcf6ce07195ad48ce69bcd428f947601e6e15635c9aa0a3b51372dc757371"
+        },
+        "partition": {
+          "online_retail_n5000_t9-10_r0.json": "1e88fa7a08fa70a9d6cc1f231a5f13e4496bda3b895bb29a203ac28556e4c05c",
+          "online_retail_n5000_t9-10_r1.json": "07d505db37addfd221c75745f071276e863cfd936161202e6f3bb6d5aa0a9b56",
+          "online_retail_n5000_t9-10_r2.json": "cfd14eae1b8107df24337ca3b03bd07dcfa68b03b94981975491fb0df654b429"
+        }
+      }
+    },
+    "online_retail_n4865_t7-10_distinct": {
+      "plan": "partition",
+      "selection_medians": {
+        "portfolio": 0.030892418,
+        "prefix": 0.0157345,
+        "palloc": 0.024634749999999997,
+        "full": 0.029387416,
+        "partition": 0.014263375000000002
+      },
+      "selection_statuses": {
+        "portfolio": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "prefix": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "palloc": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "full": [
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "partition": [
+          "complete",
+          "complete",
+          "complete"
+        ]
+      },
+      "reference_sha256": {
+        "portfolio": {
+          "online_retail_n4865_t7-10_distinct_r0.json": "84634b8cc8ac77871f7571c5b64dbd066df377f29069f7a008d02ad8776e8125",
+          "online_retail_n4865_t7-10_distinct_r1.json": "5cf980b6b008ee68dc62f645c36e7f73056811b3702d5510cc30d2256d5c69ec",
+          "online_retail_n4865_t7-10_distinct_r2.json": "1b5e39966fea4ebea640472045bca129fd162a9c1c08d5ff2a89b2970c8a8141"
+        },
+        "prefix": {
+          "online_retail_n4865_t7-10_distinct_r0.json": "27446daa784aa611cb7a4dd9e4b21b92193bb95a0588d09d55bdded1706c12f6",
+          "online_retail_n4865_t7-10_distinct_r1.json": "2c0c102d576e4c7ee2569073c71181a4f354ae45632f5cab04ce6c38f9351428",
+          "online_retail_n4865_t7-10_distinct_r2.json": "71b47851677732102951a3d7669e8b3386cfe9bb023649a34b9e1cd7afb4f7bf"
+        },
+        "palloc": {
+          "online_retail_n4865_t7-10_distinct_r0.json": "2087a26829331802fd18d215cfdf239a09b70a3e48a813db26611cc17fb266cf",
+          "online_retail_n4865_t7-10_distinct_r1.json": "958d56033921431a7d23760bf51d3778f5144021b108c91cd037016549f43758",
+          "online_retail_n4865_t7-10_distinct_r2.json": "145cc76e0d8a9f8c98b51f8d5f6ac89341b09ee1703cc4302a2d8f3525ec849f"
+        },
+        "full": {
+          "online_retail_n4865_t7-10_distinct_r0.json": "e8263166eb70339cdb47cb37dce7997bf9efa7a590f97a544865227495cfc0c3",
+          "online_retail_n4865_t7-10_distinct_r1.json": "563516ea43d387f099d768983fb2b07e26a8d29db403cdc57e0ec59fa4cd980a",
+          "online_retail_n4865_t7-10_distinct_r2.json": "402eb5e497aa163642e307df7a9360452aad121caf35921624e2c604cb5b5a55"
+        },
+        "partition": {
+          "online_retail_n4865_t7-10_distinct_r0.json": "66fa7d9e996aa26679f552295516223080de2523931ede4daab18b609669ef3f",
+          "online_retail_n4865_t7-10_distinct_r1.json": "1a045ea942e53b39129c9d91dd65369a4b067d098ebdee7853c747cde73b1378",
+          "online_retail_n4865_t7-10_distinct_r2.json": "2f954dc30e59346b0576d16b26efea0f9d40f9a434116eb0552d0a86a4356f1a"
+        }
+      }
+    }
+  },
+  "selection_plans": [
+    "portfolio",
+    "prefix",
+    "palloc",
+    "full",
+    "partition"
+  ],
+  "selection_repetitions": 3,
+  "repetitions": 3,
+  "schedule_seed": 63017,
+  "timeout_seconds": 1800,
+  "methods": [
+    "asj",
+    "partition-exact",
+    "full-exact",
+    "fast-selected"
+  ],
+  "target": 0.95,
+  "delta": 0.05,
+  "prefix_fraction": 0.5,
+  "random_batch": 512,
+  "pilot_multiplier": 8,
+  "pilot_cap": 65536,
+  "routing_fraction": 0.0625,
+  "initial_exact_chunk": 8192,
+  "max_exact_chunk": 1048576,
+  "source_sha256": {
+    "src/auditable_joins/audit.py": "f5e7fce46b5bdc0f2e8e31afa39ce58afbbd17291daacbafbef6343ea042ee48",
+    "src/auditable_joins/residual.py": "28d6bfe183e5b63c7f94a7ec990870c80e6fd94d72f65193f61a864d95d8d15f",
+    "src/auditable_joins/hybrid_inference.py": "4db626ad6b2dbf778d8e4595956456cfe2d0b4d75962bfe72042a0d6239d9992",
+    "src/auditable_joins/__init__.py": "3c485d3061c5a3085ef59e81867bd59c81af30542a944485f4f94635c995ea0c",
+    "src/auditable_joins/core.py": "f872bdf4a903468174aefe6c56cca3c5f1940c68f07da08aeff0bd9c1cbad7fe",
+    "src/auditable_joins/progressive.py": "c315b38badd22483362aeeaa6f5e9804a4f70d631f7b503098b8b02a3b880df4",
+    "src/auditable_joins/inference.py": "6349e77fba4edd67c37aa223094d11affa1245b4a0438dfa66ec27e693f17420",
+    "src/auditable_joins/minhash.py": "5bc7b39e4332389747d6fd4ca865bc97a59d87f64561bc59da533e182544a761",
+    "src/auditable_joins/data.py": "bc027a7e559b48b58626fef608765aafb62f1b0ba518c887afb484753fb47d80"
+  },
+  "driver_sha256": "92b875dee7ca7046818d07c64f52473b6adc83b6d38021b38588dc6f0e2819a3",
+  "operator_driver_sha256": "2fb53428e3dc1b1438e549e1412c722d8113b8f5825ef08109925fdab99b3ec0",
+  "native_helper_sha256": "22b4533c9ae63bcf9c7b3649ca7a4767d3121b8418a0807f4d73832cdbae01a9",
+  "native_binary_sha256": "7b6333020c04f4fdf7640f55b8c95843294fa47cad3669bb07157da3e97e1b7c",
+  "native_support_sha256": {
+    "run_baselines.py": "14b9bbd838c9a9fb208079f1208601b835c4391af797f4276ef400450afa1d65",
+    "FAST-retained-output.patch": "255628d82ff205cb0b2b22fbd588fb2dab7e2d3d86a59ea0f49af456ea6536d5"
+  },
+  "python": "3.12.1 (v3.12.1:2305ca5144, Dec  7 2023, 17:23:38) [Clang 13.0.0 (clang-1300.0.29.30)]",
+  "numpy": "1.26.3"
+}

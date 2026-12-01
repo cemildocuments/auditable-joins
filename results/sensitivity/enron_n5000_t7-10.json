@@ -1,0 +1,4336 @@
+{
+  "metadata": {
+    "dataset": "enron",
+    "n": 5000,
+    "requested": 5000,
+    "input": "inputs/enron_n5000.sets",
+    "input_sha256": "9c059ee591134cc05f222a5c74f5057ca9853e362be4b173f3bef7c92c63f482",
+    "source_sha256": "297a597aeab4e7bf489f5948b6b6adfd1e03e885cb31c5f11dd6e6c0f216ab25",
+    "distinct": false,
+    "sample_seed": 20261201,
+    "p": 7,
+    "q": 10,
+    "tau": 0.7,
+    "suite": "main",
+    "workload": "enron_n5000_t7-10",
+    "truth": 1025,
+    "truth_fnv1a64": 16266881093861868303,
+    "truth_sha256": "fefa9334c902cab7bd9e60e56eff9be5fe1142125f973f5d8b1ba3bb49ff810a",
+    "initial": 983,
+    "initial_recall": 0.9590243902439024,
+    "full_slots": 38521,
+    "initial_slots": 27763,
+    "residual_slots": 10758,
+    "unfiltered_residual_slots": 152416,
+    "unfiltered_full_slots": 193733,
+    "full_verified": 17512,
+    "initial_verified": 13697,
+    "token_count": 471283,
+    "mean_length": 94.2566
+  },
+  "runs": [
+    {
+      "certified": true,
+      "lower": 0.9158279963403476,
+      "upper": 185,
+      "repaired": 93,
+      "revealed": 25220,
+      "samples": 7712,
+      "exact_slots": 17508,
+      "verified": 10284,
+      "policy": "hybrid",
+      "route": "hybrid",
+      "necessary_zero_draws": 836,
+      "frame_size": 28641,
+      "pilot_budget": 6688,
+      "history": [
+        {
+          "revealed": 512,
+          "random": 512,
+          "exact": 0,
+          "found": 2,
+          "upper": 800,
+          "lower": 0.5327868852459017
+        },
+        {
+          "revealed": 1024,
+          "random": 1024,
+          "exact": 0,
+          "found": 7,
+          "upper": 670,
+          "lower": 0.5798479087452472
+        },
+        {
+          "revealed": 1536,
+          "random": 1536,
+          "exact": 0,
+          "found": 7,
+          "upper": 455,
+          "lower": 0.6713132795304475
+        },
+        {
+          "revealed": 2048,
+          "random": 2048,
+          "exact": 0,
+          "found": 8,
+          "upper": 367,
+          "lower": 0.7184313725490196
+        },
+        {
+          "revealed": 2560,
+          "random": 2560,
+          "exact": 0,
+          "found": 12,
+          "upper": 365,
+          "lower": 0.7227022780832679
+        },
+        {
+          "revealed": 3072,
+          "random": 3072,
+          "exact": 0,
+          "found": 15,
+          "upper": 347,
+          "lower": 0.7354581673306773
+        },
+        {
+          "revealed": 3584,
+          "random": 3584,
+          "exact": 0,
+          "found": 18,
+          "upper": 332,
+          "lower": 0.7467741935483871
+        },
+        {
+          "revealed": 4096,
+          "random": 4096,
+          "exact": 0,
+          "found": 20,
+          "upper": 310,
+          "lower": 0.7619047619047619
+        },
+        {
+          "revealed": 4608,
+          "random": 4608,
+          "exact": 0,
+          "found": 24,
+          "upper": 310,
+          "lower": 0.7651888341543513
+        },
+        {
+          "revealed": 5120,
+          "random": 5120,
+          "exact": 0,
+          "found": 27,
+          "upper": 301,
+          "lower": 0.7733664185277088
+        },
+        {
+          "revealed": 5632,
+          "random": 5632,
+          "exact": 0,
+          "found": 31,
+          "upper": 300,
+          "lower": 0.777317880794702
+        },
+        {
+          "revealed": 6144,
+          "random": 6144,
+          "exact": 0,
+          "found": 32,
+          "upper": 280,
+          "lower": 0.7912457912457912
+        },
+        {
+          "revealed": 6656,
+          "random": 6656,
+          "exact": 0,
+          "found": 35,
+          "upper": 275,
+          "lower": 0.7971259509721048
+        },
+        {
+          "revealed": 6688,
+          "random": 6688,
+          "exact": 0,
+          "found": 35,
+          "upper": 274,
+          "lower": 0.7978003384094755
+        },
+        {
+          "revealed": 13014,
+          "random": 6688,
+          "exact": 6326,
+          "found": 45,
+          "upper": 274,
+          "lower": 0.8062605752961083
+        },
+        {
+          "revealed": 13526,
+          "random": 7200,
+          "exact": 6326,
+          "found": 46,
+          "upper": 248,
+          "lower": 0.8252595155709342
+        },
+        {
+          "revealed": 24708,
+          "random": 7200,
+          "exact": 17508,
+          "found": 91,
+          "upper": 248,
+          "lower": 0.8641868512110726
+        },
+        {
+          "revealed": 25220,
+          "random": 7712,
+          "exact": 17508,
+          "found": 93,
+          "upper": 185,
+          "lower": 0.9158279963403476
+        }
+      ],
+      "random_positives": 38,
+      "segments": 3,
+      "true_recall": 0.9765853658536585,
+      "seconds": 0.010928875009994954,
+      "method": "fraction=0.25;target=0.9",
+      "seed": 5000,
+      "initial": 908,
+      "target": 0.9,
+      "initial_slots": 9880,
+      "initial_verified": 5819,
+      "false_certificate": false,
+      "output_count": 1001,
+      "output_sha256": "65d45209edae8a1c95c13fa3fe7ed4133b2b3a7a0b0f00ce63e2b3ebfe8df3df",
+      "configuration": {
+        "policy": "hybrid",
+        "target": 0.9
+      },
+      "fraction": 0.25
+    },
+    {
+      "certified": true,
+      "lower": 0.9196675900277008,
+      "upper": 175,
+      "repaired": 88,
+      "revealed": 24755,
+      "samples": 7200,
+      "exact_slots": 17555,
+      "verified": 10091,
+      "policy": "hybrid",
+      "route": "hybrid",
+      "necessary_zero_draws": 836,
+      "frame_size": 28641,
+      "pilot_budget": 6688,
+      "history": [
+        {
+          "revealed": 512,
+          "random": 512,
+          "exact": 0,
+          "found": 2,
+          "upper": 800,
+          "lower": 0.5327868852459017
+        },
+        {
+          "revealed": 1024,
+          "random": 1024,
+          "exact": 0,
+          "found": 7,
+          "upper": 670,
+          "lower": 0.5798479087452472
+        },
+        {
+          "revealed": 1536,
+          "random": 1536,
+          "exact": 0,
+          "found": 8,
+          "upper": 485,
+          "lower": 0.6575735821966978
+        },
+        {
+          "revealed": 2048,
+          "random": 2048,
+          "exact": 0,
+          "found": 8,
+          "upper": 367,
+          "lower": 0.7184313725490196
+        },
+        {
+          "revealed": 2560,
+          "random": 2560,
+          "exact": 0,
+          "found": 8,
+          "upper": 296,
+          "lower": 0.760797342192691
+        },
+        {
+          "revealed": 3072,
+          "random": 3072,
+          "exact": 0,
+          "found": 10,
+          "upper": 277,
+          "lower": 0.7746835443037975
+        },
+        {
+          "revealed": 3584,
+          "random": 3584,
+          "exact": 0,
+          "found": 11,
+          "upper": 250,
+          "lower": 0.7936096718480138
+        },
+        {
+          "revealed": 4096,
+          "random": 4096,
+          "exact": 0,
+          "found": 12,
+          "upper": 229,
+          "lower": 0.8091468777484608
+        },
+        {
+          "revealed": 4608,
+          "random": 4608,
+          "exact": 0,
+          "found": 12,
+          "upper": 203,
+          "lower": 0.828082808280828
+        },
+        {
+          "revealed": 5120,
+          "random": 5120,
+          "exact": 0,
+          "found": 12,
+          "upper": 183,
+          "lower": 0.843263061411549
+        },
+        {
+          "revealed": 5632,
+          "random": 5632,
+          "exact": 0,
+          "found": 16,
+          "upper": 183,
+          "lower": 0.846929422548121
+        },
+        {
+          "revealed": 6144,
+          "random": 6144,
+          "exact": 0,
+          "found": 16,
+          "upper": 179,
+          "lower": 0.8500459981600736
+        },
+        {
+          "revealed": 6656,
+          "random": 6656,
+          "exact": 0,
+          "found": 19,
+          "upper": 179,
+          "lower": 0.8528058877644894
+        },
+        {
+          "revealed": 6688,
+          "random": 6688,
+          "exact": 0,
+          "found": 19,
+          "upper": 179,
+          "lower": 0.8528058877644894
+        },
+        {
+          "revealed": 12924,
+          "random": 6688,
+          "exact": 6236,
+          "found": 29,
+          "upper": 179,
+          "lower": 0.8620055197792088
+        },
+        {
+          "revealed": 13436,
+          "random": 7200,
+          "exact": 6236,
+          "found": 31,
+          "upper": 175,
+          "lower": 0.8670360110803325
+        },
+        {
+          "revealed": 24755,
+          "random": 7200,
+          "exact": 17555,
+          "found": 88,
+          "upper": 175,
+          "lower": 0.9196675900277008
+        }
+      ],
+      "random_positives": 21,
+      "segments": 2,
+      "true_recall": 0.9717073170731707,
+      "seconds": 0.00931120800669305,
+      "method": "fraction=0.25;target=0.9",
+      "seed": 5001,
+      "initial": 908,
+      "target": 0.9,
+      "initial_slots": 9880,
+      "initial_verified": 5819,
+      "false_certificate": false,
+      "output_count": 996,
+      "output_sha256": "630d6b10ebed15cbec82ddfeb9aaa97dfdb50b5ee11db0d7b4e6bdc2bc442aca",
+      "configuration": {
+        "policy": "hybrid",
+        "target": 0.9
+      },
+      "fraction": 0.25
+    },
+    {
+      "certified": true,
+      "lower": 0.9109090909090909,
+      "upper": 192,
+      "repaired": 94,
+      "revealed": 25253,
+      "samples": 7712,
+      "exact_slots": 17541,
+      "verified": 10309,
+      "policy": "hybrid",
+      "route": "hybrid",
+      "necessary_zero_draws": 836,
+      "frame_size": 28641,
+      "pilot_budget": 6688,
+      "history": [
+        {
+          "revealed": 512,
+          "random": 512,
+          "exact": 0,
+          "found": 1,
+          "upper": 683,
+          "lower": 0.5713387806411062
+        },
+        {
+          "revealed": 1024,
+          "random": 1024,
+          "exact": 0,
+          "found": 7,
+          "upper": 670,
+          "lower": 0.5798479087452472
+        },
+        {
+          "revealed": 1536,
+          "random": 1536,
+          "exact": 0,
+          "found": 8,
+          "upper": 485,
+          "lower": 0.6575735821966978
+        },
+        {
+          "revealed": 2048,
+          "random": 2048,
+          "exact": 0,
+          "found": 11,
+          "upper": 433,
+          "lower": 0.6853094705443699
+        },
+        {
+          "revealed": 2560,
+          "random": 2560,
+          "exact": 0,
+          "found": 13,
+          "upper": 382,
+          "lower": 0.713953488372093
+        },
+        {
+          "revealed": 3072,
+          "random": 3072,
+          "exact": 0,
+          "found": 14,
+          "upper": 333,
+          "lower": 0.7429492344883158
+        },
+        {
+          "revealed": 3584,
+          "random": 3584,
+          "exact": 0,
+          "found": 17,
+          "upper": 320,
+          "lower": 0.753257328990228
+        },
+        {
+          "revealed": 4096,
+          "random": 4096,
+          "exact": 0,
+          "found": 22,
+          "upper": 320,
+          "lower": 0.757328990228013
+        },
+        {
+          "revealed": 4608,
+          "random": 4608,
+          "exact": 0,
+          "found": 22,
+          "upper": 292,
+          "lower": 0.775
+        },
+        {
+          "revealed": 5120,
+          "random": 5120,
+          "exact": 0,
+          "found": 22,
+          "upper": 263,
+          "lower": 0.7941929974380871
+        },
+        {
+          "revealed": 5632,
+          "random": 5632,
+          "exact": 0,
+          "found": 25,
+          "upper": 259,
+          "lower": 0.7994858611825193
+        },
+        {
+          "revealed": 6144,
+          "random": 6144,
+          "exact": 0,
+          "found": 26,
+          "upper": 243,
+          "lower": 0.8114682884448305
+        },
+        {
+          "revealed": 6656,
+          "random": 6656,
+          "exact": 0,
+          "found": 27,
+          "upper": 230,
+          "lower": 0.8216168717047452
+        },
+        {
+          "revealed": 6688,
+          "random": 6688,
+          "exact": 0,
+          "found": 27,
+          "upper": 228,
+          "lower": 0.8230633802816901
+        },
+        {
+          "revealed": 12921,
+          "random": 6688,
+          "exact": 6233,
+          "found": 39,
+          "upper": 228,
+          "lower": 0.8336267605633803
+        },
+        {
+          "revealed": 13433,
+          "random": 7200,
+          "exact": 6233,
+          "found": 40,
+          "upper": 210,
+          "lower": 0.8479427549194991
+        },
+        {
+          "revealed": 24741,
+          "random": 7200,
+          "exact": 17541,
+          "found": 89,
+          "upper": 210,
+          "lower": 0.8917710196779964
+        },
+        {
+          "revealed": 25253,
+          "random": 7712,
+          "exact": 17541,
+          "found": 94,
+          "upper": 192,
+          "lower": 0.9109090909090909
+        }
+      ],
+      "random_positives": 33,
+      "segments": 3,
+      "true_recall": 0.9775609756097561,
+      "seconds": 0.00970450000022538,
+      "method": "fraction=0.25;target=0.9",
+      "seed": 5002,
+      "initial": 908,
+      "target": 0.9,
+      "initial_slots": 9880,
+      "initial_verified": 5819,
+      "false_certificate": false,
+      "output_count": 1002,
+      "output_sha256": "3223131173505f6837de0adfb91b8eb6dba5d1ab297d933e01fe1b5ccfa8659f",
+      "configuration": {
+        "policy": "hybrid",
+        "target": 0.9
+      },
+      "fraction": 0.25
+    },
+    {
+      "certified": true,
+      "lower": 0.9045904590459046,
+      "upper": 203,
+      "repaired": 97,
+      "revealed": 25247,
+      "samples": 7712,
+      "exact_slots": 17535,
+      "verified": 10252,
+      "policy": "hybrid",
+      "route": "hybrid",
+      "necessary_zero_draws": 836,
+      "frame_size": 28641,
+      "pilot_budget": 6688,
+      "history": [
+        {
+          "revealed": 512,
+          "random": 512,
+          "exact": 0,
+          "found": 0,
+          "upper": 203,
+          "lower": 0.8172817281728173
+        },
+        {
+          "revealed": 1024,
+          "random": 1024,
+          "exact": 0,
+          "found": 1,
+          "upper": 203,
+          "lower": 0.8181818181818182
+        },
+        {
+          "revealed": 1536,
+          "random": 1536,
+          "exact": 0,
+          "found": 3,
+          "upper": 203,
+          "lower": 0.81998199819982
+        },
+        {
+          "revealed": 2048,
+          "random": 2048,
+          "exact": 0,
+          "found": 4,
+          "upper": 203,
+          "lower": 0.8208820882088209
+        },
+        {
+          "revealed": 2560,
+          "random": 2560,
+          "exact": 0,
+          "found": 6,
+          "upper": 203,
+          "lower": 0.8226822682268227
+        },
+        {
+          "revealed": 3072,
+          "random": 3072,
+          "exact": 0,
+          "found": 9,
+          "upper": 203,
+          "lower": 0.8253825382538253
+        },
+        {
+          "revealed": 3584,
+          "random": 3584,
+          "exact": 0,
+          "found": 15,
+          "upper": 203,
+          "lower": 0.8307830783078308
+        },
+        {
+          "revealed": 4096,
+          "random": 4096,
+          "exact": 0,
+          "found": 17,
+          "upper": 203,
+          "lower": 0.8325832583258326
+        },
+        {
+          "revealed": 4608,
+          "random": 4608,
+          "exact": 0,
+          "found": 19,
+          "upper": 203,
+          "lower": 0.8343834383438344
+        },
+        {
+          "revealed": 5120,
+          "random": 5120,
+          "exact": 0,
+          "found": 21,
+          "upper": 203,
+          "lower": 0.8361836183618362
+        },
+        {
+          "revealed": 5632,
+          "random": 5632,
+          "exact": 0,
+          "found": 24,
+          "upper": 203,
+          "lower": 0.8388838883888389
+        },
+        {
+          "revealed": 6144,
+          "random": 6144,
+          "exact": 0,
+          "found": 27,
+          "upper": 203,
+          "lower": 0.8415841584158416
+        },
+        {
+          "revealed": 6656,
+          "random": 6656,
+          "exact": 0,
+          "found": 31,
+          "upper": 203,
+          "lower": 0.8451845184518452
+        },
+        {
+          "revealed": 6688,
+          "random": 6688,
+          "exact": 0,
+          "found": 31,
+          "upper": 203,
+          "lower": 0.8451845184518452
+        },
+        {
+          "revealed": 12940,
+          "random": 6688,
+          "exact": 6252,
+          "found": 41,
+          "upper": 203,
+          "lower": 0.8541854185418541
+        },
+        {
+          "revealed": 13452,
+          "random": 7200,
+          "exact": 6252,
+          "found": 45,
+          "upper": 203,
+          "lower": 0.8577857785778578
+        },
+        {
+          "revealed": 24735,
+          "random": 7200,
+          "exact": 17535,
+          "found": 91,
+          "upper": 203,
+          "lower": 0.8991899189918992
+        },
+        {
+          "revealed": 25247,
+          "random": 7712,
+          "exact": 17535,
+          "found": 97,
+          "upper": 203,
+          "lower": 0.9045904590459046
+        }
+      ],
+      "random_positives": 41,
+      "segments": 3,
+      "true_recall": 0.9804878048780488,
+      "seconds": 0.009895458992104977,
+      "method": "fraction=0.25;target=0.9",
+      "seed": 5003,
+      "initial": 908,
+      "target": 0.9,
+      "initial_slots": 9880,
+      "initial_verified": 5819,
+      "false_certificate": false,
+      "output_count": 1005,
+      "output_sha256": "7ce3bb6a534e2ffed19011990bebcd79399e7ab6c34be7b09a3c7901fa205ace",
+      "configuration": {
+        "policy": "hybrid",
+        "target": 0.9
+      },
+      "fraction": 0.25
+    },
+    {
+      "certified": true,
+      "lower": 0.9235023041474655,
+      "upper": 177,
+      "repaired": 94,
+      "revealed": 25258,
+      "samples": 7712,
+      "exact_slots": 17546,
+      "verified": 10269,
+      "policy": "hybrid",
+      "route": "hybrid",
+      "necessary_zero_draws": 836,
+      "frame_size": 28641,
+      "pilot_budget": 6688,
+      "history": [
+        {
+          "revealed": 512,
+          "random": 512,
+          "exact": 0,
+          "found": 1,
+          "upper": 683,
+          "lower": 0.5713387806411062
+        },
+        {
+          "revealed": 1024,
+          "random": 1024,
+          "exact": 0,
+          "found": 5,
+          "upper": 577,
+          "lower": 0.6148148148148148
+        },
+        {
+          "revealed": 1536,
+          "random": 1536,
+          "exact": 0,
+          "found": 8,
+          "upper": 485,
+          "lower": 0.6575735821966978
+        },
+        {
+          "revealed": 2048,
+          "random": 2048,
+          "exact": 0,
+          "found": 11,
+          "upper": 433,
+          "lower": 0.6853094705443699
+        },
+        {
+          "revealed": 2560,
+          "random": 2560,
+          "exact": 0,
+          "found": 13,
+          "upper": 382,
+          "lower": 0.713953488372093
+        },
+        {
+          "revealed": 3072,
+          "random": 3072,
+          "exact": 0,
+          "found": 16,
+          "upper": 360,
+          "lower": 0.7287066246056783
+        },
+        {
+          "revealed": 3584,
+          "random": 3584,
+          "exact": 0,
+          "found": 17,
+          "upper": 320,
+          "lower": 0.753257328990228
+        },
+        {
+          "revealed": 4096,
+          "random": 4096,
+          "exact": 0,
+          "found": 18,
+          "upper": 290,
+          "lower": 0.7729549248747913
+        },
+        {
+          "revealed": 4608,
+          "random": 4608,
+          "exact": 0,
+          "found": 19,
+          "upper": 266,
+          "lower": 0.7896081771720613
+        },
+        {
+          "revealed": 5120,
+          "random": 5120,
+          "exact": 0,
+          "found": 20,
+          "upper": 247,
+          "lower": 0.8034632034632034
+        },
+        {
+          "revealed": 5632,
+          "random": 5632,
+          "exact": 0,
+          "found": 21,
+          "upper": 231,
+          "lower": 0.8156277436347673
+        },
+        {
+          "revealed": 6144,
+          "random": 6144,
+          "exact": 0,
+          "found": 23,
+          "upper": 224,
+          "lower": 0.8224381625441696
+        },
+        {
+          "revealed": 6656,
+          "random": 6656,
+          "exact": 0,
+          "found": 29,
+          "upper": 224,
+          "lower": 0.8277385159010601
+        },
+        {
+          "revealed": 6688,
+          "random": 6688,
+          "exact": 0,
+          "found": 29,
+          "upper": 224,
+          "lower": 0.8277385159010601
+        },
+        {
+          "revealed": 12919,
+          "random": 6688,
+          "exact": 6231,
+          "found": 38,
+          "upper": 224,
+          "lower": 0.8356890459363958
+        },
+        {
+          "revealed": 13431,
+          "random": 7200,
+          "exact": 6231,
+          "found": 40,
+          "upper": 224,
+          "lower": 0.8374558303886925
+        },
+        {
+          "revealed": 24746,
+          "random": 7200,
+          "exact": 17546,
+          "found": 92,
+          "upper": 224,
+          "lower": 0.8833922261484098
+        },
+        {
+          "revealed": 25258,
+          "random": 7712,
+          "exact": 17546,
+          "found": 94,
+          "upper": 177,
+          "lower": 0.9235023041474655
+        }
+      ],
+      "random_positives": 33,
+      "segments": 3,
+      "true_recall": 0.9775609756097561,
+      "seconds": 0.009626125014619902,
+      "method": "fraction=0.25;target=0.9",
+      "seed": 5004,
+      "initial": 908,
+      "target": 0.9,
+      "initial_slots": 9880,
+      "initial_verified": 5819,
+      "false_certificate": false,
+      "output_count": 1002,
+      "output_sha256": "b9065c49f3ece93387dc9304813bd936f2f92f41e81bdd7de14bc61202e1c032",
+      "configuration": {
+        "policy": "hybrid",
+        "target": 0.9
+      },
+      "fraction": 0.25
+    },
+    {
+      "certified": true,
+      "lower": 0.9582938388625593,
+      "upper": 147,
+      "repaired": 103,
+      "revealed": 27405,
+      "samples": 10752,
+      "exact_slots": 16653,
+      "verified": 11309,
+      "policy": "hybrid",
+      "route": "hybrid",
+      "necessary_zero_draws": 1732,
+      "frame_size": 28641,
+      "pilot_budget": 13856,
+      "history": [
+        {
+          "revealed": 512,
+          "random": 512,
+          "exact": 0,
+          "found": 2,
+          "upper": 800,
+          "lower": 0.5327868852459017
+        },
+        {
+          "revealed": 1024,
+          "random": 1024,
+          "exact": 0,
+          "found": 7,
+          "upper": 670,
+          "lower": 0.5798479087452472
+        },
+        {
+          "revealed": 1536,
+          "random": 1536,
+          "exact": 0,
+          "found": 7,
+          "upper": 455,
+          "lower": 0.6713132795304475
+        },
+        {
+          "revealed": 2048,
+          "random": 2048,
+          "exact": 0,
+          "found": 8,
+          "upper": 367,
+          "lower": 0.7184313725490196
+        },
+        {
+          "revealed": 2560,
+          "random": 2560,
+          "exact": 0,
+          "found": 12,
+          "upper": 365,
+          "lower": 0.7227022780832679
+        },
+        {
+          "revealed": 3072,
+          "random": 3072,
+          "exact": 0,
+          "found": 15,
+          "upper": 347,
+          "lower": 0.7354581673306773
+        },
+        {
+          "revealed": 3584,
+          "random": 3584,
+          "exact": 0,
+          "found": 18,
+          "upper": 332,
+          "lower": 0.7467741935483871
+        },
+        {
+          "revealed": 4096,
+          "random": 4096,
+          "exact": 0,
+          "found": 20,
+          "upper": 310,
+          "lower": 0.7619047619047619
+        },
+        {
+          "revealed": 4608,
+          "random": 4608,
+          "exact": 0,
+          "found": 24,
+          "upper": 310,
+          "lower": 0.7651888341543513
+        },
+        {
+          "revealed": 5120,
+          "random": 5120,
+          "exact": 0,
+          "found": 27,
+          "upper": 301,
+          "lower": 0.7733664185277088
+        },
+        {
+          "revealed": 5632,
+          "random": 5632,
+          "exact": 0,
+          "found": 31,
+          "upper": 300,
+          "lower": 0.777317880794702
+        },
+        {
+          "revealed": 6144,
+          "random": 6144,
+          "exact": 0,
+          "found": 32,
+          "upper": 280,
+          "lower": 0.7912457912457912
+        },
+        {
+          "revealed": 6656,
+          "random": 6656,
+          "exact": 0,
+          "found": 35,
+          "upper": 275,
+          "lower": 0.7971259509721048
+        },
+        {
+          "revealed": 7168,
+          "random": 7168,
+          "exact": 0,
+          "found": 36,
+          "upper": 260,
+          "lower": 0.8082191780821918
+        },
+        {
+          "revealed": 7680,
+          "random": 7680,
+          "exact": 0,
+          "found": 40,
+          "upper": 260,
+          "lower": 0.8116438356164384
+        },
+        {
+          "revealed": 8192,
+          "random": 8192,
+          "exact": 0,
+          "found": 44,
+          "upper": 260,
+          "lower": 0.815068493150685
+        },
+        {
+          "revealed": 8704,
+          "random": 8704,
+          "exact": 0,
+          "found": 45,
+          "upper": 249,
+          "lower": 0.8236819360414867
+        },
+        {
+          "revealed": 9216,
+          "random": 9216,
+          "exact": 0,
+          "found": 50,
+          "upper": 249,
+          "lower": 0.8280034572169404
+        },
+        {
+          "revealed": 14806,
+          "random": 9216,
+          "exact": 5590,
+          "found": 58,
+          "upper": 249,
+          "lower": 0.8349178910976663
+        },
+        {
+          "revealed": 15318,
+          "random": 9728,
+          "exact": 5590,
+          "found": 62,
+          "upper": 249,
+          "lower": 0.8383751080380294
+        },
+        {
+          "revealed": 24011,
+          "random": 9728,
+          "exact": 14283,
+          "found": 96,
+          "upper": 249,
+          "lower": 0.867761452031115
+        },
+        {
+          "revealed": 24523,
+          "random": 10240,
+          "exact": 14283,
+          "found": 97,
+          "upper": 198,
+          "lower": 0.9086799276672695
+        },
+        {
+          "revealed": 26893,
+          "random": 10240,
+          "exact": 16653,
+          "found": 100,
+          "upper": 198,
+          "lower": 0.9113924050632911
+        },
+        {
+          "revealed": 27405,
+          "random": 10752,
+          "exact": 16653,
+          "found": 103,
+          "upper": 147,
+          "lower": 0.9582938388625593
+        }
+      ],
+      "random_positives": 58,
+      "segments": 4,
+      "true_recall": 0.9863414634146341,
+      "seconds": 0.010938541003270075,
+      "method": "fraction=0.25;target=0.95",
+      "seed": 5000,
+      "initial": 908,
+      "target": 0.95,
+      "initial_slots": 9880,
+      "initial_verified": 5819,
+      "false_certificate": false,
+      "output_count": 1011,
+      "output_sha256": "1a341c3ebf837f67f6e6401a2f6da2327ef83d7a23706cfe0fdb0d5985ad9933",
+      "configuration": {
+        "policy": "hybrid",
+        "target": 0.95
+      },
+      "fraction": 0.25
+    },
+    {
+      "certified": true,
+      "lower": 0.9537735849056603,
+      "upper": 152,
+      "repaired": 103,
+      "revealed": 26564,
+      "samples": 15360,
+      "exact_slots": 11204,
+      "verified": 10794,
+      "policy": "hybrid",
+      "route": "hybrid",
+      "necessary_zero_draws": 1732,
+      "frame_size": 28641,
+      "pilot_budget": 13856,
+      "history": [
+        {
+          "revealed": 512,
+          "random": 512,
+          "exact": 0,
+          "found": 2,
+          "upper": 800,
+          "lower": 0.5327868852459017
+        },
+        {
+          "revealed": 1024,
+          "random": 1024,
+          "exact": 0,
+          "found": 7,
+          "upper": 670,
+          "lower": 0.5798479087452472
+        },
+        {
+          "revealed": 1536,
+          "random": 1536,
+          "exact": 0,
+          "found": 8,
+          "upper": 485,
+          "lower": 0.6575735821966978
+        },
+        {
+          "revealed": 2048,
+          "random": 2048,
+          "exact": 0,
+          "found": 8,
+          "upper": 367,
+          "lower": 0.7184313725490196
+        },
+        {
+          "revealed": 2560,
+          "random": 2560,
+          "exact": 0,
+          "found": 8,
+          "upper": 296,
+          "lower": 0.760797342192691
+        },
+        {
+          "revealed": 3072,
+          "random": 3072,
+          "exact": 0,
+          "found": 10,
+          "upper": 277,
+          "lower": 0.7746835443037975
+        },
+        {
+          "revealed": 3584,
+          "random": 3584,
+          "exact": 0,
+          "found": 11,
+          "upper": 250,
+          "lower": 0.7936096718480138
+        },
+        {
+          "revealed": 4096,
+          "random": 4096,
+          "exact": 0,
+          "found": 12,
+          "upper": 229,
+          "lower": 0.8091468777484608
+        },
+        {
+          "revealed": 4608,
+          "random": 4608,
+          "exact": 0,
+          "found": 12,
+          "upper": 203,
+          "lower": 0.828082808280828
+        },
+        {
+          "revealed": 5120,
+          "random": 5120,
+          "exact": 0,
+          "found": 12,
+          "upper": 183,
+          "lower": 0.843263061411549
+        },
+        {
+          "revealed": 5632,
+          "random": 5632,
+          "exact": 0,
+          "found": 16,
+          "upper": 183,
+          "lower": 0.846929422548121
+        },
+        {
+          "revealed": 6144,
+          "random": 6144,
+          "exact": 0,
+          "found": 16,
+          "upper": 179,
+          "lower": 0.8500459981600736
+        },
+        {
+          "revealed": 6656,
+          "random": 6656,
+          "exact": 0,
+          "found": 19,
+          "upper": 179,
+          "lower": 0.8528058877644894
+        },
+        {
+          "revealed": 7168,
+          "random": 7168,
+          "exact": 0,
+          "found": 19,
+          "upper": 169,
+          "lower": 0.8607242339832869
+        },
+        {
+          "revealed": 7680,
+          "random": 7680,
+          "exact": 0,
+          "found": 20,
+          "upper": 162,
+          "lower": 0.8672897196261682
+        },
+        {
+          "revealed": 8192,
+          "random": 8192,
+          "exact": 0,
+          "found": 23,
+          "upper": 162,
+          "lower": 0.8700934579439252
+        },
+        {
+          "revealed": 8704,
+          "random": 8704,
+          "exact": 0,
+          "found": 27,
+          "upper": 162,
+          "lower": 0.8738317757009346
+        },
+        {
+          "revealed": 9216,
+          "random": 9216,
+          "exact": 0,
+          "found": 29,
+          "upper": 162,
+          "lower": 0.8757009345794392
+        },
+        {
+          "revealed": 9728,
+          "random": 9728,
+          "exact": 0,
+          "found": 30,
+          "upper": 162,
+          "lower": 0.8766355140186916
+        },
+        {
+          "revealed": 10240,
+          "random": 10240,
+          "exact": 0,
+          "found": 31,
+          "upper": 160,
+          "lower": 0.8792134831460674
+        },
+        {
+          "revealed": 10752,
+          "random": 10752,
+          "exact": 0,
+          "found": 34,
+          "upper": 160,
+          "lower": 0.8820224719101124
+        },
+        {
+          "revealed": 11264,
+          "random": 11264,
+          "exact": 0,
+          "found": 34,
+          "upper": 154,
+          "lower": 0.8870056497175142
+        },
+        {
+          "revealed": 11776,
+          "random": 11776,
+          "exact": 0,
+          "found": 36,
+          "upper": 152,
+          "lower": 0.8905660377358491
+        },
+        {
+          "revealed": 12288,
+          "random": 12288,
+          "exact": 0,
+          "found": 41,
+          "upper": 152,
+          "lower": 0.8952830188679245
+        },
+        {
+          "revealed": 12800,
+          "random": 12800,
+          "exact": 0,
+          "found": 45,
+          "upper": 152,
+          "lower": 0.8990566037735849
+        },
+        {
+          "revealed": 13312,
+          "random": 13312,
+          "exact": 0,
+          "found": 46,
+          "upper": 152,
+          "lower": 0.9
+        },
+        {
+          "revealed": 13824,
+          "random": 13824,
+          "exact": 0,
+          "found": 50,
+          "upper": 152,
+          "lower": 0.9037735849056604
+        },
+        {
+          "revealed": 18051,
+          "random": 13824,
+          "exact": 4227,
+          "found": 57,
+          "upper": 152,
+          "lower": 0.910377358490566
+        },
+        {
+          "revealed": 18563,
+          "random": 14336,
+          "exact": 4227,
+          "found": 58,
+          "upper": 152,
+          "lower": 0.9113207547169812
+        },
+        {
+          "revealed": 23548,
+          "random": 14336,
+          "exact": 9212,
+          "found": 81,
+          "upper": 152,
+          "lower": 0.9330188679245283
+        },
+        {
+          "revealed": 24060,
+          "random": 14848,
+          "exact": 9212,
+          "found": 86,
+          "upper": 152,
+          "lower": 0.9377358490566038
+        },
+        {
+          "revealed": 26052,
+          "random": 14848,
+          "exact": 11204,
+          "found": 98,
+          "upper": 152,
+          "lower": 0.9490566037735849
+        },
+        {
+          "revealed": 26564,
+          "random": 15360,
+          "exact": 11204,
+          "found": 103,
+          "upper": 152,
+          "lower": 0.9537735849056603
+        }
+      ],
+      "random_positives": 61,
+      "segments": 4,
+      "true_recall": 0.9863414634146341,
+      "seconds": 0.012617000000318512,
+      "method": "fraction=0.25;target=0.95",
+      "seed": 5001,
+      "initial": 908,
+      "target": 0.95,
+      "initial_slots": 9880,
+      "initial_verified": 5819,
+      "false_certificate": false,
+      "output_count": 1011,
+      "output_sha256": "21b44d3c6f59dd670005bed5801bd4a23c2be346afaa62383ca49b38dd71809e",
+      "configuration": {
+        "policy": "hybrid",
+        "target": 0.95
+      },
+      "fraction": 0.25
+    },
+    {
+      "certified": true,
+      "lower": 0.9502347417840376,
+      "upper": 157,
+      "repaired": 104,
+      "revealed": 27630,
+      "samples": 12800,
+      "exact_slots": 14830,
+      "verified": 11419,
+      "policy": "hybrid",
+      "route": "hybrid",
+      "necessary_zero_draws": 1732,
+      "frame_size": 28641,
+      "pilot_budget": 13856,
+      "history": [
+        {
+          "revealed": 512,
+          "random": 512,
+          "exact": 0,
+          "found": 1,
+          "upper": 683,
+          "lower": 0.5713387806411062
+        },
+        {
+          "revealed": 1024,
+          "random": 1024,
+          "exact": 0,
+          "found": 7,
+          "upper": 670,
+          "lower": 0.5798479087452472
+        },
+        {
+          "revealed": 1536,
+          "random": 1536,
+          "exact": 0,
+          "found": 8,
+          "upper": 485,
+          "lower": 0.6575735821966978
+        },
+        {
+          "revealed": 2048,
+          "random": 2048,
+          "exact": 0,
+          "found": 11,
+          "upper": 433,
+          "lower": 0.6853094705443699
+        },
+        {
+          "revealed": 2560,
+          "random": 2560,
+          "exact": 0,
+          "found": 13,
+          "upper": 382,
+          "lower": 0.713953488372093
+        },
+        {
+          "revealed": 3072,
+          "random": 3072,
+          "exact": 0,
+          "found": 14,
+          "upper": 333,
+          "lower": 0.7429492344883158
+        },
+        {
+          "revealed": 3584,
+          "random": 3584,
+          "exact": 0,
+          "found": 17,
+          "upper": 320,
+          "lower": 0.753257328990228
+        },
+        {
+          "revealed": 4096,
+          "random": 4096,
+          "exact": 0,
+          "found": 22,
+          "upper": 320,
+          "lower": 0.757328990228013
+        },
+        {
+          "revealed": 4608,
+          "random": 4608,
+          "exact": 0,
+          "found": 22,
+          "upper": 292,
+          "lower": 0.775
+        },
+        {
+          "revealed": 5120,
+          "random": 5120,
+          "exact": 0,
+          "found": 22,
+          "upper": 263,
+          "lower": 0.7941929974380871
+        },
+        {
+          "revealed": 5632,
+          "random": 5632,
+          "exact": 0,
+          "found": 25,
+          "upper": 259,
+          "lower": 0.7994858611825193
+        },
+        {
+          "revealed": 6144,
+          "random": 6144,
+          "exact": 0,
+          "found": 26,
+          "upper": 243,
+          "lower": 0.8114682884448305
+        },
+        {
+          "revealed": 6656,
+          "random": 6656,
+          "exact": 0,
+          "found": 27,
+          "upper": 230,
+          "lower": 0.8216168717047452
+        },
+        {
+          "revealed": 7168,
+          "random": 7168,
+          "exact": 0,
+          "found": 30,
+          "upper": 228,
+          "lower": 0.8257042253521126
+        },
+        {
+          "revealed": 7680,
+          "random": 7680,
+          "exact": 0,
+          "found": 30,
+          "upper": 212,
+          "lower": 0.8375
+        },
+        {
+          "revealed": 8192,
+          "random": 8192,
+          "exact": 0,
+          "found": 32,
+          "upper": 208,
+          "lower": 0.8422939068100358
+        },
+        {
+          "revealed": 8704,
+          "random": 8704,
+          "exact": 0,
+          "found": 36,
+          "upper": 208,
+          "lower": 0.8458781362007168
+        },
+        {
+          "revealed": 9216,
+          "random": 9216,
+          "exact": 0,
+          "found": 39,
+          "upper": 208,
+          "lower": 0.8485663082437276
+        },
+        {
+          "revealed": 9728,
+          "random": 9728,
+          "exact": 0,
+          "found": 40,
+          "upper": 203,
+          "lower": 0.8532853285328533
+        },
+        {
+          "revealed": 10240,
+          "random": 10240,
+          "exact": 0,
+          "found": 42,
+          "upper": 199,
+          "lower": 0.8581752484191508
+        },
+        {
+          "revealed": 10752,
+          "random": 10752,
+          "exact": 0,
+          "found": 47,
+          "upper": 199,
+          "lower": 0.8626919602529358
+        },
+        {
+          "revealed": 11264,
+          "random": 11264,
+          "exact": 0,
+          "found": 49,
+          "upper": 199,
+          "lower": 0.8644986449864499
+        },
+        {
+          "revealed": 16195,
+          "random": 11264,
+          "exact": 4931,
+          "found": 59,
+          "upper": 199,
+          "lower": 0.8735320686540199
+        },
+        {
+          "revealed": 16707,
+          "random": 11776,
+          "exact": 4931,
+          "found": 61,
+          "upper": 194,
+          "lower": 0.8793103448275862
+        },
+        {
+          "revealed": 23665,
+          "random": 11776,
+          "exact": 11889,
+          "found": 91,
+          "upper": 194,
+          "lower": 0.9065335753176044
+        },
+        {
+          "revealed": 24177,
+          "random": 12288,
+          "exact": 11889,
+          "found": 92,
+          "upper": 171,
+          "lower": 0.9267840593141798
+        },
+        {
+          "revealed": 26490,
+          "random": 12288,
+          "exact": 14202,
+          "found": 97,
+          "upper": 171,
+          "lower": 0.9314179796107507
+        },
+        {
+          "revealed": 27002,
+          "random": 12800,
+          "exact": 14202,
+          "found": 102,
+          "upper": 157,
+          "lower": 0.9483568075117371
+        },
+        {
+          "revealed": 27630,
+          "random": 12800,
+          "exact": 14830,
+          "found": 104,
+          "upper": 157,
+          "lower": 0.9502347417840376
+        }
+      ],
+      "random_positives": 57,
+      "segments": 4,
+      "true_recall": 0.9873170731707317,
+      "seconds": 0.011553000018466264,
+      "method": "fraction=0.25;target=0.95",
+      "seed": 5002,
+      "initial": 908,
+      "target": 0.95,
+      "initial_slots": 9880,
+      "initial_verified": 5819,
+      "false_certificate": false,
+      "output_count": 1012,
+      "output_sha256": "e490c145cd1d9c7122583642c5bcd23a64d3f329a3ebb18137466a6381faaff6",
+      "configuration": {
+        "policy": "hybrid",
+        "target": 0.95
+      },
+      "fraction": 0.25
+    },
+    {
+      "certified": true,
+      "lower": 0.9517177344475395,
+      "upper": 169,
+      "repaired": 117,
+      "revealed": 27875,
+      "samples": 11264,
+      "exact_slots": 16611,
+      "verified": 11494,
+      "policy": "hybrid",
+      "route": "hybrid",
+      "necessary_zero_draws": 1732,
+      "frame_size": 28641,
+      "pilot_budget": 13856,
+      "history": [
+        {
+          "revealed": 512,
+          "random": 512,
+          "exact": 0,
+          "found": 0,
+          "upper": 203,
+          "lower": 0.8172817281728173
+        },
+        {
+          "revealed": 1024,
+          "random": 1024,
+          "exact": 0,
+          "found": 1,
+          "upper": 203,
+          "lower": 0.8181818181818182
+        },
+        {
+          "revealed": 1536,
+          "random": 1536,
+          "exact": 0,
+          "found": 3,
+          "upper": 203,
+          "lower": 0.81998199819982
+        },
+        {
+          "revealed": 2048,
+          "random": 2048,
+          "exact": 0,
+          "found": 4,
+          "upper": 203,
+          "lower": 0.8208820882088209
+        },
+        {
+          "revealed": 2560,
+          "random": 2560,
+          "exact": 0,
+          "found": 6,
+          "upper": 203,
+          "lower": 0.8226822682268227
+        },
+        {
+          "revealed": 3072,
+          "random": 3072,
+          "exact": 0,
+          "found": 9,
+          "upper": 203,
+          "lower": 0.8253825382538253
+        },
+        {
+          "revealed": 3584,
+          "random": 3584,
+          "exact": 0,
+          "found": 15,
+          "upper": 203,
+          "lower": 0.8307830783078308
+        },
+        {
+          "revealed": 4096,
+          "random": 4096,
+          "exact": 0,
+          "found": 17,
+          "upper": 203,
+          "lower": 0.8325832583258326
+        },
+        {
+          "revealed": 4608,
+          "random": 4608,
+          "exact": 0,
+          "found": 19,
+          "upper": 203,
+          "lower": 0.8343834383438344
+        },
+        {
+          "revealed": 5120,
+          "random": 5120,
+          "exact": 0,
+          "found": 21,
+          "upper": 203,
+          "lower": 0.8361836183618362
+        },
+        {
+          "revealed": 5632,
+          "random": 5632,
+          "exact": 0,
+          "found": 24,
+          "upper": 203,
+          "lower": 0.8388838883888389
+        },
+        {
+          "revealed": 6144,
+          "random": 6144,
+          "exact": 0,
+          "found": 27,
+          "upper": 203,
+          "lower": 0.8415841584158416
+        },
+        {
+          "revealed": 6656,
+          "random": 6656,
+          "exact": 0,
+          "found": 31,
+          "upper": 203,
+          "lower": 0.8451845184518452
+        },
+        {
+          "revealed": 7168,
+          "random": 7168,
+          "exact": 0,
+          "found": 32,
+          "upper": 203,
+          "lower": 0.8460846084608461
+        },
+        {
+          "revealed": 7680,
+          "random": 7680,
+          "exact": 0,
+          "found": 36,
+          "upper": 203,
+          "lower": 0.8496849684968497
+        },
+        {
+          "revealed": 8192,
+          "random": 8192,
+          "exact": 0,
+          "found": 41,
+          "upper": 203,
+          "lower": 0.8541854185418541
+        },
+        {
+          "revealed": 8704,
+          "random": 8704,
+          "exact": 0,
+          "found": 41,
+          "upper": 203,
+          "lower": 0.8541854185418541
+        },
+        {
+          "revealed": 9216,
+          "random": 9216,
+          "exact": 0,
+          "found": 46,
+          "upper": 203,
+          "lower": 0.8586858685868587
+        },
+        {
+          "revealed": 9728,
+          "random": 9728,
+          "exact": 0,
+          "found": 49,
+          "upper": 203,
+          "lower": 0.8613861386138614
+        },
+        {
+          "revealed": 15088,
+          "random": 9728,
+          "exact": 5360,
+          "found": 57,
+          "upper": 203,
+          "lower": 0.8685868586858686
+        },
+        {
+          "revealed": 15600,
+          "random": 10240,
+          "exact": 5360,
+          "found": 61,
+          "upper": 203,
+          "lower": 0.8721872187218722
+        },
+        {
+          "revealed": 23905,
+          "random": 10240,
+          "exact": 13665,
+          "found": 93,
+          "upper": 203,
+          "lower": 0.900990099009901
+        },
+        {
+          "revealed": 24417,
+          "random": 10752,
+          "exact": 13665,
+          "found": 96,
+          "upper": 203,
+          "lower": 0.9036903690369037
+        },
+        {
+          "revealed": 26808,
+          "random": 10752,
+          "exact": 16056,
+          "found": 98,
+          "upper": 203,
+          "lower": 0.9054905490549054
+        },
+        {
+          "revealed": 27320,
+          "random": 11264,
+          "exact": 16056,
+          "found": 104,
+          "upper": 169,
+          "lower": 0.9396471680594243
+        },
+        {
+          "revealed": 27875,
+          "random": 11264,
+          "exact": 16611,
+          "found": 117,
+          "upper": 169,
+          "lower": 0.9517177344475395
+        }
+      ],
+      "random_positives": 62,
+      "segments": 4,
+      "true_recall": 1.0,
+      "seconds": 0.011765750008635223,
+      "method": "fraction=0.25;target=0.95",
+      "seed": 5003,
+      "initial": 908,
+      "target": 0.95,
+      "initial_slots": 9880,
+      "initial_verified": 5819,
+      "false_certificate": false,
+      "output_count": 1025,
+      "output_sha256": "fefa9334c902cab7bd9e60e56eff9be5fe1142125f973f5d8b1ba3bb49ff810a",
+      "configuration": {
+        "policy": "hybrid",
+        "target": 0.95
+      },
+      "fraction": 0.25
+    },
+    {
+      "certified": true,
+      "lower": 0.967741935483871,
+      "upper": 146,
+      "repaired": 112,
+      "revealed": 28131,
+      "samples": 13824,
+      "exact_slots": 14307,
+      "verified": 11544,
+      "policy": "hybrid",
+      "route": "hybrid",
+      "necessary_zero_draws": 1732,
+      "frame_size": 28641,
+      "pilot_budget": 13856,
+      "history": [
+        {
+          "revealed": 512,
+          "random": 512,
+          "exact": 0,
+          "found": 1,
+          "upper": 683,
+          "lower": 0.5713387806411062
+        },
+        {
+          "revealed": 1024,
+          "random": 1024,
+          "exact": 0,
+          "found": 5,
+          "upper": 577,
+          "lower": 0.6148148148148148
+        },
+        {
+          "revealed": 1536,
+          "random": 1536,
+          "exact": 0,
+          "found": 8,
+          "upper": 485,
+          "lower": 0.6575735821966978
+        },
+        {
+          "revealed": 2048,
+          "random": 2048,
+          "exact": 0,
+          "found": 11,
+          "upper": 433,
+          "lower": 0.6853094705443699
+        },
+        {
+          "revealed": 2560,
+          "random": 2560,
+          "exact": 0,
+          "found": 13,
+          "upper": 382,
+          "lower": 0.713953488372093
+        },
+        {
+          "revealed": 3072,
+          "random": 3072,
+          "exact": 0,
+          "found": 16,
+          "upper": 360,
+          "lower": 0.7287066246056783
+        },
+        {
+          "revealed": 3584,
+          "random": 3584,
+          "exact": 0,
+          "found": 17,
+          "upper": 320,
+          "lower": 0.753257328990228
+        },
+        {
+          "revealed": 4096,
+          "random": 4096,
+          "exact": 0,
+          "found": 18,
+          "upper": 290,
+          "lower": 0.7729549248747913
+        },
+        {
+          "revealed": 4608,
+          "random": 4608,
+          "exact": 0,
+          "found": 19,
+          "upper": 266,
+          "lower": 0.7896081771720613
+        },
+        {
+          "revealed": 5120,
+          "random": 5120,
+          "exact": 0,
+          "found": 20,
+          "upper": 247,
+          "lower": 0.8034632034632034
+        },
+        {
+          "revealed": 5632,
+          "random": 5632,
+          "exact": 0,
+          "found": 21,
+          "upper": 231,
+          "lower": 0.8156277436347673
+        },
+        {
+          "revealed": 6144,
+          "random": 6144,
+          "exact": 0,
+          "found": 23,
+          "upper": 224,
+          "lower": 0.8224381625441696
+        },
+        {
+          "revealed": 6656,
+          "random": 6656,
+          "exact": 0,
+          "found": 29,
+          "upper": 224,
+          "lower": 0.8277385159010601
+        },
+        {
+          "revealed": 7168,
+          "random": 7168,
+          "exact": 0,
+          "found": 31,
+          "upper": 224,
+          "lower": 0.8295053003533569
+        },
+        {
+          "revealed": 7680,
+          "random": 7680,
+          "exact": 0,
+          "found": 35,
+          "upper": 224,
+          "lower": 0.8330388692579506
+        },
+        {
+          "revealed": 8192,
+          "random": 8192,
+          "exact": 0,
+          "found": 38,
+          "upper": 224,
+          "lower": 0.8356890459363958
+        },
+        {
+          "revealed": 8704,
+          "random": 8704,
+          "exact": 0,
+          "found": 42,
+          "upper": 224,
+          "lower": 0.8392226148409894
+        },
+        {
+          "revealed": 9216,
+          "random": 9216,
+          "exact": 0,
+          "found": 42,
+          "upper": 223,
+          "lower": 0.8399646330680813
+        },
+        {
+          "revealed": 9728,
+          "random": 9728,
+          "exact": 0,
+          "found": 42,
+          "upper": 210,
+          "lower": 0.8497316636851521
+        },
+        {
+          "revealed": 10240,
+          "random": 10240,
+          "exact": 0,
+          "found": 42,
+          "upper": 199,
+          "lower": 0.8581752484191508
+        },
+        {
+          "revealed": 10752,
+          "random": 10752,
+          "exact": 0,
+          "found": 43,
+          "upper": 192,
+          "lower": 0.8645454545454545
+        },
+        {
+          "revealed": 11264,
+          "random": 11264,
+          "exact": 0,
+          "found": 46,
+          "upper": 192,
+          "lower": 0.8672727272727273
+        },
+        {
+          "revealed": 11776,
+          "random": 11776,
+          "exact": 0,
+          "found": 49,
+          "upper": 192,
+          "lower": 0.87
+        },
+        {
+          "revealed": 16528,
+          "random": 11776,
+          "exact": 4752,
+          "found": 54,
+          "upper": 192,
+          "lower": 0.8745454545454545
+        },
+        {
+          "revealed": 17040,
+          "random": 12288,
+          "exact": 4752,
+          "found": 57,
+          "upper": 189,
+          "lower": 0.8796718322698268
+        },
+        {
+          "revealed": 23643,
+          "random": 12288,
+          "exact": 11355,
+          "found": 86,
+          "upper": 189,
+          "lower": 0.9061075660893345
+        },
+        {
+          "revealed": 24155,
+          "random": 12800,
+          "exact": 11355,
+          "found": 91,
+          "upper": 187,
+          "lower": 0.9123287671232877
+        },
+        {
+          "revealed": 26426,
+          "random": 12800,
+          "exact": 13626,
+          "found": 101,
+          "upper": 187,
+          "lower": 0.9214611872146119
+        },
+        {
+          "revealed": 26938,
+          "random": 13312,
+          "exact": 13626,
+          "found": 104,
+          "upper": 159,
+          "lower": 0.9484536082474226
+        },
+        {
+          "revealed": 27619,
+          "random": 13312,
+          "exact": 14307,
+          "found": 104,
+          "upper": 159,
+          "lower": 0.9484536082474226
+        },
+        {
+          "revealed": 28131,
+          "random": 13824,
+          "exact": 14307,
+          "found": 112,
+          "upper": 146,
+          "lower": 0.967741935483871
+        }
+      ],
+      "random_positives": 68,
+      "segments": 5,
+      "true_recall": 0.9951219512195122,
+      "seconds": 0.01256999999168329,
+      "method": "fraction=0.25;target=0.95",
+      "seed": 5004,
+      "initial": 908,
+      "target": 0.95,
+      "initial_slots": 9880,
+      "initial_verified": 5819,
+      "false_certificate": false,
+      "output_count": 1020,
+      "output_sha256": "b0df2b9be44bc85ee82a865947391df1015a434a4ca3fa1ab397c55b1f314a7f",
+      "configuration": {
+        "policy": "hybrid",
+        "target": 0.95
+      },
+      "fraction": 0.25
+    },
+    {
+      "certified": true,
+      "lower": 1.0,
+      "upper": 117,
+      "repaired": 117,
+      "revealed": 28641,
+      "samples": 0,
+      "exact_slots": 28641,
+      "verified": 11693,
+      "policy": "hybrid",
+      "route": "exact",
+      "necessary_zero_draws": 7414,
+      "frame_size": 28641,
+      "pilot_budget": 28641,
+      "history": [
+        {
+          "revealed": 28641,
+          "random": 0,
+          "exact": 28641,
+          "found": 117,
+          "upper": 117,
+          "lower": 1.0
+        }
+      ],
+      "random_positives": 0,
+      "segments": 0,
+      "true_recall": 1.0,
+      "seconds": 0.006167915998958051,
+      "method": "fraction=0.25;target=0.99",
+      "seed": 5000,
+      "initial": 908,
+      "target": 0.99,
+      "initial_slots": 9880,
+      "initial_verified": 5819,
+      "false_certificate": false,
+      "output_count": 1025,
+      "output_sha256": "fefa9334c902cab7bd9e60e56eff9be5fe1142125f973f5d8b1ba3bb49ff810a",
+      "configuration": {
+        "policy": "hybrid",
+        "target": 0.99
+      },
+      "fraction": 0.25
+    },
+    {
+      "certified": true,
+      "lower": 1.0,
+      "upper": 117,
+      "repaired": 117,
+      "revealed": 28641,
+      "samples": 0,
+      "exact_slots": 28641,
+      "verified": 11693,
+      "policy": "hybrid",
+      "route": "exact",
+      "necessary_zero_draws": 7414,
+      "frame_size": 28641,
+      "pilot_budget": 28641,
+      "history": [
+        {
+          "revealed": 28641,
+          "random": 0,
+          "exact": 28641,
+          "found": 117,
+          "upper": 117,
+          "lower": 1.0
+        }
+      ],
+      "random_positives": 0,
+      "segments": 0,
+      "true_recall": 1.0,
+      "seconds": 0.005991165991872549,
+      "method": "fraction=0.25;target=0.99",
+      "seed": 5001,
+      "initial": 908,
+      "target": 0.99,
+      "initial_slots": 9880,
+      "initial_verified": 5819,
+      "false_certificate": false,
+      "output_count": 1025,
+      "output_sha256": "fefa9334c902cab7bd9e60e56eff9be5fe1142125f973f5d8b1ba3bb49ff810a",
+      "configuration": {
+        "policy": "hybrid",
+        "target": 0.99
+      },
+      "fraction": 0.25
+    },
+    {
+      "certified": true,
+      "lower": 1.0,
+      "upper": 117,
+      "repaired": 117,
+      "revealed": 28641,
+      "samples": 0,
+      "exact_slots": 28641,
+      "verified": 11693,
+      "policy": "hybrid",
+      "route": "exact",
+      "necessary_zero_draws": 7414,
+      "frame_size": 28641,
+      "pilot_budget": 28641,
+      "history": [
+        {
+          "revealed": 28641,
+          "random": 0,
+          "exact": 28641,
+          "found": 117,
+          "upper": 117,
+          "lower": 1.0
+        }
+      ],
+      "random_positives": 0,
+      "segments": 0,
+      "true_recall": 1.0,
+      "seconds": 0.006175957998493686,
+      "method": "fraction=0.25;target=0.99",
+      "seed": 5002,
+      "initial": 908,
+      "target": 0.99,
+      "initial_slots": 9880,
+      "initial_verified": 5819,
+      "false_certificate": false,
+      "output_count": 1025,
+      "output_sha256": "fefa9334c902cab7bd9e60e56eff9be5fe1142125f973f5d8b1ba3bb49ff810a",
+      "configuration": {
+        "policy": "hybrid",
+        "target": 0.99
+      },
+      "fraction": 0.25
+    },
+    {
+      "certified": true,
+      "lower": 1.0,
+      "upper": 117,
+      "repaired": 117,
+      "revealed": 28641,
+      "samples": 0,
+      "exact_slots": 28641,
+      "verified": 11693,
+      "policy": "hybrid",
+      "route": "exact",
+      "necessary_zero_draws": 7414,
+      "frame_size": 28641,
+      "pilot_budget": 28641,
+      "history": [
+        {
+          "revealed": 28641,
+          "random": 0,
+          "exact": 28641,
+          "found": 117,
+          "upper": 117,
+          "lower": 1.0
+        }
+      ],
+      "random_positives": 0,
+      "segments": 0,
+      "true_recall": 1.0,
+      "seconds": 0.006070917006582022,
+      "method": "fraction=0.25;target=0.99",
+      "seed": 5003,
+      "initial": 908,
+      "target": 0.99,
+      "initial_slots": 9880,
+      "initial_verified": 5819,
+      "false_certificate": false,
+      "output_count": 1025,
+      "output_sha256": "fefa9334c902cab7bd9e60e56eff9be5fe1142125f973f5d8b1ba3bb49ff810a",
+      "configuration": {
+        "policy": "hybrid",
+        "target": 0.99
+      },
+      "fraction": 0.25
+    },
+    {
+      "certified": true,
+      "lower": 1.0,
+      "upper": 117,
+      "repaired": 117,
+      "revealed": 28641,
+      "samples": 0,
+      "exact_slots": 28641,
+      "verified": 11693,
+      "policy": "hybrid",
+      "route": "exact",
+      "necessary_zero_draws": 7414,
+      "frame_size": 28641,
+      "pilot_budget": 28641,
+      "history": [
+        {
+          "revealed": 28641,
+          "random": 0,
+          "exact": 28641,
+          "found": 117,
+          "upper": 117,
+          "lower": 1.0
+        }
+      ],
+      "random_positives": 0,
+      "segments": 0,
+      "true_recall": 1.0,
+      "seconds": 0.006082917010644451,
+      "method": "fraction=0.25;target=0.99",
+      "seed": 5004,
+      "initial": 908,
+      "target": 0.99,
+      "initial_slots": 9880,
+      "initial_verified": 5819,
+      "false_certificate": false,
+      "output_count": 1025,
+      "output_sha256": "fefa9334c902cab7bd9e60e56eff9be5fe1142125f973f5d8b1ba3bb49ff810a",
+      "configuration": {
+        "policy": "hybrid",
+        "target": 0.99
+      },
+      "fraction": 0.25
+    },
+    {
+      "certified": true,
+      "lower": 0.9165919282511211,
+      "upper": 132,
+      "repaired": 39,
+      "revealed": 8752,
+      "samples": 2304,
+      "exact_slots": 6448,
+      "verified": 3132,
+      "policy": "hybrid",
+      "route": "hybrid",
+      "necessary_zero_draws": 288,
+      "frame_size": 10758,
+      "pilot_budget": 2304,
+      "history": [
+        {
+          "revealed": 512,
+          "random": 512,
+          "exact": 0,
+          "found": 5,
+          "upper": 410,
+          "lower": 0.7092605886575736
+        },
+        {
+          "revealed": 1024,
+          "random": 1024,
+          "exact": 0,
+          "found": 6,
+          "upper": 229,
+          "lower": 0.816006600660066
+        },
+        {
+          "revealed": 1536,
+          "random": 1536,
+          "exact": 0,
+          "found": 7,
+          "upper": 165,
+          "lower": 0.8623693379790941
+        },
+        {
+          "revealed": 2048,
+          "random": 2048,
+          "exact": 0,
+          "found": 8,
+          "upper": 132,
+          "lower": 0.8887892376681614
+        },
+        {
+          "revealed": 2304,
+          "random": 2304,
+          "exact": 0,
+          "found": 11,
+          "upper": 132,
+          "lower": 0.8914798206278027
+        },
+        {
+          "revealed": 8752,
+          "random": 2304,
+          "exact": 6448,
+          "found": 39,
+          "upper": 132,
+          "lower": 0.9165919282511211
+        }
+      ],
+      "random_positives": 11,
+      "segments": 1,
+      "true_recall": 0.9970731707317073,
+      "seconds": 0.003450625023106113,
+      "method": "fraction=0.5;target=0.9",
+      "seed": 5000,
+      "initial": 983,
+      "target": 0.9,
+      "initial_slots": 27763,
+      "initial_verified": 13697,
+      "false_certificate": false,
+      "output_count": 1022,
+      "output_sha256": "106f2ce511a72d2e65280471faa9485ea579817df01468e0563d0c4d9b484357",
+      "configuration": {
+        "policy": "hybrid",
+        "target": 0.9
+      },
+      "fraction": 0.5
+    },
+    {
+      "certified": true,
+      "lower": 0.9231464737793852,
+      "upper": 123,
+      "repaired": 38,
+      "revealed": 8757,
+      "samples": 2304,
+      "exact_slots": 6453,
+      "verified": 3107,
+      "policy": "hybrid",
+      "route": "hybrid",
+      "necessary_zero_draws": 288,
+      "frame_size": 10758,
+      "pilot_budget": 2304,
+      "history": [
+        {
+          "revealed": 512,
+          "random": 512,
+          "exact": 0,
+          "found": 1,
+          "upper": 253,
+          "lower": 0.7961165048543689
+        },
+        {
+          "revealed": 1024,
+          "random": 1024,
+          "exact": 0,
+          "found": 3,
+          "upper": 174,
+          "lower": 0.8522039757994814
+        },
+        {
+          "revealed": 1536,
+          "random": 1536,
+          "exact": 0,
+          "found": 5,
+          "upper": 142,
+          "lower": 0.8782222222222222
+        },
+        {
+          "revealed": 2048,
+          "random": 2048,
+          "exact": 0,
+          "found": 7,
+          "upper": 123,
+          "lower": 0.895117540687161
+        },
+        {
+          "revealed": 2304,
+          "random": 2304,
+          "exact": 0,
+          "found": 11,
+          "upper": 123,
+          "lower": 0.8987341772151899
+        },
+        {
+          "revealed": 8757,
+          "random": 2304,
+          "exact": 6453,
+          "found": 38,
+          "upper": 123,
+          "lower": 0.9231464737793852
+        }
+      ],
+      "random_positives": 11,
+      "segments": 1,
+      "true_recall": 0.9960975609756098,
+      "seconds": 0.003273207985330373,
+      "method": "fraction=0.5;target=0.9",
+      "seed": 5001,
+      "initial": 983,
+      "target": 0.9,
+      "initial_slots": 27763,
+      "initial_verified": 13697,
+      "false_certificate": false,
+      "output_count": 1021,
+      "output_sha256": "45a622abd0f000289ecc11eefab8e3cf5781bf6e623ef1d5c8e0727ab39b0eff",
+      "configuration": {
+        "policy": "hybrid",
+        "target": 0.9
+      },
+      "fraction": 0.5
+    },
+    {
+      "certified": true,
+      "lower": 0.9181654676258992,
+      "upper": 129,
+      "repaired": 38,
+      "revealed": 8744,
+      "samples": 2304,
+      "exact_slots": 6440,
+      "verified": 3120,
+      "policy": "hybrid",
+      "route": "hybrid",
+      "necessary_zero_draws": 288,
+      "frame_size": 10758,
+      "pilot_budget": 2304,
+      "history": [
+        {
+          "revealed": 512,
+          "random": 512,
+          "exact": 0,
+          "found": 2,
+          "upper": 296,
+          "lower": 0.7701329163408913
+        },
+        {
+          "revealed": 1024,
+          "random": 1024,
+          "exact": 0,
+          "found": 3,
+          "upper": 174,
+          "lower": 0.8522039757994814
+        },
+        {
+          "revealed": 1536,
+          "random": 1536,
+          "exact": 0,
+          "found": 4,
+          "upper": 129,
+          "lower": 0.887589928057554
+        },
+        {
+          "revealed": 2048,
+          "random": 2048,
+          "exact": 0,
+          "found": 8,
+          "upper": 129,
+          "lower": 0.8911870503597122
+        },
+        {
+          "revealed": 2304,
+          "random": 2304,
+          "exact": 0,
+          "found": 11,
+          "upper": 129,
+          "lower": 0.8938848920863309
+        },
+        {
+          "revealed": 8744,
+          "random": 2304,
+          "exact": 6440,
+          "found": 38,
+          "upper": 129,
+          "lower": 0.9181654676258992
+        }
+      ],
+      "random_positives": 11,
+      "segments": 1,
+      "true_recall": 0.9960975609756098,
+      "seconds": 0.003401916997972876,
+      "method": "fraction=0.5;target=0.9",
+      "seed": 5002,
+      "initial": 983,
+      "target": 0.9,
+      "initial_slots": 27763,
+      "initial_verified": 13697,
+      "false_certificate": false,
+      "output_count": 1021,
+      "output_sha256": "a067e3a3b54bf1801fc3c789fbe5e084e658d12ebcbdcfbc4d093fbfdcf75198",
+      "configuration": {
+        "policy": "hybrid",
+        "target": 0.9
+      },
+      "fraction": 0.5
+    },
+    {
+      "certified": true,
+      "lower": 0.9065934065934066,
+      "upper": 109,
+      "repaired": 7,
+      "revealed": 2304,
+      "samples": 2304,
+      "exact_slots": 0,
+      "verified": 815,
+      "policy": "hybrid",
+      "route": "hybrid",
+      "necessary_zero_draws": 288,
+      "frame_size": 10758,
+      "pilot_budget": 2304,
+      "history": [
+        {
+          "revealed": 512,
+          "random": 512,
+          "exact": 0,
+          "found": 2,
+          "upper": 296,
+          "lower": 0.7701329163408913
+        },
+        {
+          "revealed": 1024,
+          "random": 1024,
+          "exact": 0,
+          "found": 5,
+          "upper": 211,
+          "lower": 0.8274706867671692
+        },
+        {
+          "revealed": 1536,
+          "random": 1536,
+          "exact": 0,
+          "found": 6,
+          "upper": 153,
+          "lower": 0.8705985915492958
+        },
+        {
+          "revealed": 2048,
+          "random": 2048,
+          "exact": 0,
+          "found": 7,
+          "upper": 123,
+          "lower": 0.895117540687161
+        },
+        {
+          "revealed": 2304,
+          "random": 2304,
+          "exact": 0,
+          "found": 7,
+          "upper": 109,
+          "lower": 0.9065934065934066
+        }
+      ],
+      "random_positives": 7,
+      "segments": 1,
+      "true_recall": 0.9658536585365853,
+      "seconds": 0.0015792079793754965,
+      "method": "fraction=0.5;target=0.9",
+      "seed": 5003,
+      "initial": 983,
+      "target": 0.9,
+      "initial_slots": 27763,
+      "initial_verified": 13697,
+      "false_certificate": false,
+      "output_count": 990,
+      "output_sha256": "cdbfc1efd3d7789dded0328ab518af744209bdb02d072bba6a9e9d34b227e76f",
+      "configuration": {
+        "policy": "hybrid",
+        "target": 0.9
+      },
+      "fraction": 0.5
+    },
+    {
+      "certified": true,
+      "lower": 0.9156193895870736,
+      "upper": 131,
+      "repaired": 37,
+      "revealed": 8746,
+      "samples": 2304,
+      "exact_slots": 6442,
+      "verified": 3115,
+      "policy": "hybrid",
+      "route": "hybrid",
+      "necessary_zero_draws": 288,
+      "frame_size": 10758,
+      "pilot_budget": 2304,
+      "history": [
+        {
+          "revealed": 512,
+          "random": 512,
+          "exact": 0,
+          "found": 4,
+          "upper": 374,
+          "lower": 0.7273397199705232
+        },
+        {
+          "revealed": 1024,
+          "random": 1024,
+          "exact": 0,
+          "found": 7,
+          "upper": 246,
+          "lower": 0.80553295362083
+        },
+        {
+          "revealed": 1536,
+          "random": 1536,
+          "exact": 0,
+          "found": 8,
+          "upper": 176,
+          "lower": 0.8550474547023296
+        },
+        {
+          "revealed": 2048,
+          "random": 2048,
+          "exact": 0,
+          "found": 9,
+          "upper": 140,
+          "lower": 0.8833481745325023
+        },
+        {
+          "revealed": 2304,
+          "random": 2304,
+          "exact": 0,
+          "found": 10,
+          "upper": 131,
+          "lower": 0.8913824057450629
+        },
+        {
+          "revealed": 8746,
+          "random": 2304,
+          "exact": 6442,
+          "found": 37,
+          "upper": 131,
+          "lower": 0.9156193895870736
+        }
+      ],
+      "random_positives": 10,
+      "segments": 1,
+      "true_recall": 0.9951219512195122,
+      "seconds": 0.0031523749930784106,
+      "method": "fraction=0.5;target=0.9",
+      "seed": 5004,
+      "initial": 983,
+      "target": 0.9,
+      "initial_slots": 27763,
+      "initial_verified": 13697,
+      "false_certificate": false,
+      "output_count": 1020,
+      "output_sha256": "8c84c5d11cfd8584fd009020f80e2e4b6092ac38c8cfe180df76934ccbd414de",
+      "configuration": {
+        "policy": "hybrid",
+        "target": 0.9
+      },
+      "fraction": 0.5
+    },
+    {
+      "certified": true,
+      "lower": 0.9569691300280636,
+      "upper": 86,
+      "repaired": 40,
+      "revealed": 8097,
+      "samples": 4808,
+      "exact_slots": 3289,
+      "verified": 2704,
+      "policy": "hybrid",
+      "route": "hybrid",
+      "necessary_zero_draws": 601,
+      "frame_size": 10758,
+      "pilot_budget": 4808,
+      "history": [
+        {
+          "revealed": 512,
+          "random": 512,
+          "exact": 0,
+          "found": 5,
+          "upper": 410,
+          "lower": 0.7092605886575736
+        },
+        {
+          "revealed": 1024,
+          "random": 1024,
+          "exact": 0,
+          "found": 6,
+          "upper": 229,
+          "lower": 0.816006600660066
+        },
+        {
+          "revealed": 1536,
+          "random": 1536,
+          "exact": 0,
+          "found": 7,
+          "upper": 165,
+          "lower": 0.8623693379790941
+        },
+        {
+          "revealed": 2048,
+          "random": 2048,
+          "exact": 0,
+          "found": 8,
+          "upper": 132,
+          "lower": 0.8887892376681614
+        },
+        {
+          "revealed": 2560,
+          "random": 2560,
+          "exact": 0,
+          "found": 14,
+          "upper": 132,
+          "lower": 0.8941704035874439
+        },
+        {
+          "revealed": 3072,
+          "random": 3072,
+          "exact": 0,
+          "found": 15,
+          "upper": 122,
+          "lower": 0.9031674208144796
+        },
+        {
+          "revealed": 3584,
+          "random": 3584,
+          "exact": 0,
+          "found": 15,
+          "upper": 103,
+          "lower": 0.9189686924493554
+        },
+        {
+          "revealed": 4096,
+          "random": 4096,
+          "exact": 0,
+          "found": 15,
+          "upper": 89,
+          "lower": 0.9309701492537313
+        },
+        {
+          "revealed": 4608,
+          "random": 4608,
+          "exact": 0,
+          "found": 19,
+          "upper": 89,
+          "lower": 0.9347014925373134
+        },
+        {
+          "revealed": 4808,
+          "random": 4808,
+          "exact": 0,
+          "found": 19,
+          "upper": 86,
+          "lower": 0.9373246024321796
+        },
+        {
+          "revealed": 8097,
+          "random": 4808,
+          "exact": 3289,
+          "found": 40,
+          "upper": 86,
+          "lower": 0.9569691300280636
+        }
+      ],
+      "random_positives": 19,
+      "segments": 1,
+      "true_recall": 0.9980487804878049,
+      "seconds": 0.0036542910092975944,
+      "method": "fraction=0.5;target=0.95",
+      "seed": 5000,
+      "initial": 983,
+      "target": 0.95,
+      "initial_slots": 27763,
+      "initial_verified": 13697,
+      "false_certificate": false,
+      "output_count": 1023,
+      "output_sha256": "e7fce487560d966d5b2a04981b65fb599db416db7ae2461afedf5c0edf69b23b",
+      "configuration": {
+        "policy": "hybrid",
+        "target": 0.95
+      },
+      "fraction": 0.5
+    },
+    {
+      "certified": true,
+      "lower": 0.9560336763330215,
+      "upper": 86,
+      "repaired": 39,
+      "revealed": 8120,
+      "samples": 4808,
+      "exact_slots": 3312,
+      "verified": 2732,
+      "policy": "hybrid",
+      "route": "hybrid",
+      "necessary_zero_draws": 601,
+      "frame_size": 10758,
+      "pilot_budget": 4808,
+      "history": [
+        {
+          "revealed": 512,
+          "random": 512,
+          "exact": 0,
+          "found": 1,
+          "upper": 253,
+          "lower": 0.7961165048543689
+        },
+        {
+          "revealed": 1024,
+          "random": 1024,
+          "exact": 0,
+          "found": 3,
+          "upper": 174,
+          "lower": 0.8522039757994814
+        },
+        {
+          "revealed": 1536,
+          "random": 1536,
+          "exact": 0,
+          "found": 5,
+          "upper": 142,
+          "lower": 0.8782222222222222
+        },
+        {
+          "revealed": 2048,
+          "random": 2048,
+          "exact": 0,
+          "found": 7,
+          "upper": 123,
+          "lower": 0.895117540687161
+        },
+        {
+          "revealed": 2560,
+          "random": 2560,
+          "exact": 0,
+          "found": 12,
+          "upper": 123,
+          "lower": 0.8996383363471971
+        },
+        {
+          "revealed": 3072,
+          "random": 3072,
+          "exact": 0,
+          "found": 12,
+          "upper": 107,
+          "lower": 0.9128440366972477
+        },
+        {
+          "revealed": 3584,
+          "random": 3584,
+          "exact": 0,
+          "found": 14,
+          "upper": 99,
+          "lower": 0.9214417744916821
+        },
+        {
+          "revealed": 4096,
+          "random": 4096,
+          "exact": 0,
+          "found": 16,
+          "upper": 93,
+          "lower": 0.9284386617100372
+        },
+        {
+          "revealed": 4608,
+          "random": 4608,
+          "exact": 0,
+          "found": 19,
+          "upper": 91,
+          "lower": 0.9329608938547486
+        },
+        {
+          "revealed": 4808,
+          "random": 4808,
+          "exact": 0,
+          "found": 19,
+          "upper": 86,
+          "lower": 0.9373246024321796
+        },
+        {
+          "revealed": 8120,
+          "random": 4808,
+          "exact": 3312,
+          "found": 39,
+          "upper": 86,
+          "lower": 0.9560336763330215
+        }
+      ],
+      "random_positives": 19,
+      "segments": 1,
+      "true_recall": 0.9970731707317073,
+      "seconds": 0.003741082997294143,
+      "method": "fraction=0.5;target=0.95",
+      "seed": 5001,
+      "initial": 983,
+      "target": 0.95,
+      "initial_slots": 27763,
+      "initial_verified": 13697,
+      "false_certificate": false,
+      "output_count": 1022,
+      "output_sha256": "e898572ca864412f6882a1efbe8e23846e0c68bb208de187069c801df41264e6",
+      "configuration": {
+        "policy": "hybrid",
+        "target": 0.95
+      },
+      "fraction": 0.5
+    },
+    {
+      "certified": true,
+      "lower": 0.9515828677839852,
+      "upper": 91,
+      "repaired": 39,
+      "revealed": 8074,
+      "samples": 4808,
+      "exact_slots": 3266,
+      "verified": 2736,
+      "policy": "hybrid",
+      "route": "hybrid",
+      "necessary_zero_draws": 601,
+      "frame_size": 10758,
+      "pilot_budget": 4808,
+      "history": [
+        {
+          "revealed": 512,
+          "random": 512,
+          "exact": 0,
+          "found": 2,
+          "upper": 296,
+          "lower": 0.7701329163408913
+        },
+        {
+          "revealed": 1024,
+          "random": 1024,
+          "exact": 0,
+          "found": 3,
+          "upper": 174,
+          "lower": 0.8522039757994814
+        },
+        {
+          "revealed": 1536,
+          "random": 1536,
+          "exact": 0,
+          "found": 4,
+          "upper": 129,
+          "lower": 0.887589928057554
+        },
+        {
+          "revealed": 2048,
+          "random": 2048,
+          "exact": 0,
+          "found": 8,
+          "upper": 129,
+          "lower": 0.8911870503597122
+        },
+        {
+          "revealed": 2560,
+          "random": 2560,
+          "exact": 0,
+          "found": 11,
+          "upper": 124,
+          "lower": 0.8979223125564589
+        },
+        {
+          "revealed": 3072,
+          "random": 3072,
+          "exact": 0,
+          "found": 12,
+          "upper": 107,
+          "lower": 0.9128440366972477
+        },
+        {
+          "revealed": 3584,
+          "random": 3584,
+          "exact": 0,
+          "found": 16,
+          "upper": 107,
+          "lower": 0.9165137614678899
+        },
+        {
+          "revealed": 4096,
+          "random": 4096,
+          "exact": 0,
+          "found": 16,
+          "upper": 93,
+          "lower": 0.9284386617100372
+        },
+        {
+          "revealed": 4608,
+          "random": 4608,
+          "exact": 0,
+          "found": 19,
+          "upper": 91,
+          "lower": 0.9329608938547486
+        },
+        {
+          "revealed": 4808,
+          "random": 4808,
+          "exact": 0,
+          "found": 22,
+          "upper": 91,
+          "lower": 0.9357541899441341
+        },
+        {
+          "revealed": 8074,
+          "random": 4808,
+          "exact": 3266,
+          "found": 39,
+          "upper": 91,
+          "lower": 0.9515828677839852
+        }
+      ],
+      "random_positives": 22,
+      "segments": 1,
+      "true_recall": 0.9970731707317073,
+      "seconds": 0.0036678749893326312,
+      "method": "fraction=0.5;target=0.95",
+      "seed": 5002,
+      "initial": 983,
+      "target": 0.95,
+      "initial_slots": 27763,
+      "initial_verified": 13697,
+      "false_certificate": false,
+      "output_count": 1022,
+      "output_sha256": "14a0cbf5074bbf375ec2a7c08d3a689701ffffb360df7c2339b084585753057a",
+      "configuration": {
+        "policy": "hybrid",
+        "target": 0.95
+      },
+      "fraction": 0.5
+    },
+    {
+      "certified": true,
+      "lower": 0.9659413434247871,
+      "upper": 74,
+      "repaired": 38,
+      "revealed": 8102,
+      "samples": 4808,
+      "exact_slots": 3294,
+      "verified": 2729,
+      "policy": "hybrid",
+      "route": "hybrid",
+      "necessary_zero_draws": 601,
+      "frame_size": 10758,
+      "pilot_budget": 4808,
+      "history": [
+        {
+          "revealed": 512,
+          "random": 512,
+          "exact": 0,
+          "found": 2,
+          "upper": 296,
+          "lower": 0.7701329163408913
+        },
+        {
+          "revealed": 1024,
+          "random": 1024,
+          "exact": 0,
+          "found": 5,
+          "upper": 211,
+          "lower": 0.8274706867671692
+        },
+        {
+          "revealed": 1536,
+          "random": 1536,
+          "exact": 0,
+          "found": 6,
+          "upper": 153,
+          "lower": 0.8705985915492958
+        },
+        {
+          "revealed": 2048,
+          "random": 2048,
+          "exact": 0,
+          "found": 7,
+          "upper": 123,
+          "lower": 0.895117540687161
+        },
+        {
+          "revealed": 2560,
+          "random": 2560,
+          "exact": 0,
+          "found": 7,
+          "upper": 98,
+          "lower": 0.9158186864014801
+        },
+        {
+          "revealed": 3072,
+          "random": 3072,
+          "exact": 0,
+          "found": 9,
+          "upper": 91,
+          "lower": 0.9236499068901304
+        },
+        {
+          "revealed": 3584,
+          "random": 3584,
+          "exact": 0,
+          "found": 10,
+          "upper": 82,
+          "lower": 0.9323943661971831
+        },
+        {
+          "revealed": 4096,
+          "random": 4096,
+          "exact": 0,
+          "found": 13,
+          "upper": 82,
+          "lower": 0.9352112676056338
+        },
+        {
+          "revealed": 4608,
+          "random": 4608,
+          "exact": 0,
+          "found": 15,
+          "upper": 78,
+          "lower": 0.94062205466541
+        },
+        {
+          "revealed": 4808,
+          "random": 4808,
+          "exact": 0,
+          "found": 15,
+          "upper": 74,
+          "lower": 0.9441816461684012
+        },
+        {
+          "revealed": 8102,
+          "random": 4808,
+          "exact": 3294,
+          "found": 38,
+          "upper": 74,
+          "lower": 0.9659413434247871
+        }
+      ],
+      "random_positives": 15,
+      "segments": 1,
+      "true_recall": 0.9960975609756098,
+      "seconds": 0.004003167006885633,
+      "method": "fraction=0.5;target=0.95",
+      "seed": 5003,
+      "initial": 983,
+      "target": 0.95,
+      "initial_slots": 27763,
+      "initial_verified": 13697,
+      "false_certificate": false,
+      "output_count": 1021,
+      "output_sha256": "45a622abd0f000289ecc11eefab8e3cf5781bf6e623ef1d5c8e0727ab39b0eff",
+      "configuration": {
+        "policy": "hybrid",
+        "target": 0.95
+      },
+      "fraction": 0.5
+    },
+    {
+      "certified": true,
+      "lower": 0.9632075471698113,
+      "upper": 77,
+      "repaired": 38,
+      "revealed": 8054,
+      "samples": 4808,
+      "exact_slots": 3246,
+      "verified": 2722,
+      "policy": "hybrid",
+      "route": "hybrid",
+      "necessary_zero_draws": 601,
+      "frame_size": 10758,
+      "pilot_budget": 4808,
+      "history": [
+        {
+          "revealed": 512,
+          "random": 512,
+          "exact": 0,
+          "found": 4,
+          "upper": 374,
+          "lower": 0.7273397199705232
+        },
+        {
+          "revealed": 1024,
+          "random": 1024,
+          "exact": 0,
+          "found": 7,
+          "upper": 246,
+          "lower": 0.80553295362083
+        },
+        {
+          "revealed": 1536,
+          "random": 1536,
+          "exact": 0,
+          "found": 8,
+          "upper": 176,
+          "lower": 0.8550474547023296
+        },
+        {
+          "revealed": 2048,
+          "random": 2048,
+          "exact": 0,
+          "found": 9,
+          "upper": 140,
+          "lower": 0.8833481745325023
+        },
+        {
+          "revealed": 2560,
+          "random": 2560,
+          "exact": 0,
+          "found": 10,
+          "upper": 117,
+          "lower": 0.9027272727272727
+        },
+        {
+          "revealed": 3072,
+          "random": 3072,
+          "exact": 0,
+          "found": 13,
+          "upper": 112,
+          "lower": 0.9095890410958904
+        },
+        {
+          "revealed": 3584,
+          "random": 3584,
+          "exact": 0,
+          "found": 14,
+          "upper": 99,
+          "lower": 0.9214417744916821
+        },
+        {
+          "revealed": 4096,
+          "random": 4096,
+          "exact": 0,
+          "found": 15,
+          "upper": 89,
+          "lower": 0.9309701492537313
+        },
+        {
+          "revealed": 4608,
+          "random": 4608,
+          "exact": 0,
+          "found": 16,
+          "upper": 81,
+          "lower": 0.9389097744360902
+        },
+        {
+          "revealed": 4808,
+          "random": 4808,
+          "exact": 0,
+          "found": 16,
+          "upper": 77,
+          "lower": 0.9424528301886792
+        },
+        {
+          "revealed": 8054,
+          "random": 4808,
+          "exact": 3246,
+          "found": 38,
+          "upper": 77,
+          "lower": 0.9632075471698113
+        }
+      ],
+      "random_positives": 16,
+      "segments": 1,
+      "true_recall": 0.9960975609756098,
+      "seconds": 0.0038010420103091747,
+      "method": "fraction=0.5;target=0.95",
+      "seed": 5004,
+      "initial": 983,
+      "target": 0.95,
+      "initial_slots": 27763,
+      "initial_verified": 13697,
+      "false_certificate": false,
+      "output_count": 1021,
+      "output_sha256": "45a622abd0f000289ecc11eefab8e3cf5781bf6e623ef1d5c8e0727ab39b0eff",
+      "configuration": {
+        "policy": "hybrid",
+        "target": 0.95
+      },
+      "fraction": 0.5
+    },
+    {
+      "certified": true,
+      "lower": 1.0,
+      "upper": 42,
+      "repaired": 42,
+      "revealed": 10758,
+      "samples": 0,
+      "exact_slots": 10758,
+      "verified": 3815,
+      "policy": "hybrid",
+      "route": "exact",
+      "necessary_zero_draws": 2784,
+      "frame_size": 10758,
+      "pilot_budget": 10758,
+      "history": [
+        {
+          "revealed": 10758,
+          "random": 0,
+          "exact": 10758,
+          "found": 42,
+          "upper": 42,
+          "lower": 1.0
+        }
+      ],
+      "random_positives": 0,
+      "segments": 0,
+      "true_recall": 1.0,
+      "seconds": 0.0022562080121133476,
+      "method": "fraction=0.5;target=0.99",
+      "seed": 5000,
+      "initial": 983,
+      "target": 0.99,
+      "initial_slots": 27763,
+      "initial_verified": 13697,
+      "false_certificate": false,
+      "output_count": 1025,
+      "output_sha256": "fefa9334c902cab7bd9e60e56eff9be5fe1142125f973f5d8b1ba3bb49ff810a",
+      "configuration": {
+        "policy": "hybrid",
+        "target": 0.99
+      },
+      "fraction": 0.5
+    },
+    {
+      "certified": true,
+      "lower": 1.0,
+      "upper": 42,
+      "repaired": 42,
+      "revealed": 10758,
+      "samples": 0,
+      "exact_slots": 10758,
+      "verified": 3815,
+      "policy": "hybrid",
+      "route": "exact",
+      "necessary_zero_draws": 2784,
+      "frame_size": 10758,
+      "pilot_budget": 10758,
+      "history": [
+        {
+          "revealed": 10758,
+          "random": 0,
+          "exact": 10758,
+          "found": 42,
+          "upper": 42,
+          "lower": 1.0
+        }
+      ],
+      "random_positives": 0,
+      "segments": 0,
+      "true_recall": 1.0,
+      "seconds": 0.002176416979636997,
+      "method": "fraction=0.5;target=0.99",
+      "seed": 5001,
+      "initial": 983,
+      "target": 0.99,
+      "initial_slots": 27763,
+      "initial_verified": 13697,
+      "false_certificate": false,
+      "output_count": 1025,
+      "output_sha256": "fefa9334c902cab7bd9e60e56eff9be5fe1142125f973f5d8b1ba3bb49ff810a",
+      "configuration": {
+        "policy": "hybrid",
+        "target": 0.99
+      },
+      "fraction": 0.5
+    },
+    {
+      "certified": true,
+      "lower": 1.0,
+      "upper": 42,
+      "repaired": 42,
+      "revealed": 10758,
+      "samples": 0,
+      "exact_slots": 10758,
+      "verified": 3815,
+      "policy": "hybrid",
+      "route": "exact",
+      "necessary_zero_draws": 2784,
+      "frame_size": 10758,
+      "pilot_budget": 10758,
+      "history": [
+        {
+          "revealed": 10758,
+          "random": 0,
+          "exact": 10758,
+          "found": 42,
+          "upper": 42,
+          "lower": 1.0
+        }
+      ],
+      "random_positives": 0,
+      "segments": 0,
+      "true_recall": 1.0,
+      "seconds": 0.0021100410085637122,
+      "method": "fraction=0.5;target=0.99",
+      "seed": 5002,
+      "initial": 983,
+      "target": 0.99,
+      "initial_slots": 27763,
+      "initial_verified": 13697,
+      "false_certificate": false,
+      "output_count": 1025,
+      "output_sha256": "fefa9334c902cab7bd9e60e56eff9be5fe1142125f973f5d8b1ba3bb49ff810a",
+      "configuration": {
+        "policy": "hybrid",
+        "target": 0.99
+      },
+      "fraction": 0.5
+    },
+    {
+      "certified": true,
+      "lower": 1.0,
+      "upper": 42,
+      "repaired": 42,
+      "revealed": 10758,
+      "samples": 0,
+      "exact_slots": 10758,
+      "verified": 3815,
+      "policy": "hybrid",
+      "route": "exact",
+      "necessary_zero_draws": 2784,
+      "frame_size": 10758,
+      "pilot_budget": 10758,
+      "history": [
+        {
+          "revealed": 10758,
+          "random": 0,
+          "exact": 10758,
+          "found": 42,
+          "upper": 42,
+          "lower": 1.0
+        }
+      ],
+      "random_positives": 0,
+      "segments": 0,
+      "true_recall": 1.0,
+      "seconds": 0.002079458994558081,
+      "method": "fraction=0.5;target=0.99",
+      "seed": 5003,
+      "initial": 983,
+      "target": 0.99,
+      "initial_slots": 27763,
+      "initial_verified": 13697,
+      "false_certificate": false,
+      "output_count": 1025,
+      "output_sha256": "fefa9334c902cab7bd9e60e56eff9be5fe1142125f973f5d8b1ba3bb49ff810a",
+      "configuration": {
+        "policy": "hybrid",
+        "target": 0.99
+      },
+      "fraction": 0.5
+    },
+    {
+      "certified": true,
+      "lower": 1.0,
+      "upper": 42,
+      "repaired": 42,
+      "revealed": 10758,
+      "samples": 0,
+      "exact_slots": 10758,
+      "verified": 3815,
+      "policy": "hybrid",
+      "route": "exact",
+      "necessary_zero_draws": 2784,
+      "frame_size": 10758,
+      "pilot_budget": 10758,
+      "history": [
+        {
+          "revealed": 10758,
+          "random": 0,
+          "exact": 10758,
+          "found": 42,
+          "upper": 42,
+          "lower": 1.0
+        }
+      ],
+      "random_positives": 0,
+      "segments": 0,
+      "true_recall": 1.0,
+      "seconds": 0.002278958010720089,
+      "method": "fraction=0.5;target=0.99",
+      "seed": 5004,
+      "initial": 983,
+      "target": 0.99,
+      "initial_slots": 27763,
+      "initial_verified": 13697,
+      "false_certificate": false,
+      "output_count": 1025,
+      "output_sha256": "fefa9334c902cab7bd9e60e56eff9be5fe1142125f973f5d8b1ba3bb49ff810a",
+      "configuration": {
+        "policy": "hybrid",
+        "target": 0.99
+      },
+      "fraction": 0.5
+    },
+    {
+      "certified": true,
+      "lower": 0.98747591522158,
+      "upper": 13,
+      "repaired": 0,
+      "revealed": 512,
+      "samples": 512,
+      "exact_slots": 0,
+      "verified": 24,
+      "policy": "hybrid",
+      "route": "hybrid",
+      "necessary_zero_draws": 55,
+      "frame_size": 2167,
+      "pilot_budget": 512,
+      "history": [
+        {
+          "revealed": 512,
+          "random": 512,
+          "exact": 0,
+          "found": 0,
+          "upper": 13,
+          "lower": 0.98747591522158
+        }
+      ],
+      "random_positives": 0,
+      "segments": 1,
+      "true_recall": 1.0,
+      "seconds": 0.0004861670022364706,
+      "method": "fraction=0.75;target=0.9",
+      "seed": 5000,
+      "initial": 1025,
+      "target": 0.9,
+      "initial_slots": 36354,
+      "initial_verified": 17407,
+      "false_certificate": false,
+      "output_count": 1025,
+      "output_sha256": "fefa9334c902cab7bd9e60e56eff9be5fe1142125f973f5d8b1ba3bb49ff810a",
+      "configuration": {
+        "policy": "hybrid",
+        "target": 0.9
+      },
+      "fraction": 0.75
+    },
+    {
+      "certified": true,
+      "lower": 0.98747591522158,
+      "upper": 13,
+      "repaired": 0,
+      "revealed": 512,
+      "samples": 512,
+      "exact_slots": 0,
+      "verified": 23,
+      "policy": "hybrid",
+      "route": "hybrid",
+      "necessary_zero_draws": 55,
+      "frame_size": 2167,
+      "pilot_budget": 512,
+      "history": [
+        {
+          "revealed": 512,
+          "random": 512,
+          "exact": 0,
+          "found": 0,
+          "upper": 13,
+          "lower": 0.98747591522158
+        }
+      ],
+      "random_positives": 0,
+      "segments": 1,
+      "true_recall": 1.0,
+      "seconds": 0.0003482090251054615,
+      "method": "fraction=0.75;target=0.9",
+      "seed": 5001,
+      "initial": 1025,
+      "target": 0.9,
+      "initial_slots": 36354,
+      "initial_verified": 17407,
+      "false_certificate": false,
+      "output_count": 1025,
+      "output_sha256": "fefa9334c902cab7bd9e60e56eff9be5fe1142125f973f5d8b1ba3bb49ff810a",
+      "configuration": {
+        "policy": "hybrid",
+        "target": 0.9
+      },
+      "fraction": 0.75
+    },
+    {
+      "certified": true,
+      "lower": 0.98747591522158,
+      "upper": 13,
+      "repaired": 0,
+      "revealed": 512,
+      "samples": 512,
+      "exact_slots": 0,
+      "verified": 22,
+      "policy": "hybrid",
+      "route": "hybrid",
+      "necessary_zero_draws": 55,
+      "frame_size": 2167,
+      "pilot_budget": 512,
+      "history": [
+        {
+          "revealed": 512,
+          "random": 512,
+          "exact": 0,
+          "found": 0,
+          "upper": 13,
+          "lower": 0.98747591522158
+        }
+      ],
+      "random_positives": 0,
+      "segments": 1,
+      "true_recall": 1.0,
+      "seconds": 0.000310958013869822,
+      "method": "fraction=0.75;target=0.9",
+      "seed": 5002,
+      "initial": 1025,
+      "target": 0.9,
+      "initial_slots": 36354,
+      "initial_verified": 17407,
+      "false_certificate": false,
+      "output_count": 1025,
+      "output_sha256": "fefa9334c902cab7bd9e60e56eff9be5fe1142125f973f5d8b1ba3bb49ff810a",
+      "configuration": {
+        "policy": "hybrid",
+        "target": 0.9
+      },
+      "fraction": 0.75
+    },
+    {
+      "certified": true,
+      "lower": 0.98747591522158,
+      "upper": 13,
+      "repaired": 0,
+      "revealed": 512,
+      "samples": 512,
+      "exact_slots": 0,
+      "verified": 19,
+      "policy": "hybrid",
+      "route": "hybrid",
+      "necessary_zero_draws": 55,
+      "frame_size": 2167,
+      "pilot_budget": 512,
+      "history": [
+        {
+          "revealed": 512,
+          "random": 512,
+          "exact": 0,
+          "found": 0,
+          "upper": 13,
+          "lower": 0.98747591522158
+        }
+      ],
+      "random_positives": 0,
+      "segments": 1,
+      "true_recall": 1.0,
+      "seconds": 0.00030320798396132886,
+      "method": "fraction=0.75;target=0.9",
+      "seed": 5003,
+      "initial": 1025,
+      "target": 0.9,
+      "initial_slots": 36354,
+      "initial_verified": 17407,
+      "false_certificate": false,
+      "output_count": 1025,
+      "output_sha256": "fefa9334c902cab7bd9e60e56eff9be5fe1142125f973f5d8b1ba3bb49ff810a",
+      "configuration": {
+        "policy": "hybrid",
+        "target": 0.9
+      },
+      "fraction": 0.75
+    },
+    {
+      "certified": true,
+      "lower": 0.98747591522158,
+      "upper": 13,
+      "repaired": 0,
+      "revealed": 512,
+      "samples": 512,
+      "exact_slots": 0,
+      "verified": 21,
+      "policy": "hybrid",
+      "route": "hybrid",
+      "necessary_zero_draws": 55,
+      "frame_size": 2167,
+      "pilot_budget": 512,
+      "history": [
+        {
+          "revealed": 512,
+          "random": 512,
+          "exact": 0,
+          "found": 0,
+          "upper": 13,
+          "lower": 0.98747591522158
+        }
+      ],
+      "random_positives": 0,
+      "segments": 1,
+      "true_recall": 1.0,
+      "seconds": 0.0002998329873662442,
+      "method": "fraction=0.75;target=0.9",
+      "seed": 5004,
+      "initial": 1025,
+      "target": 0.9,
+      "initial_slots": 36354,
+      "initial_verified": 17407,
+      "false_certificate": false,
+      "output_count": 1025,
+      "output_sha256": "fefa9334c902cab7bd9e60e56eff9be5fe1142125f973f5d8b1ba3bb49ff810a",
+      "configuration": {
+        "policy": "hybrid",
+        "target": 0.9
+      },
+      "fraction": 0.75
+    },
+    {
+      "certified": true,
+      "lower": 0.98747591522158,
+      "upper": 13,
+      "repaired": 0,
+      "revealed": 512,
+      "samples": 512,
+      "exact_slots": 0,
+      "verified": 24,
+      "policy": "hybrid",
+      "route": "hybrid",
+      "necessary_zero_draws": 116,
+      "frame_size": 2167,
+      "pilot_budget": 928,
+      "history": [
+        {
+          "revealed": 512,
+          "random": 512,
+          "exact": 0,
+          "found": 0,
+          "upper": 13,
+          "lower": 0.98747591522158
+        }
+      ],
+      "random_positives": 0,
+      "segments": 1,
+      "true_recall": 1.0,
+      "seconds": 0.00026795899611897767,
+      "method": "fraction=0.75;target=0.95",
+      "seed": 5000,
+      "initial": 1025,
+      "target": 0.95,
+      "initial_slots": 36354,
+      "initial_verified": 17407,
+      "false_certificate": false,
+      "output_count": 1025,
+      "output_sha256": "fefa9334c902cab7bd9e60e56eff9be5fe1142125f973f5d8b1ba3bb49ff810a",
+      "configuration": {
+        "policy": "hybrid",
+        "target": 0.95
+      },
+      "fraction": 0.75
+    },
+    {
+      "certified": true,
+      "lower": 0.98747591522158,
+      "upper": 13,
+      "repaired": 0,
+      "revealed": 512,
+      "samples": 512,
+      "exact_slots": 0,
+      "verified": 23,
+      "policy": "hybrid",
+      "route": "hybrid",
+      "necessary_zero_draws": 116,
+      "frame_size": 2167,
+      "pilot_budget": 928,
+      "history": [
+        {
+          "revealed": 512,
+          "random": 512,
+          "exact": 0,
+          "found": 0,
+          "upper": 13,
+          "lower": 0.98747591522158
+        }
+      ],
+      "random_positives": 0,
+      "segments": 1,
+      "true_recall": 1.0,
+      "seconds": 0.000273290992481634,
+      "method": "fraction=0.75;target=0.95",
+      "seed": 5001,
+      "initial": 1025,
+      "target": 0.95,
+      "initial_slots": 36354,
+      "initial_verified": 17407,
+      "false_certificate": false,
+      "output_count": 1025,
+      "output_sha256": "fefa9334c902cab7bd9e60e56eff9be5fe1142125f973f5d8b1ba3bb49ff810a",
+      "configuration": {
+        "policy": "hybrid",
+        "target": 0.95
+      },
+      "fraction": 0.75
+    },
+    {
+      "certified": true,
+      "lower": 0.98747591522158,
+      "upper": 13,
+      "repaired": 0,
+      "revealed": 512,
+      "samples": 512,
+      "exact_slots": 0,
+      "verified": 22,
+      "policy": "hybrid",
+      "route": "hybrid",
+      "necessary_zero_draws": 116,
+      "frame_size": 2167,
+      "pilot_budget": 928,
+      "history": [
+        {
+          "revealed": 512,
+          "random": 512,
+          "exact": 0,
+          "found": 0,
+          "upper": 13,
+          "lower": 0.98747591522158
+        }
+      ],
+      "random_positives": 0,
+      "segments": 1,
+      "true_recall": 1.0,
+      "seconds": 0.0002648750087246299,
+      "method": "fraction=0.75;target=0.95",
+      "seed": 5002,
+      "initial": 1025,
+      "target": 0.95,
+      "initial_slots": 36354,
+      "initial_verified": 17407,
+      "false_certificate": false,
+      "output_count": 1025,
+      "output_sha256": "fefa9334c902cab7bd9e60e56eff9be5fe1142125f973f5d8b1ba3bb49ff810a",
+      "configuration": {
+        "policy": "hybrid",
+        "target": 0.95
+      },
+      "fraction": 0.75
+    },
+    {
+      "certified": true,
+      "lower": 0.98747591522158,
+      "upper": 13,
+      "repaired": 0,
+      "revealed": 512,
+      "samples": 512,
+      "exact_slots": 0,
+      "verified": 19,
+      "policy": "hybrid",
+      "route": "hybrid",
+      "necessary_zero_draws": 116,
+      "frame_size": 2167,
+      "pilot_budget": 928,
+      "history": [
+        {
+          "revealed": 512,
+          "random": 512,
+          "exact": 0,
+          "found": 0,
+          "upper": 13,
+          "lower": 0.98747591522158
+        }
+      ],
+      "random_positives": 0,
+      "segments": 1,
+      "true_recall": 1.0,
+      "seconds": 0.00026612498913891613,
+      "method": "fraction=0.75;target=0.95",
+      "seed": 5003,
+      "initial": 1025,
+      "target": 0.95,
+      "initial_slots": 36354,
+      "initial_verified": 17407,
+      "false_certificate": false,
+      "output_count": 1025,
+      "output_sha256": "fefa9334c902cab7bd9e60e56eff9be5fe1142125f973f5d8b1ba3bb49ff810a",
+      "configuration": {
+        "policy": "hybrid",
+        "target": 0.95
+      },
+      "fraction": 0.75
+    },
+    {
+      "certified": true,
+      "lower": 0.98747591522158,
+      "upper": 13,
+      "repaired": 0,
+      "revealed": 512,
+      "samples": 512,
+      "exact_slots": 0,
+      "verified": 21,
+      "policy": "hybrid",
+      "route": "hybrid",
+      "necessary_zero_draws": 116,
+      "frame_size": 2167,
+      "pilot_budget": 928,
+      "history": [
+        {
+          "revealed": 512,
+          "random": 512,
+          "exact": 0,
+          "found": 0,
+          "upper": 13,
+          "lower": 0.98747591522158
+        }
+      ],
+      "random_positives": 0,
+      "segments": 1,
+      "true_recall": 1.0,
+      "seconds": 0.0002663329942151904,
+      "method": "fraction=0.75;target=0.95",
+      "seed": 5004,
+      "initial": 1025,
+      "target": 0.95,
+      "initial_slots": 36354,
+      "initial_verified": 17407,
+      "false_certificate": false,
+      "output_count": 1025,
+      "output_sha256": "fefa9334c902cab7bd9e60e56eff9be5fe1142125f973f5d8b1ba3bb49ff810a",
+      "configuration": {
+        "policy": "hybrid",
+        "target": 0.95
+      },
+      "fraction": 0.75
+    },
+    {
+      "certified": true,
+      "lower": 1.0,
+      "upper": 0,
+      "repaired": 0,
+      "revealed": 2167,
+      "samples": 0,
+      "exact_slots": 2167,
+      "verified": 105,
+      "policy": "hybrid",
+      "route": "exact",
+      "necessary_zero_draws": 516,
+      "frame_size": 2167,
+      "pilot_budget": 2167,
+      "history": [
+        {
+          "revealed": 2167,
+          "random": 0,
+          "exact": 2167,
+          "found": 0,
+          "upper": 0,
+          "lower": 1.0
+        }
+      ],
+      "random_positives": 0,
+      "segments": 0,
+      "true_recall": 1.0,
+      "seconds": 0.0003549169923644513,
+      "method": "fraction=0.75;target=0.99",
+      "seed": 5000,
+      "initial": 1025,
+      "target": 0.99,
+      "initial_slots": 36354,
+      "initial_verified": 17407,
+      "false_certificate": false,
+      "output_count": 1025,
+      "output_sha256": "fefa9334c902cab7bd9e60e56eff9be5fe1142125f973f5d8b1ba3bb49ff810a",
+      "configuration": {
+        "policy": "hybrid",
+        "target": 0.99
+      },
+      "fraction": 0.75
+    },
+    {
+      "certified": true,
+      "lower": 1.0,
+      "upper": 0,
+      "repaired": 0,
+      "revealed": 2167,
+      "samples": 0,
+      "exact_slots": 2167,
+      "verified": 105,
+      "policy": "hybrid",
+      "route": "exact",
+      "necessary_zero_draws": 516,
+      "frame_size": 2167,
+      "pilot_budget": 2167,
+      "history": [
+        {
+          "revealed": 2167,
+          "random": 0,
+          "exact": 2167,
+          "found": 0,
+          "upper": 0,
+          "lower": 1.0
+        }
+      ],
+      "random_positives": 0,
+      "segments": 0,
+      "true_recall": 1.0,
+      "seconds": 0.0003283749974798411,
+      "method": "fraction=0.75;target=0.99",
+      "seed": 5001,
+      "initial": 1025,
+      "target": 0.99,
+      "initial_slots": 36354,
+      "initial_verified": 17407,
+      "false_certificate": false,
+      "output_count": 1025,
+      "output_sha256": "fefa9334c902cab7bd9e60e56eff9be5fe1142125f973f5d8b1ba3bb49ff810a",
+      "configuration": {
+        "policy": "hybrid",
+        "target": 0.99
+      },
+      "fraction": 0.75
+    },
+    {
+      "certified": true,
+      "lower": 1.0,
+      "upper": 0,
+      "repaired": 0,
+      "revealed": 2167,
+      "samples": 0,
+      "exact_slots": 2167,
+      "verified": 105,
+      "policy": "hybrid",
+      "route": "exact",
+      "necessary_zero_draws": 516,
+      "frame_size": 2167,
+      "pilot_budget": 2167,
+      "history": [
+        {
+          "revealed": 2167,
+          "random": 0,
+          "exact": 2167,
+          "found": 0,
+          "upper": 0,
+          "lower": 1.0
+        }
+      ],
+      "random_positives": 0,
+      "segments": 0,
+      "true_recall": 1.0,
+      "seconds": 0.0003191250143572688,
+      "method": "fraction=0.75;target=0.99",
+      "seed": 5002,
+      "initial": 1025,
+      "target": 0.99,
+      "initial_slots": 36354,
+      "initial_verified": 17407,
+      "false_certificate": false,
+      "output_count": 1025,
+      "output_sha256": "fefa9334c902cab7bd9e60e56eff9be5fe1142125f973f5d8b1ba3bb49ff810a",
+      "configuration": {
+        "policy": "hybrid",
+        "target": 0.99
+      },
+      "fraction": 0.75
+    },
+    {
+      "certified": true,
+      "lower": 1.0,
+      "upper": 0,
+      "repaired": 0,
+      "revealed": 2167,
+      "samples": 0,
+      "exact_slots": 2167,
+      "verified": 105,
+      "policy": "hybrid",
+      "route": "exact",
+      "necessary_zero_draws": 516,
+      "frame_size": 2167,
+      "pilot_budget": 2167,
+      "history": [
+        {
+          "revealed": 2167,
+          "random": 0,
+          "exact": 2167,
+          "found": 0,
+          "upper": 0,
+          "lower": 1.0
+        }
+      ],
+      "random_positives": 0,
+      "segments": 0,
+      "true_recall": 1.0,
+      "seconds": 0.0003267090069130063,
+      "method": "fraction=0.75;target=0.99",
+      "seed": 5003,
+      "initial": 1025,
+      "target": 0.99,
+      "initial_slots": 36354,
+      "initial_verified": 17407,
+      "false_certificate": false,
+      "output_count": 1025,
+      "output_sha256": "fefa9334c902cab7bd9e60e56eff9be5fe1142125f973f5d8b1ba3bb49ff810a",
+      "configuration": {
+        "policy": "hybrid",
+        "target": 0.99
+      },
+      "fraction": 0.75
+    },
+    {
+      "certified": true,
+      "lower": 1.0,
+      "upper": 0,
+      "repaired": 0,
+      "revealed": 2167,
+      "samples": 0,
+      "exact_slots": 2167,
+      "verified": 105,
+      "policy": "hybrid",
+      "route": "exact",
+      "necessary_zero_draws": 516,
+      "frame_size": 2167,
+      "pilot_budget": 2167,
+      "history": [
+        {
+          "revealed": 2167,
+          "random": 0,
+          "exact": 2167,
+          "found": 0,
+          "upper": 0,
+          "lower": 1.0
+        }
+      ],
+      "random_positives": 0,
+      "segments": 0,
+      "true_recall": 1.0,
+      "seconds": 0.0003194579912815243,
+      "method": "fraction=0.75;target=0.99",
+      "seed": 5004,
+      "initial": 1025,
+      "target": 0.99,
+      "initial_slots": 36354,
+      "initial_verified": 17407,
+      "false_certificate": false,
+      "output_count": 1025,
+      "output_sha256": "fefa9334c902cab7bd9e60e56eff9be5fe1142125f973f5d8b1ba3bb49ff810a",
+      "configuration": {
+        "policy": "hybrid",
+        "target": 0.99
+      },
+      "fraction": 0.75
+    }
+  ]
+}

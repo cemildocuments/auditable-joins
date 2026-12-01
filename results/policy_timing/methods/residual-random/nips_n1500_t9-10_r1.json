@@ -1,0 +1,113 @@
+{
+  "dataset": "nips",
+  "n": 1500,
+  "requested": 5000,
+  "input": "inputs/nips_n1500.sets",
+  "input_sha256": "7769c0b26cedfed016f5cc8ec1ba0ffbb506d1d5686888bec8f5504e1a101559",
+  "source_sha256": "7769c0b26cedfed016f5cc8ec1ba0ffbb506d1d5686888bec8f5504e1a101559",
+  "distinct": false,
+  "sample_seed": 20261201,
+  "p": 9,
+  "q": 10,
+  "tau": 0.9,
+  "suite": "main",
+  "workload": "nips_n1500_t9-10",
+  "method": "residual-random",
+  "rep": 1,
+  "fraction": 0.5,
+  "target": 0.95,
+  "execution_target": 0.95,
+  "routing_fraction": 0.0625,
+  "exact_chunk": 8192,
+  "encode_seconds": 0.03395854201517068,
+  "frame_seconds": 0.002085208980133757,
+  "initial_seconds": 0.002880708023440093,
+  "completion_seconds": 0.0019145830010529608,
+  "total_seconds": 0.040843124996172264,
+  "output_count": 0,
+  "fnv1a64_le": 14695981039346656037,
+  "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "initial": 0,
+  "initial_slots": 21280,
+  "residual_slots": 3541,
+  "peak_rss_bytes": 172900352,
+  "independent_output_checks": 0,
+  "result": {
+    "certified": true,
+    "lower": 1.0,
+    "upper": 0,
+    "repaired": 0,
+    "revealed": 3541,
+    "samples": 3541,
+    "exact_slots": 0,
+    "verified": 1314,
+    "policy": "random",
+    "route": "random",
+    "necessary_zero_draws": 3364,
+    "frame_size": 3541,
+    "pilot_budget": 3541,
+    "history": [
+      {
+        "revealed": 512,
+        "random": 512,
+        "exact": 0,
+        "found": 0,
+        "upper": 23,
+        "lower": 0.0
+      },
+      {
+        "revealed": 1024,
+        "random": 1024,
+        "exact": 0,
+        "found": 0,
+        "upper": 10,
+        "lower": 0.0
+      },
+      {
+        "revealed": 1536,
+        "random": 1536,
+        "exact": 0,
+        "found": 0,
+        "upper": 6,
+        "lower": 0.0
+      },
+      {
+        "revealed": 2048,
+        "random": 2048,
+        "exact": 0,
+        "found": 0,
+        "upper": 4,
+        "lower": 0.0
+      },
+      {
+        "revealed": 2560,
+        "random": 2560,
+        "exact": 0,
+        "found": 0,
+        "upper": 2,
+        "lower": 0.0
+      },
+      {
+        "revealed": 3072,
+        "random": 3072,
+        "exact": 0,
+        "found": 0,
+        "upper": 1,
+        "lower": 0.0
+      },
+      {
+        "revealed": 3541,
+        "random": 3541,
+        "exact": 0,
+        "found": 0,
+        "upper": 0,
+        "lower": 1.0
+      }
+    ],
+    "random_positives": 0,
+    "segments": 1,
+    "true_recall": null,
+    "seconds": 0.0019036250014323741,
+    "initial_verified": 18353
+  }
+}

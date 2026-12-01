@@ -1,0 +1,153 @@
+{
+  "dataset": "enron",
+  "n": 5000,
+  "requested": 5000,
+  "input": "inputs/enron_n5000.sets",
+  "input_sha256": "9c059ee591134cc05f222a5c74f5057ca9853e362be4b173f3bef7c92c63f482",
+  "source_sha256": "297a597aeab4e7bf489f5948b6b6adfd1e03e885cb31c5f11dd6e6c0f216ab25",
+  "distinct": false,
+  "sample_seed": 20261201,
+  "p": 7,
+  "q": 10,
+  "tau": 0.7,
+  "suite": "main",
+  "workload": "enron_n5000_t7-10",
+  "method": "residual-random",
+  "rep": 2,
+  "fraction": 0.5,
+  "target": 0.95,
+  "execution_target": 0.95,
+  "routing_fraction": 0.0625,
+  "exact_chunk": 8192,
+  "encode_seconds": 0.02334237497416325,
+  "frame_seconds": 0.00400066701695323,
+  "initial_seconds": 0.00572366698179394,
+  "completion_seconds": 0.0031667920120526105,
+  "total_seconds": 0.03623824997339398,
+  "output_count": 1008,
+  "fnv1a64_le": 9031429346621666120,
+  "output_sha256": "854b8fdbc82daf347aacdbb5b473417496be4249a513652f7fa87982961c7d09",
+  "initial": 983,
+  "initial_slots": 27763,
+  "residual_slots": 10758,
+  "peak_rss_bytes": 161300480,
+  "independent_output_checks": 1008,
+  "result": {
+    "certified": true,
+    "lower": 0.9500471253534402,
+    "upper": 78,
+    "repaired": 25,
+    "revealed": 6144,
+    "samples": 6144,
+    "exact_slots": 0,
+    "verified": 2167,
+    "policy": "random",
+    "route": "random",
+    "necessary_zero_draws": 601,
+    "frame_size": 10758,
+    "pilot_budget": 4808,
+    "history": [
+      {
+        "revealed": 512,
+        "random": 512,
+        "exact": 0,
+        "found": 2,
+        "upper": 296,
+        "lower": 0.7701329163408913
+      },
+      {
+        "revealed": 1024,
+        "random": 1024,
+        "exact": 0,
+        "found": 4,
+        "upper": 193,
+        "lower": 0.8392857142857143
+      },
+      {
+        "revealed": 1536,
+        "random": 1536,
+        "exact": 0,
+        "found": 7,
+        "upper": 165,
+        "lower": 0.8623693379790941
+      },
+      {
+        "revealed": 2048,
+        "random": 2048,
+        "exact": 0,
+        "found": 8,
+        "upper": 132,
+        "lower": 0.8887892376681614
+      },
+      {
+        "revealed": 2560,
+        "random": 2560,
+        "exact": 0,
+        "found": 9,
+        "upper": 111,
+        "lower": 0.906764168190128
+      },
+      {
+        "revealed": 3072,
+        "random": 3072,
+        "exact": 0,
+        "found": 12,
+        "upper": 107,
+        "lower": 0.9128440366972477
+      },
+      {
+        "revealed": 3584,
+        "random": 3584,
+        "exact": 0,
+        "found": 14,
+        "upper": 99,
+        "lower": 0.9214417744916821
+      },
+      {
+        "revealed": 4096,
+        "random": 4096,
+        "exact": 0,
+        "found": 16,
+        "upper": 93,
+        "lower": 0.9284386617100372
+      },
+      {
+        "revealed": 4608,
+        "random": 4608,
+        "exact": 0,
+        "found": 19,
+        "upper": 91,
+        "lower": 0.9329608938547486
+      },
+      {
+        "revealed": 5120,
+        "random": 5120,
+        "exact": 0,
+        "found": 21,
+        "upper": 86,
+        "lower": 0.9391955098222639
+      },
+      {
+        "revealed": 5632,
+        "random": 5632,
+        "exact": 0,
+        "found": 25,
+        "upper": 86,
+        "lower": 0.9429373246024322
+      },
+      {
+        "revealed": 6144,
+        "random": 6144,
+        "exact": 0,
+        "found": 25,
+        "upper": 78,
+        "lower": 0.9500471253534402
+      }
+    ],
+    "random_positives": 25,
+    "segments": 1,
+    "true_recall": null,
+    "seconds": 0.0031532499997410923,
+    "initial_verified": 13697
+  }
+}

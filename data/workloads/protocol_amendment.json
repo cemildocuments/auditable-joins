@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-01",
+  "base_protocol_sha256": "b0446f3853c3e4e1bfb0157b9bf4a54137c8d905aedba3bcdd397a4888b9f22f",
+  "input_changes": false,
+  "new_retained_plans": [
+    "full",
+    "partition"
+  ],
+  "new_retained_runs": 300,
+  "streaming_plans": [
+    "portfolio",
+    "full"
+  ],
+  "streaming_runs": 300,
+  "retained_total_runs": 900,
+  "total_native_runs": 1200,
+  "repetitions": 3,
+  "timeout_seconds": 1800,
+  "reason": "Independent source review confirmed deletion-disabled partition is applicable; broaden comparator coverage before final comparisons.",
+  "configs": {
+    "portfolio": [
+      "prefix-signature",
+      "palloc"
+    ],
+    "prefix": [
+      "prefix-signature"
+    ],
+    "palloc": [
+      "palloc"
+    ],
+    "full": [
+      "prefix-signature",
+      "palloc",
+      "partition"
+    ],
+    "partition": [
+      "partition"
+    ]
+  },
+  "primary_oracle_envelope": "minimum of the five per-configuration median retained-output times for each workload",
+  "interpretation": "Oracle envelope is a hindsight comparator, not a deployable selection policy.",
+  "selection_retained_runs": 750,
+  "paired_study_runs": 600,
+  "paired_native_runs": 150,
+  "primary_comparison": "Fresh selected-FAST measurements interleaved with ASJ and two matched exact controls; selection is based on the five-setting stage-one medians without charging selection cost."
+}

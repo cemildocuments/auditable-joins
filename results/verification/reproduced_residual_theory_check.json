@@ -1,0 +1,15 @@
+{
+  "universe_size": 7,
+  "nonempty_sets": 127,
+  "thresholds": [
+    "1/2",
+    "2/3",
+    "7/10",
+    "9/10",
+    "1"
+  ],
+  "pair_cutpoint_cases": 274246,
+  "qualifying_pair_cutpoint_cases": 39235,
+  "residual_qualifying_pair_cases": 22451,
+  "failures": 0
+}
